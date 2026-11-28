@@ -1,147 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-17T13:53:01Z",
-      "matched_player_ids": [
-        368,
-        379
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 13:00:00 BST",
-      "source": "sky_sports",
-      "title": "Isak and Szoboszlai start for Liverpool against Brentford LIVE!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/brentford-vs-liverpool/live/559505"
-    },
-    {
-      "detected_at": "2026-10-17T13:53:01Z",
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 14:30:00 BST",
-      "source": "sky_sports",
-      "title": "Chelsea inflict Everton's first defeat after Rogers escapes red",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/everton-vs-chelsea/report/559507"
-    },
-    {
-      "detected_at": "2026-10-17T13:53:01Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 07:00:00 BST",
-      "source": "sky_sports",
-      "title": "Williams: England have a lot to work on",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/rugby-league/live-blog/12040/13600058/rugby-league-world-cup-2026-live-updates-from-england-men-vs-tonga-and-women-vs-wales-in-opening-games-of-the-tournament"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": null
-        },
-        "news": {
-          "after": "Suspended until 31 Oct",
-          "before": ""
-        },
-        "status": {
-          "after": "s",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-17T16:53:17Z",
-      "player_id": 98,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Janelt"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-17T16:53:17Z",
-      "player_id": 368,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Szoboszlai"
-    },
-    {
-      "detected_at": "2026-10-17T16:53:17Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 17:28:00 BST",
-      "source": "sky_sports",
-      "title": "Man City continue to weather storm as Haaland scores twice in Ipswich win",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/manchester-city-vs-ipswich-town/report/559510"
-    },
-    {
-      "detected_at": "2026-10-17T16:53:17Z",
-      "matched_player_ids": [
-        98,
-        379
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 17:00:00 BST",
-      "source": "sky_sports",
-      "title": "Isak clinches win for Liverpool over nine-man Brentford",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/brentford-vs-liverpool/report/559505"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": 75
-        },
-        "news": {
-          "after": "Hamstring injury - Unknown return date",
-          "before": "Unspecified injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "i",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-17T19:03:50Z",
-      "player_id": 368,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Szoboszlai"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Knee injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-17T19:03:50Z",
-      "player_id": 397,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Semenyo"
-    },
-    {
       "detected_at": "2026-10-17T19:03:50Z",
       "matched_player_ids": [
         98
@@ -6201,8 +6060,117 @@
       "title": "Dawson: Rashid is still England's No 1 white-ball spinner",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/cricket/news/12040/13617401/england-t20s-in-australia-liam-dawson-says-adil-rashid-still-no-1-spinner-as-tourists-target-series-victory-in-sydney"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Illness - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-11-28T20:46:08Z",
+      "player_id": 426,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "B.Fernandes"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
+      "source": "bbc_sport",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 18:51:44 GMT",
+      "source": "bbc_sport",
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 19:39:15 GMT",
+      "source": "bbc_sport",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 17:04:43 GMT",
+      "source": "bbc_sport",
+      "title": "Whose Man Utd days look numbered? Player ratings",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 17:49:50 GMT",
+      "source": "bbc_sport",
+      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 19:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Pochettino admits Man Utd job is tougher than he expected",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 17:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
+    },
+    {
+      "detected_at": "2026-11-28T20:46:08Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 17:14:00 GMT",
+      "source": "sky_sports",
+      "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-28T12:45:14Z"
+  "updated_at": "2026-11-28T20:46:08Z"
 }
