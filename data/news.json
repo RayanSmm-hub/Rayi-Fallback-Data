@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 29 Nov 2026 15:43:50 GMT",
+      "source": "bbc_sport",
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
@@ -12,21 +21,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        154
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 17:04:43 GMT",
+      "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
       "source": "bbc_sport",
-      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 19:39:15 GMT",
-      "source": "bbc_sport",
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss"
+      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -50,6 +50,15 @@
       "matched_player_ids": [
         385
       ],
+      "published_at_raw": "Sat, 28 Nov 2026 19:39:15 GMT",
+      "source": "bbc_sport",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
       "published_at_raw": "Sat, 28 Nov 2026 17:49:50 GMT",
       "source": "bbc_sport",
       "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
@@ -57,40 +66,12 @@
     },
     {
       "matched_player_ids": [
-        154
+        453
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
-      "source": "bbc_sport",
-      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10,
-        480
-      ],
-      "published_at_raw": "Fri, 27 Nov 2026 22:30:22 GMT",
-      "source": "bbc_sport",
-      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Fri, 27 Nov 2026 22:47:57 GMT",
-      "source": "bbc_sport",
-      "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 22:45:00 GMT",
+      "published_at_raw": "Sun, 29 Nov 2026 16:00:00 GMT",
       "source": "sky_sports",
-      "title": "MVG and Clayton set up showdown in PC Finals as Humphries, Greaves beaten",
-      "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten"
+      "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555"
     }
   ],
   "schema_version": 1,
@@ -99,5 +80,5 @@
     "sky_sports"
   ],
   "target_event": 13,
-  "updated_at": "2026-11-29T09:55:53Z"
+  "updated_at": "2026-11-29T18:35:22Z"
 }
