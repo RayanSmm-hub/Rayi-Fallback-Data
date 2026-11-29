@@ -12,12 +12,12 @@
     },
     {
       "matched_player_ids": [
-        10
+        385
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 18:51:44 GMT",
+      "published_at_raw": "Sat, 28 Nov 2026 17:04:43 GMT",
       "source": "bbc_sport",
-      "title": "From jeers to European dreams - how Farke transformed Leeds",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
+      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,12 +39,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        10
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 17:04:43 GMT",
+      "published_at_raw": "Sat, 28 Nov 2026 18:51:44 GMT",
       "source": "bbc_sport",
-      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -91,15 +91,6 @@
       "source": "sky_sports",
       "title": "MVG and Clayton set up showdown in PC Finals as Humphries, Greaves beaten",
       "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 19:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Pochettino admits Man Utd job is tougher than he expected",
-      "url": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing"
     }
   ],
   "schema_version": 1,
@@ -108,5 +99,5 @@
     "sky_sports"
   ],
   "target_event": 13,
-  "updated_at": "2026-11-29T01:54:08Z"
+  "updated_at": "2026-11-29T09:55:53Z"
 }
