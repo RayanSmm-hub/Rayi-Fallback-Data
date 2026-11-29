@@ -1,63 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-17T19:03:50Z",
-      "matched_player_ids": [
-        98
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 19:00:13 GMT",
-      "source": "bbc_sport",
-      "title": "Liverpool come from behind to beat nine-man Brentford",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65yn28p859wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-17T19:03:50Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 19:00:09 GMT",
-      "source": "bbc_sport",
-      "title": "Haaland nets double as Man City go six points clear at the top",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pwgx89djn2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-17T19:03:50Z",
-      "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 16:56:12 GMT",
-      "source": "bbc_sport",
-      "title": "Liverpool players in 'delicate' situation with 'demanding' schedule - Iraola",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckgelqlz37w3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-17T21:37:20Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 20:49:36 GMT",
-      "source": "bbc_sport",
-      "title": "Lamine Yamal opens the scoring as Barcelona beat Real Betis",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmewe0wq0wj1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 60,
-          "before": 59
-        }
-      },
-      "detected_at": "2026-10-17T23:48:34Z",
-      "player_id": 8,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calafiori"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 39,
@@ -6169,8 +6112,69 @@
       "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 61,
+          "before": 62
+        }
+      },
+      "detected_at": "2026-11-29T01:54:08Z",
+      "player_id": 229,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tarkowski"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 68,
+          "before": 67
+        }
+      },
+      "detected_at": "2026-11-29T01:54:08Z",
+      "player_id": 368,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Szoboszlai"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 47,
+          "before": 48
+        }
+      },
+      "detected_at": "2026-11-29T01:54:08Z",
+      "player_id": 412,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Lammens"
+    },
+    {
+      "detected_at": "2026-11-29T01:54:08Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 22:30:30 GMT",
+      "source": "bbc_sport",
+      "title": "La Liga condemns racist abuse of Williams brothers",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-29T01:54:08Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 22:45:00 GMT",
+      "source": "sky_sports",
+      "title": "MVG and Clayton set up showdown in PC Finals as Humphries, Greaves beaten",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-28T20:46:08Z"
+  "updated_at": "2026-11-29T01:54:08Z"
 }

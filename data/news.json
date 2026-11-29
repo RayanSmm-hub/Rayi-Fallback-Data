@@ -30,11 +30,20 @@
     },
     {
       "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 22:30:30 GMT",
+      "source": "bbc_sport",
+      "title": "La Liga condemns racist abuse of Williams brothers",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sat, 28 Nov 2026 17:04:43 GMT",
       "source": "bbc_sport",
-      "title": "Whose Man Utd days look numbered? Player ratings",
+      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -48,6 +57,15 @@
     },
     {
       "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
+      "source": "bbc_sport",
+      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         10,
         480
       ],
@@ -55,15 +73,6 @@
       "source": "bbc_sport",
       "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
-      "source": "bbc_sport",
-      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -76,21 +85,12 @@
     },
     {
       "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Mon, 23 Nov 2026 06:17:59 GMT",
-      "source": "bbc_sport",
-      "title": "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9dym309nxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         306
       ],
-      "published_at_raw": "Fri, 27 Nov 2026 21:50:01 GMT",
-      "source": "bbc_sport",
-      "title": "Celtic defend head of security amid Green Brigade row",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Sat, 28 Nov 2026 22:45:00 GMT",
+      "source": "sky_sports",
+      "title": "MVG and Clayton set up showdown in PC Finals as Humphries, Greaves beaten",
+      "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten"
     },
     {
       "matched_player_ids": [
@@ -100,24 +100,6 @@
       "source": "sky_sports",
       "title": "Pochettino admits Man Utd job is tougher than he expected",
       "url": "https://www.skysports.com/football/news/12040/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 17:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
-      "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 17:14:00 GMT",
-      "source": "sky_sports",
-      "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
-      "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt"
     }
   ],
   "schema_version": 1,
@@ -126,5 +108,5 @@
     "sky_sports"
   ],
   "target_event": 13,
-  "updated_at": "2026-11-28T20:46:08Z"
+  "updated_at": "2026-11-29T01:54:08Z"
 }
