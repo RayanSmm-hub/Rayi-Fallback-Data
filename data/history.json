@@ -1,89 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-18T18:48:07Z",
-      "matched_player_ids": [
-        427
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 17:24:45 GMT",
-      "source": "bbc_sport",
-      "title": "Mbeumo offers Carrick solace as Man Utd winless run goes on",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c699zmgmx9vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-18T18:48:07Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 16:13:45 GMT",
-      "source": "bbc_sport",
-      "title": "Man City remain unbeaten as Shaw scores twice against Brighton",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqrly0ly7j59o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-18T21:17:57Z",
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 18:59:10 GMT",
-      "source": "bbc_sport",
-      "title": "Leeds extend Man Utd's winless run to six games",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw4g1dgr2v93o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-18T21:17:57Z",
-      "matched_player_ids": [
-        427
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 14:00:00 BST",
-      "source": "sky_sports",
-      "title": "Hits & Misses: Mbeumo is Man Utd's only reliable goalscorer as Eze struggles",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13600705/premier-league-hits-and-misses-bryan-mbeumo-is-manchester-uniteds-only-reliable-goalscorer-as-eberechi-eze-struggles-for-arsenal"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 62,
-          "before": 61
-        }
-      },
-      "detected_at": "2026-10-18T23:31:53Z",
-      "player_id": 68,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Tavernier"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 79,
-          "before": 78
-        }
-      },
-      "detected_at": "2026-10-18T23:31:53Z",
-      "player_id": 165,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "João Pedro"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 64,
-          "before": 65
-        }
-      },
-      "detected_at": "2026-10-18T23:31:53Z",
-      "player_id": 356,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Virgil"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 79,
@@ -6199,8 +6116,94 @@
       "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 44,
+          "before": 45
+        }
+      },
+      "detected_at": "2026-11-30T01:09:07Z",
+      "player_id": 649,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Maitland-Niles"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 38,
+          "before": 39
+        }
+      },
+      "detected_at": "2026-11-30T01:09:07Z",
+      "player_id": 259,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Diop"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 77,
+          "before": 78
+        }
+      },
+      "detected_at": "2026-11-30T01:09:07Z",
+      "player_id": 399,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Cherki"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 77,
+          "before": 78
+        }
+      },
+      "detected_at": "2026-11-30T01:09:07Z",
+      "player_id": 427,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Mbeumo"
+    },
+    {
+      "detected_at": "2026-11-30T01:09:07Z",
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Sun, 29 Nov 2026 20:00:29 GMT",
+      "source": "bbc_sport",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-30T01:09:07Z",
+      "matched_player_ids": [
+        4,
+        384
+      ],
+      "published_at_raw": "Mon, 30 Nov 2026 00:05:05 GMT",
+      "source": "bbc_sport",
+      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-30T01:09:07Z",
+      "matched_player_ids": [
+        391
+      ],
+      "published_at_raw": "Sun, 29 Nov 2026 18:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Should Man City have been awarded a penalty?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:35:22Z"
+  "updated_at": "2026-11-30T01:09:07Z"
 }

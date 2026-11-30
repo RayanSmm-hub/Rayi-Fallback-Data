@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Sun, 29 Nov 2026 20:00:29 GMT",
+      "source": "bbc_sport",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         449
       ],
       "published_at_raw": "Sun, 29 Nov 2026 15:43:50 GMT",
@@ -12,12 +21,13 @@
     },
     {
       "matched_player_ids": [
-        385
+        4,
+        384
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
+      "published_at_raw": "Mon, 30 Nov 2026 00:05:05 GMT",
       "source": "bbc_sport",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -30,48 +40,21 @@
     },
     {
       "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 22:30:30 GMT",
-      "source": "bbc_sport",
-      "title": "La Liga condemns racist abuse of Williams brothers",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 18:51:44 GMT",
-      "source": "bbc_sport",
-      "title": "From jeers to European dreams - how Farke transformed Leeds",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 19:39:15 GMT",
+      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
       "source": "bbc_sport",
-      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss"
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        385
+        391
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 17:49:50 GMT",
-      "source": "bbc_sport",
-      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        453
-      ],
-      "published_at_raw": "Sun, 29 Nov 2026 16:00:00 GMT",
+      "published_at_raw": "Sun, 29 Nov 2026 18:35:00 GMT",
       "source": "sky_sports",
-      "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
-      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555"
+      "title": "Should Man City have been awarded a penalty?",
+      "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city"
     }
   ],
   "schema_version": 1,
@@ -80,5 +63,5 @@
     "sky_sports"
   ],
   "target_event": 13,
-  "updated_at": "2026-11-29T18:35:22Z"
+  "updated_at": "2026-11-30T01:09:07Z"
 }
