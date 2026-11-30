@@ -3,21 +3,21 @@
   "items": [
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 30 Nov 2026 18:59:27 GMT",
+      "source": "bbc_sport",
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         368
       ],
       "published_at_raw": "Sun, 29 Nov 2026 20:00:29 GMT",
       "source": "bbc_sport",
       "title": "Everton hold Liverpool in entertaining Merseyside derby",
       "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 29 Nov 2026 15:43:50 GMT",
-      "source": "bbc_sport",
-      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -31,6 +31,15 @@
     },
     {
       "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
+      "source": "bbc_sport",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         154
       ],
       "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
@@ -40,12 +49,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        391
       ],
-      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "source": "bbc_sport",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 30 Nov 2026 11:16:00 GMT",
+      "source": "sky_sports",
+      "title": "'Not a natural position!' - Ref Watch verdict on Gyokeres handball",
+      "url": "https://www.skysports.com/watch/video/13618325/viktor-gyokeres-handball-how-did-man-city-not-get-a-penalty-for-handball-from-swedish-striker"
     }
   ],
   "schema_version": 1,
@@ -54,5 +63,5 @@
     "sky_sports"
   ],
   "target_event": 13,
-  "updated_at": "2026-11-30T10:20:11Z"
+  "updated_at": "2026-11-30T23:33:32Z"
 }

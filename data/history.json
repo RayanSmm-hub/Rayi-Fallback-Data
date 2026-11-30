@@ -2,41 +2,6 @@
   "events": [
     {
       "changes": {
-        "now_cost": {
-          "after": 79,
-          "before": 80
-        }
-      },
-      "detected_at": "2026-10-18T23:31:53Z",
-      "player_id": 480,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gibbs-White"
-    },
-    {
-      "detected_at": "2026-10-18T23:31:53Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 17 Oct 2026 17:03:00 BST",
-      "source": "sky_sports",
-      "title": "NFL results: Williams return inspires Bears win as Browns top AFC North",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/nfl/live-blog/12040/13600325/nfl-2026-results-and-highlights-cleveland-browns-go-top-of-afc-north-with-divisional-win-over-baltimore-ravens"
-    },
-    {
-      "detected_at": "2026-10-19T09:40:08Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 16:55:00 BST",
-      "source": "sky_sports",
-      "title": "Verstappen takes on Leclerc's brother in epic GT duel!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13600693/max-verstappen-takes-on-leclercs-brother-in-epic-gt-duel"
-    },
-    {
-      "changes": {
         "chance_of_playing_next_round": {
           "after": 0,
           "before": 75
@@ -6202,8 +6167,51 @@
       "title": "Should Man City have been awarded a penalty?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 0,
+          "before": 25
+        },
+        "news": {
+          "after": "Knee injury - Expected back 13 Dec",
+          "before": "Knee injury - 25% chance of playing"
+        },
+        "status": {
+          "after": "i",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-11-30T23:33:32Z",
+      "player_id": 542,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "E.Le Fée"
+    },
+    {
+      "detected_at": "2026-11-30T23:33:32Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 30 Nov 2026 18:59:27 GMT",
+      "source": "bbc_sport",
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-11-30T23:33:32Z",
+      "matched_player_ids": [
+        391
+      ],
+      "published_at_raw": "Mon, 30 Nov 2026 11:16:00 GMT",
+      "source": "sky_sports",
+      "title": "'Not a natural position!' - Ref Watch verdict on Gyokeres handball",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13618325/viktor-gyokeres-handball-how-did-man-city-not-get-a-penalty-for-handball-from-swedish-striker"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:20:11Z"
+  "updated_at": "2026-11-30T23:33:32Z"
 }
