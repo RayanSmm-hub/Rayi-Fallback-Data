@@ -2,127 +2,6 @@
   "events": [
     {
       "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": 75
-        },
-        "news": {
-          "after": "Knee injury - Unknown return date",
-          "before": "Knee injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "i",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-19T16:50:02Z",
-      "player_id": 397,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Semenyo"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-19T16:50:02Z",
-      "player_id": 411,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Haaland"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Hamstring injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-19T16:50:02Z",
-      "player_id": 552,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Brobbey"
-    },
-    {
-      "detected_at": "2026-10-19T16:50:02Z",
-      "matched_player_ids": [
-        397,
-        411
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 14:36:36 GMT",
-      "source": "bbc_sport",
-      "title": "Haaland a doubt, Semenyo out - what are Man City's options?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5djv21rkekwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-19T16:50:02Z",
-      "matched_player_ids": [
-        10,
-        480
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 12:49:39 GMT",
-      "source": "bbc_sport",
-      "title": "Morgan Gibbs-White fined after his car ran red light",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyr3rrxnrxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-19T16:50:02Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 08:15:00 BST",
-      "source": "sky_sports",
-      "title": "Ref Watch: Should Rogers and Palmer have been sent off?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions"
-    },
-    {
-      "detected_at": "2026-10-19T21:21:53Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 20:15:48 GMT",
-      "source": "bbc_sport",
-      "title": "Building Lionesses 2.0 - Wiegman's new challenge awaits",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvze4w57746yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-19T21:21:53Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 19:07:00 BST",
-      "source": "sky_sports",
-      "title": "Woods not part of initial Hero World Challenge field",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/golf/news/12040/13601076/tiger-woods-hero-world-challenge-tournament-host-not-listed-8204in-initial-player-field"
-    },
-    {
-      "changes": {
         "now_cost": {
           "after": 53,
           "before": 52
@@ -6210,8 +6089,108 @@
       "title": "'Not a natural position!' - Ref Watch verdict on Gyokeres handball",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13618325/viktor-gyokeres-handball-how-did-man-city-not-get-a-penalty-for-handball-from-swedish-striker"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 58,
+          "before": 59
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 8,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calafiori"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 69,
+          "before": 68
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 82,
+          "before": 83
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 40,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Rogers"
+    },
+    {
+      "changes": {
+        "news": {
+          "after": "Calf injury - Expected back 5 Dec",
+          "before": "Calf injury - Expected back 2 Dec"
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 367,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gakpo"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 95,
+          "before": 94
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 61,
+          "before": 60
+        }
+      },
+      "detected_at": "2026-12-01T14:46:26Z",
+      "player_id": 453,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barnes"
+    },
+    {
+      "detected_at": "2026-12-01T14:46:26Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Tue, 01 Dec 2026 06:47:55 GMT",
+      "source": "bbc_sport",
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-01T14:46:26Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 01 Dec 2026 06:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Mardle: Wade vs Greaves is 'horrible' first-round draw at Ally Pally",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13618322/world-darts-championship-draw-beau-greaves-vs-james-wade-is-horrible-first-round-draw-says-wayne-mardle"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:33:32Z"
+  "updated_at": "2026-12-01T14:46:26Z"
 }
