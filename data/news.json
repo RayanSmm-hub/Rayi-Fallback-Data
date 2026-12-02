@@ -3,21 +3,22 @@
   "items": [
     {
       "matched_player_ids": [
-        449
+        384,
+        385
       ],
-      "published_at_raw": "Tue, 01 Dec 2026 06:47:55 GMT",
+      "published_at_raw": "Wed, 02 Dec 2026 06:10:11 GMT",
       "source": "bbc_sport",
-      "title": "After yet more VAR controversy - is a challenge system the answer?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss"
+      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        368
+        385
       ],
-      "published_at_raw": "Sun, 29 Nov 2026 20:00:29 GMT",
+      "published_at_raw": "Tue, 01 Dec 2026 19:34:05 GMT",
       "source": "bbc_sport",
-      "title": "Everton hold Liverpool in entertaining Merseyside derby",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss"
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -33,19 +34,10 @@
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Mon, 30 Nov 2026 18:59:27 GMT",
+      "published_at_raw": "Tue, 01 Dec 2026 06:47:55 GMT",
       "source": "bbc_sport",
-      "title": "VAR-style manager challenges set for EFL Trophy trial",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "source": "bbc_sport",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -58,12 +50,21 @@
     },
     {
       "matched_player_ids": [
-        306
+        449
       ],
-      "published_at_raw": "Tue, 01 Dec 2026 06:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Mardle: Wade vs Greaves is 'horrible' first-round draw at Ally Pally",
-      "url": "https://www.skysports.com/darts/news/12040/13618322/world-darts-championship-draw-beau-greaves-vs-james-wade-is-horrible-first-round-draw-says-wayne-mardle"
+      "published_at_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "source": "bbc_sport",
+      "title": "Listen: Frick's biggest test yet? Midweek Premiership preview",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqzj98?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 08:25:53 GMT",
+      "source": "bbc_sport",
+      "title": "'Old Firm ready to compete for Hearts' McPake' - gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cry497vwgw1jo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
@@ -71,6 +72,6 @@
     "bbc_sport",
     "sky_sports"
   ],
-  "target_event": 13,
-  "updated_at": "2026-12-01T14:46:26Z"
+  "target_event": 14,
+  "updated_at": "2026-12-02T12:56:11Z"
 }

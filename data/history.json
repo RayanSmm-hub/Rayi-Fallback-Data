@@ -2,65 +2,6 @@
   "events": [
     {
       "changes": {
-        "now_cost": {
-          "after": 53,
-          "before": 52
-        }
-      },
-      "detected_at": "2026-10-20T00:31:41Z",
-      "player_id": 115,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "De Cuyper"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 80,
-          "before": 79
-        }
-      },
-      "detected_at": "2026-10-20T00:31:41Z",
-      "player_id": 40,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Rogers"
-    },
-    {
-      "detected_at": "2026-10-20T11:02:10Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Mon, 19 Oct 2026 10:08:00 BST",
-      "source": "sky_sports",
-      "title": "Boulter puts rain delays behind her to progress at Japan Open",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/tennis/news/12040/13601193/japan-open-katie-boulter-puts-rain-delays-behind-her-as-brit-progresses-to-second-round-in-osaka"
-    },
-    {
-      "detected_at": "2026-10-20T15:45:07Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 12:12:51 GMT",
-      "source": "bbc_sport",
-      "title": "Ronaldo let Manchester United down - Ten Hag",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8dx32rn297wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-20T15:45:07Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 14:51:00 BST",
-      "source": "sky_sports",
-      "title": "Aston Villa latest: Manzambi misses Viking tie, Wan Bissaka, Ruggeri out for longer",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "changes": {
         "chance_of_playing_next_round": {
           "after": 100,
           "before": 75
@@ -6189,8 +6130,66 @@
       "title": "Mardle: Wade vs Greaves is 'horrible' first-round draw at Ally Pally",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13618322/world-darts-championship-draw-beau-greaves-vs-james-wade-is-horrible-first-round-draw-says-wayne-mardle"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 79,
+          "before": 78
+        }
+      },
+      "detected_at": "2026-12-02T12:56:11Z",
+      "player_id": 480,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gibbs-White"
+    },
+    {
+      "detected_at": "2026-12-02T12:56:11Z",
+      "matched_player_ids": [
+        384,
+        385
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 06:10:11 GMT",
+      "source": "bbc_sport",
+      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-02T12:56:11Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Tue, 01 Dec 2026 19:34:05 GMT",
+      "source": "bbc_sport",
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-02T12:56:11Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "source": "bbc_sport",
+      "title": "Listen: Frick's biggest test yet? Midweek Premiership preview",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqzj98?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-02T12:56:11Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 08:25:53 GMT",
+      "source": "bbc_sport",
+      "title": "'Old Firm ready to compete for Hearts' McPake' - gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cry497vwgw1jo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:46:26Z"
+  "updated_at": "2026-12-02T12:56:11Z"
 }

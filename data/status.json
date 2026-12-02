@@ -1,6 +1,6 @@
 {
   "app_snapshot_refreshed": false,
-  "deadline_time": "2026-12-01T18:30:00Z",
+  "deadline_time": "2026-12-05T11:00:00Z",
   "errors": [
     {
       "error": "RuntimeError",
@@ -15,7 +15,7 @@
   "schema_version": 1,
   "service": "Ray.i FPL fallback data",
   "state": "DEGRADED",
-  "target_event": 13,
-  "updated_at": "2026-12-01T14:46:26Z",
+  "target_event": 14,
+  "updated_at": "2026-12-02T12:56:11Z",
   "watchlist_count": 53
 }
