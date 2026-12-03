@@ -3,212 +3,6 @@
     {
       "changes": {
         "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Unspecified injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-20T19:52:13Z",
-      "player_id": 411,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Haaland"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": 75
-        },
-        "news": {
-          "after": "Unspecified injury - Unknown return date",
-          "before": "Unspecified injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "i",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-20T19:52:13Z",
-      "player_id": 423,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Shaw"
-    },
-    {
-      "detected_at": "2026-10-20T19:52:13Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 16:56:53 GMT",
-      "source": "bbc_sport",
-      "title": "Webb backs VAR over Botman challenge on Jackson",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vqz1de9lro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-20T22:57:47Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 22:35:32 GMT",
-      "source": "bbc_sport",
-      "title": "No Haaland, no problem - can Foden be Man City's alternative goalscorer?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vjdnwkyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-20T22:57:47Z",
-      "matched_player_ids": [
-        1
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 20:33:27 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal criticism comes from very small minority - Arteta",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm8xzrwv5zpko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-20T22:57:47Z",
-      "matched_player_ids": [
-        8,
-        449
-      ],
-      "published_at_raw": "Tue, 20 Oct 2026 20:17:15 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd revisit deal for Hall - Wednesday gossip",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck62yq0rd0vvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-21T12:13:57Z",
-      "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 10:00:00 BST",
-      "source": "sky_sports",
-      "title": "What's happened to Igor Thiago?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13601356/igor-thiago-should-brentford-be-worried-about-the-brazil-strikers-lack-of-premier-league-goals-in-2026-27"
-    },
-    {
-      "detected_at": "2026-10-21T12:13:57Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 09:04:00 BST",
-      "source": "sky_sports",
-      "title": "England Women confirm Sri Lanka white-ball tour for 2027",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13601792/england-womens-cricket-charlotte-edwards-side-confirm-white-ball-tour-of-sri-lanka-and-red-ball-training-camp-in-india"
-    },
-    {
-      "detected_at": "2026-10-21T12:13:57Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 08:39:00 BST",
-      "source": "sky_sports",
-      "title": "Boulter beats Golubic to reach Japan Open quarter-finals",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/tennis/news/12040/13601799/japan-open-katie-boulter-beats-viktorija-golubic-in-straight-sets-to-advance-to-quarter-finals-in-osaka"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Muscular injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-21T17:32:53Z",
-      "player_id": 480,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gibbs-White"
-    },
-    {
-      "detected_at": "2026-10-21T17:32:53Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 17:00:00 BST",
-      "source": "sky_sports",
-      "title": "White: Fisher will reach \"another level\" for his next fight",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/boxing/news/12040/13601903/johnny-fisher-will-reach-another-level-for-next-fight-says-zuffa-boxings-dana-white-charles-martin-wants-fisher-fight"
-    },
-    {
-      "detected_at": "2026-10-21T17:32:53Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 13:00:00 BST",
-      "source": "sky_sports",
-      "title": "VAR who wrongly awarded Haaland winner vs Man Utd set for PL return",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13601893/var-official-matt-donohue-set-for-premier-league-return-after-wrongly-awarding-erling-haaland-winner-vs-man-utd"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Thigh injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-21T21:20:59Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "detected_at": "2026-10-21T21:20:59Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 21:09:36 GMT",
-      "source": "bbc_sport",
-      "title": "Rice strikes to earn Arsenal draw at Bayern",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crx23nx0vp8jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-21T21:20:59Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 18:21:00 BST",
-      "source": "sky_sports",
-      "title": "McCullum on Brook: Our relationship has really blossomed",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13601984/england-cricket-brendon-mccullum-believes-his-relationship-with-harry-brook-has-blossomed-over-the-past-18-months"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
           "after": 50,
           "before": 75
         },
@@ -6188,8 +5982,215 @@
       "title": "'Old Firm ready to compete for Hearts' McPake' - gossip",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/cry497vwgw1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 0
+        },
+        "news": {
+          "after": "",
+          "before": "Suspended until 5 Dec"
+        },
+        "status": {
+          "after": "a",
+          "before": "s"
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 106,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Thiago"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 81,
+          "before": 82
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 40,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Rogers"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 96,
+          "before": 97
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 154,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Palmer"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 65,
+          "before": 64
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 0
+        },
+        "news": {
+          "after": "",
+          "before": "Knee injury - Expected back 2 Dec"
+        },
+        "status": {
+          "after": "a",
+          "before": "i"
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 397,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Semenyo"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 76,
+          "before": 77
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 399,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Cherki"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 62,
+          "before": 61
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 453,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barnes"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 0
+        },
+        "news": {
+          "after": "Muscular injury - 50% chance of playing",
+          "before": "Muscular injury - Unknown return date"
+        },
+        "status": {
+          "after": "d",
+          "before": "i"
+        }
+      },
+      "detected_at": "2026-12-03T15:42:43Z",
+      "player_id": 552,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Brobbey"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 12:38:07 GMT",
+      "source": "bbc_sport",
+      "title": "Cardiff boss sickened by racist abuse of Cabango",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        1,
+        399
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:05:43 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 22:31:27 GMT",
+      "source": "bbc_sport",
+      "title": "Man City end winless run with victory over Leeds",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:59:19 GMT",
+      "source": "bbc_sport",
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:59:13 GMT",
+      "source": "bbc_sport",
+      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        411,
+        469
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 00:26:35 GMT",
+      "source": "bbc_sport",
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-03T15:42:43Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 13:46:00 GMT",
+      "source": "sky_sports",
+      "title": "McCullum: Post Bazball culture shift paved way for success in Australia",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/cricket/news/12040/13619604/brendon-mccullum-credits-culture-shift-for-englands-white-ball-success-in-australia-after-bazball-struggles"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-02T12:56:11Z"
+  "updated_at": "2026-12-03T15:42:43Z"
 }

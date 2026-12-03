@@ -3,13 +3,59 @@
   "items": [
     {
       "matched_player_ids": [
-        384,
-        385
+        249
       ],
-      "published_at_raw": "Wed, 02 Dec 2026 06:10:11 GMT",
+      "published_at_raw": "Thu, 03 Dec 2026 12:38:07 GMT",
       "source": "bbc_sport",
-      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss"
+      "title": "Cardiff boss sickened by racist abuse of Cabango",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        1,
+        399
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:05:43 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 22:31:27 GMT",
+      "source": "bbc_sport",
+      "title": "Man City end winless run with victory over Leeds",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:59:19 GMT",
+      "source": "bbc_sport",
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:59:13 GMT",
+      "source": "bbc_sport",
+      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        411,
+        469
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 00:26:35 GMT",
+      "source": "bbc_sport",
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -22,49 +68,12 @@
     },
     {
       "matched_player_ids": [
-        4,
-        384
-      ],
-      "published_at_raw": "Mon, 30 Nov 2026 00:05:05 GMT",
-      "source": "bbc_sport",
-      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Tue, 01 Dec 2026 06:47:55 GMT",
-      "source": "bbc_sport",
-      "title": "After yet more VAR controversy - is a challenge system the answer?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Sat, 28 Nov 2026 11:53:00 GMT",
-      "source": "bbc_sport",
-      "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "source": "bbc_sport",
-      "title": "Listen: Frick's biggest test yet? Midweek Premiership preview",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqzj98?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 08:25:53 GMT",
-      "source": "bbc_sport",
-      "title": "'Old Firm ready to compete for Hearts' McPake' - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cry497vwgw1jo?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Thu, 03 Dec 2026 13:46:00 GMT",
+      "source": "sky_sports",
+      "title": "McCullum: Post Bazball culture shift paved way for success in Australia",
+      "url": "https://www.skysports.com/cricket/news/12040/13619604/brendon-mccullum-credits-culture-shift-for-englands-white-ball-success-in-australia-after-bazball-struggles"
     }
   ],
   "schema_version": 1,
@@ -73,5 +82,5 @@
     "sky_sports"
   ],
   "target_event": 14,
-  "updated_at": "2026-12-02T12:56:11Z"
+  "updated_at": "2026-12-03T15:42:43Z"
 }
