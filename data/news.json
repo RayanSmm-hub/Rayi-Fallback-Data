@@ -3,34 +3,6 @@
   "items": [
     {
       "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Thu, 03 Dec 2026 12:38:07 GMT",
-      "source": "bbc_sport",
-      "title": "Cardiff boss sickened by racist abuse of Cabango",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        1,
-        399
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 23:05:43 GMT",
-      "source": "bbc_sport",
-      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 22:31:27 GMT",
-      "source": "bbc_sport",
-      "title": "Man City end winless run with victory over Leeds",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         368
       ],
       "published_at_raw": "Wed, 02 Dec 2026 23:59:19 GMT",
@@ -59,6 +31,34 @@
     },
     {
       "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 16:15:58 GMT",
+      "source": "bbc_sport",
+      "title": "Cardiff boss sickened by racist abuse of Cabango",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 16:14:38 GMT",
+      "source": "bbc_sport",
+      "title": "New Swansea boss offers Williams coaching role",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        1,
+        399
+      ],
+      "published_at_raw": "Wed, 02 Dec 2026 23:05:43 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Tue, 01 Dec 2026 19:34:05 GMT",
@@ -68,12 +68,48 @@
     },
     {
       "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 23:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
+      "url": "https://www.skysports.com/football/news/12040/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk"
+    },
+    {
+      "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Thu, 03 Dec 2026 13:46:00 GMT",
+      "published_at_raw": "Thu, 03 Dec 2026 19:00:00 GMT",
       "source": "sky_sports",
-      "title": "McCullum: Post Bazball culture shift paved way for success in Australia",
-      "url": "https://www.skysports.com/cricket/news/12040/13619604/brendon-mccullum-credits-culture-shift-for-englands-white-ball-success-in-australia-after-bazball-struggles"
+      "title": "Chelli: I deserved world title shot more than Hutchinson or Buatsi!",
+      "url": "https://www.skysports.com/boxing/news/12040/13619691/zak-chelli-i-deserved-world-title-shot-more-than-willy-hutchinson-or-joshua-buatsi-im-probably-the-best-in-britain"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 22:48:00 GMT",
+      "source": "sky_sports",
+      "title": "Story of Woods' round as he completes return to PGA Tour",
+      "url": "https://www.skysports.com/watch/video/13619782/tiger-woods-completes-pga-tour-return-story-of-woods-round"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 21:02:00 GMT",
+      "source": "sky_sports",
+      "title": "'We finally have a moment!' - Tiger rolls back the years with MONSTER putt",
+      "url": "https://www.skysports.com/watch/video/13619753/tiger-woods-holes-monster-47ft-putt-for-birdie-during-comeback"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 20:44:00 GMT",
+      "source": "sky_sports",
+      "title": "'Is that a good idea?!' - JT's caddie prods snake to safety with Tiger watching!",
+      "url": "https://www.skysports.com/watch/video/13619749/justin-thomas-caddie-prods-snake-to-safety-at-hero-world-challenge"
     }
   ],
   "schema_version": 1,
@@ -82,5 +118,5 @@
     "sky_sports"
   ],
   "target_event": 14,
-  "updated_at": "2026-12-03T15:42:43Z"
+  "updated_at": "2026-12-04T08:53:09Z"
 }

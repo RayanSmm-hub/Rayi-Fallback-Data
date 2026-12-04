@@ -1,128 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 50,
-          "before": 75
-        },
-        "news": {
-          "after": "Thigh injury - 50% chance of playing",
-          "before": "Thigh injury - 75% chance of playing"
-        }
-      },
-      "detected_at": "2026-10-22T00:07:11Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 61,
-          "before": 60
-        }
-      },
-      "detected_at": "2026-10-22T00:07:11Z",
-      "player_id": 346,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calvert-Lewin"
-    },
-    {
-      "detected_at": "2026-10-22T00:07:11Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Wed, 21 Oct 2026 22:51:56 GMT",
-      "source": "bbc_sport",
-      "title": "Saka injury 'does not look good' - how will Arsenal cope?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckg5j1zdn4m3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-22T10:27:23Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 10:00:00 BST",
-      "source": "sky_sports",
-      "title": "From the highest highs to the lowest lows: How Bjorn is rediscovering her best self",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13601848/nathalie-bjorn-chelsea-women-defender-on-her-incredible-injury-comeback-vice-captaincy-and-wsl-improvements"
-    },
-    {
-      "detected_at": "2026-10-22T15:31:41Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 10:28:21 GMT",
-      "source": "bbc_sport",
-      "title": "Third-longest serving manager in top 92 clubs Woodman leaves Bromley",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0541dzqe04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-22T15:31:41Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 09:51:00 BST",
-      "source": "sky_sports",
-      "title": "How will Arsenal cope without Saka?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13602180/how-will-arsenal-cope-without-injured-bukayo-saka-noni-madueke-and-max-dowman-in-frame-for-more-minutes"
-    },
-    {
-      "detected_at": "2026-10-22T23:00:02Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sun, 18 Oct 2026 16:13:45 GMT",
-      "source": "bbc_sport",
-      "title": "Man City remain unbeaten as Shaw scores twice against Brighton",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqrly0ly7j59o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-22T23:00:02Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 21:40:00 BST",
-      "source": "sky_sports",
-      "title": "'That's not enough for me' - Hamilton explains why he went against Ferrari strategy",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/f1/news/12040/13602364/lewis-hamilton-ferrari-driver-explains-taking-strategy-into-own-hands-in-singapore-ahead-of-united-states-gp"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 98,
-          "before": 97
-        }
-      },
-      "detected_at": "2026-10-23T01:25:24Z",
-      "player_id": 154,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Palmer"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 79,
-          "before": 78
-        }
-      },
-      "detected_at": "2026-10-23T01:25:24Z",
-      "player_id": 427,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Mbeumo"
-    },
-    {
       "detected_at": "2026-10-23T11:57:15Z",
       "matched_player_ids": [
         411
@@ -6189,8 +6067,126 @@
       "title": "McCullum: Post Bazball culture shift paved way for success in Australia",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/cricket/news/12040/13619604/brendon-mccullum-credits-culture-shift-for-englands-white-ball-success-in-australia-after-bazball-struggles"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 57,
+          "before": 58
+        }
+      },
+      "detected_at": "2026-12-04T08:53:09Z",
+      "player_id": 8,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calafiori"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 48,
+          "before": 49
+        }
+      },
+      "detected_at": "2026-12-04T08:53:09Z",
+      "player_id": 31,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Konsa"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 53,
+          "before": 52
+        }
+      },
+      "detected_at": "2026-12-04T08:53:09Z",
+      "player_id": 334,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Muharemović"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 56,
+          "before": 57
+        }
+      },
+      "detected_at": "2026-12-04T08:53:09Z",
+      "player_id": 542,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "E.Le Fée"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 16:14:38 GMT",
+      "source": "bbc_sport",
+      "title": "New Swansea boss offers Williams coaching role",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 23:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 19:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Chelli: I deserved world title shot more than Hutchinson or Buatsi!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/boxing/news/12040/13619691/zak-chelli-i-deserved-world-title-shot-more-than-willy-hutchinson-or-joshua-buatsi-im-probably-the-best-in-britain"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 22:48:00 GMT",
+      "source": "sky_sports",
+      "title": "Story of Woods' round as he completes return to PGA Tour",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13619782/tiger-woods-completes-pga-tour-return-story-of-woods-round"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 21:02:00 GMT",
+      "source": "sky_sports",
+      "title": "'We finally have a moment!' - Tiger rolls back the years with MONSTER putt",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13619753/tiger-woods-holes-monster-47ft-putt-for-birdie-during-comeback"
+    },
+    {
+      "detected_at": "2026-12-04T08:53:09Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 03 Dec 2026 20:44:00 GMT",
+      "source": "sky_sports",
+      "title": "'Is that a good idea?!' - JT's caddie prods snake to safety with Tiger watching!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13619749/justin-thomas-caddie-prods-snake-to-safety-at-hero-world-challenge"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:42:43Z"
+  "updated_at": "2026-12-04T08:53:09Z"
 }
