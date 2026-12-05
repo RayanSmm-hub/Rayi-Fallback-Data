@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 16:38:39 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Fri, 04 Dec 2026 22:51:24 GMT",
@@ -30,16 +39,6 @@
     },
     {
       "matched_player_ids": [
-        411,
-        469
-      ],
-      "published_at_raw": "Thu, 03 Dec 2026 00:26:35 GMT",
-      "source": "bbc_sport",
-      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         1,
         399
       ],
@@ -50,48 +49,30 @@
     },
     {
       "matched_player_ids": [
-        384
+        346
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 07:00:00 GMT",
+      "published_at_raw": "Sat, 05 Dec 2026 17:15:00 GMT",
       "source": "sky_sports",
-      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
-      "url": "https://www.skysports.com/football/news/12040/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on"
+      "title": "Calvert-Lewin's late strike snatches win for Leeds",
+      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Fri, 04 Dec 2026 16:30:00 GMT",
+      "published_at_raw": "Sat, 05 Dec 2026 16:20:00 GMT",
       "source": "sky_sports",
-      "title": "Woods remains last on day two of PGA Tour return",
-      "url": "https://www.skysports.com/golf/news/12040/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead"
+      "title": "Rose one off pace at Nedbank Golf Challenge with DeChambeau lurking",
+      "url": "https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Fri, 04 Dec 2026 16:31:00 GMT",
+      "published_at_raw": "Sat, 05 Dec 2026 14:06:00 GMT",
       "source": "sky_sports",
-      "title": "DeChambeau endures frustrating round as Rose climbs Nedbank leaderboard",
-      "url": "https://www.skysports.com/golf/news/12040/13619902/bryson-dechambeau-suffers-frustrating-second-round-finish-as-justin-rose-surges-up-nedbank-golf-challenge-leaderboard"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Fri, 04 Dec 2026 16:54:00 GMT",
-      "source": "sky_sports",
-      "title": "Williams' points haul spurs Bristol to scintillating win over rivals Bath",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13620019/bristol-38-26-bath-james-williams-stars-as-bears-leapfrog-west-country-rivals-in-gallagher-prem"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Azim lines up world title fight after dominant win",
-      "url": "https://www.skysports.com/boxing/news/12040/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena"
+      "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
+      "url": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass"
     }
   ],
   "schema_version": 1,
@@ -99,6 +80,6 @@
     "bbc_sport",
     "sky_sports"
   ],
-  "target_event": 14,
-  "updated_at": "2026-12-05T08:50:14Z"
+  "target_event": 15,
+  "updated_at": "2026-12-05T17:47:40Z"
 }

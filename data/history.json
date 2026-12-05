@@ -1,56 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 42,
-          "before": 43
-        }
-      },
-      "detected_at": "2026-10-23T23:20:37Z",
-      "player_id": 423,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Shaw"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 117,
-          "before": 118
-        }
-      },
-      "detected_at": "2026-10-23T23:20:37Z",
-      "player_id": 426,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "B.Fernandes"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 44,
-          "before": 45
-        }
-      },
-      "detected_at": "2026-10-23T23:20:37Z",
-      "player_id": 496,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Kinsky"
-    },
-    {
-      "detected_at": "2026-10-23T23:20:37Z",
-      "matched_player_ids": [
-        259
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 22:15:29 GMT",
-      "source": "bbc_sport",
-      "title": "'It doesn't make sense' - Glasner confused after Diop avoids red card",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8ly03l6klzpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-10-23T23:20:37Z",
       "matched_player_ids": [
         259
@@ -6173,8 +6123,52 @@
       "title": "Azim lines up world title fight after dominant win",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/boxing/news/12040/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena"
+    },
+    {
+      "detected_at": "2026-12-05T17:47:40Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 16:38:39 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T17:47:40Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 17:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin's late strike snatches win for Leeds",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579"
+    },
+    {
+      "detected_at": "2026-12-05T17:47:40Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 16:20:00 GMT",
+      "source": "sky_sports",
+      "title": "Rose one off pace at Nedbank Golf Challenge with DeChambeau lurking",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead"
+    },
+    {
+      "detected_at": "2026-12-05T17:47:40Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 14:06:00 GMT",
+      "source": "sky_sports",
+      "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T08:50:14Z"
+  "updated_at": "2026-12-05T17:47:40Z"
 }
