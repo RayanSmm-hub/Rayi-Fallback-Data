@@ -2,151 +2,6 @@
   "events": [
     {
       "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": 50
-        },
-        "news": {
-          "after": "Thigh injury - Unknown return date",
-          "before": "Thigh injury - 50% chance of playing"
-        },
-        "status": {
-          "after": "i",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-10-23T16:52:49Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 50,
-          "before": null
-        },
-        "news": {
-          "after": "Foot injury - 50% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-23T16:52:49Z",
-      "player_id": 346,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calvert-Lewin"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 14:09:36 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal fear Saka could be out for two months",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyql6v5q82o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 08 May 2026 21:02:30 GMT",
-      "source": "bbc_sport",
-      "title": "Coming soon: Sir David Attenborough's next great ocean journey",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/iplayer/episodes/m002zl60/watch/p0phnw1z?at_mid=0Q85UjCr2P&at_campaign=BBC_Extended_Trailer_Blue_Planet_III&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002zl60&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=awareness&at_link_title=BBC_Extended_Trailer_Blue_Planet_III&at_bbc_team=BBC"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 17:30:00 BST",
-      "source": "sky_sports",
-      "title": "Burning Up backed to rise to Futurity challenge",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/racing/news/12040/13602715/racing-tips-burning-up-backed-to-rise-to-futurity-challenge"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 12:10:00 BST",
-      "source": "sky_sports",
-      "title": "Forest latest: Williams on goal struggles, new role and recovery under Glasner",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 09:39:00 BST",
-      "source": "sky_sports",
-      "title": "Defiant Carrick denies dressing room divide and backs himself to turn Man Utd around",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13602589/man-utd-boss-michael-carrick-insists-there-is-no-divide-despite-bruno-fernandes-criticism"
-    },
-    {
-      "detected_at": "2026-10-23T16:52:49Z",
-      "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 13:15:00 BST",
-      "source": "sky_sports",
-      "title": "Liverpool latest: Barcola, Munoz, Szoboszlai updates ahead of Brighton clash",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "detected_at": "2026-10-23T20:13:48Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 20:20:00 BST",
-      "source": "sky_sports",
-      "title": "Williams volleys Forest in front at Ipswich!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13602847/goal-n-williams-13-ipswich-0-0-nottm-forest"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 62,
-          "before": 61
-        }
-      },
-      "detected_at": "2026-10-23T23:20:37Z",
-      "player_id": 1,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Raya"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 95,
-          "before": 96
-        }
-      },
-      "detected_at": "2026-10-23T23:20:37Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "changes": {
         "now_cost": {
           "after": 63,
           "before": 62
@@ -6185,8 +6040,145 @@
       "title": "Brentford latest: Thiago  in 'really good place' to return for Man City visit",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 82,
+          "before": 81
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 4,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gabriel"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 39,
+          "before": 40
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 58,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Forster"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 70,
+          "before": 69
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 59,
+          "before": 60
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 94,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Schade"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 62,
+          "before": 61
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 52,
+          "before": 51
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 385,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Trafford"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 70,
+          "before": 71
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 367,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gakpo"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 63,
+          "before": 62
+        }
+      },
+      "detected_at": "2026-12-05T00:42:46Z",
+      "player_id": 453,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barnes"
+    },
+    {
+      "detected_at": "2026-12-05T00:42:46Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Fri, 04 Dec 2026 22:51:24 GMT",
+      "source": "bbc_sport",
+      "title": "European giants eye Donnarumma - Saturday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T00:42:46Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 04 Dec 2026 16:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Woods remains last on day two of PGA Tour return",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/golf/news/12040/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead"
+    },
+    {
+      "detected_at": "2026-12-05T00:42:46Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Fri, 04 Dec 2026 16:54:00 GMT",
+      "source": "sky_sports",
+      "title": "Williams' points haul spurs Bristol to scintillating win over rivals Bath",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13620019/bristol-38-26-bath-james-williams-stars-as-bears-leapfrog-west-country-rivals-in-gallagher-prem"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-04T17:45:33Z"
+  "updated_at": "2026-12-05T00:42:46Z"
 }

@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Fri, 04 Dec 2026 22:51:24 GMT",
+      "source": "bbc_sport",
+      "title": "European giants eye Donnarumma - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         368
       ],
       "published_at_raw": "Wed, 02 Dec 2026 23:59:19 GMT",
@@ -41,12 +50,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        449
       ],
-      "published_at_raw": "Tue, 01 Dec 2026 19:34:05 GMT",
-      "source": "bbc_sport",
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Fri, 04 Dec 2026 16:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Woods remains last on day two of PGA Tour return",
+      "url": "https://www.skysports.com/golf/news/12040/13620008/pga-tour-tiger-woods-remains-last-on-day-two-of-hero-world-championship-as-scottie-scheffler-matt-fitzpatrick-chase-lead"
     },
     {
       "matched_player_ids": [
@@ -54,8 +63,17 @@
       ],
       "published_at_raw": "Fri, 04 Dec 2026 16:31:00 GMT",
       "source": "sky_sports",
-      "title": "DeChambeau endures frustrating second round as Rose climbs Nedbank leaderboard",
+      "title": "DeChambeau endures frustrating round as Rose climbs Nedbank leaderboard",
       "url": "https://www.skysports.com/golf/news/12040/13619902/bryson-dechambeau-suffers-frustrating-second-round-finish-as-justin-rose-surges-up-nedbank-golf-challenge-leaderboard"
+    },
+    {
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Fri, 04 Dec 2026 16:54:00 GMT",
+      "source": "sky_sports",
+      "title": "Williams' points haul spurs Bristol to scintillating win over rivals Bath",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13620019/bristol-38-26-bath-james-williams-stars-as-bears-leapfrog-west-country-rivals-in-gallagher-prem"
     },
     {
       "matched_player_ids": [
@@ -82,5 +100,5 @@
     "sky_sports"
   ],
   "target_event": 14,
-  "updated_at": "2026-12-04T17:45:33Z"
+  "updated_at": "2026-12-05T00:42:46Z"
 }
