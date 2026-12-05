@@ -3,39 +3,57 @@
   "items": [
     {
       "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 21:58:18 GMT",
+      "source": "bbc_sport",
+      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:39:11 GMT",
+      "source": "bbc_sport",
+      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:46:16 GMT",
+      "source": "bbc_sport",
+      "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 16:38:39 GMT",
+      "published_at_raw": "Sat, 05 Dec 2026 19:40:41 GMT",
+      "source": "bbc_sport",
+      "title": "Pochettino credits players after 'tough' day",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
+      "source": "bbc_sport",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 19:27:35 GMT",
       "source": "bbc_sport",
       "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Fri, 04 Dec 2026 22:51:24 GMT",
-      "source": "bbc_sport",
-      "title": "European giants eye Donnarumma - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 23:59:19 GMT",
-      "source": "bbc_sport",
-      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Wed, 02 Dec 2026 23:59:13 GMT",
-      "source": "bbc_sport",
-      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -49,30 +67,48 @@
     },
     {
       "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:13:00 GMT",
+      "source": "sky_sports",
+      "title": "Thiago taps in LATE equaliser against Man City",
+      "url": "https://www.skysports.com/watch/video/13620619/brentford-1-1-manchester-city-premier-league-highlights"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 20:45:00 GMT",
+      "source": "sky_sports",
+      "title": "'More intuitive' Woods shoots his best round of week at Hero World Challenge",
+      "url": "https://www.skysports.com/golf/news/12040/13620316/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
+    },
+    {
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 21:58:00 GMT",
+      "source": "sky_sports",
+      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
+      "url": "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 18:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580"
+    },
+    {
+      "matched_player_ids": [
         346
       ],
       "published_at_raw": "Sat, 05 Dec 2026 17:15:00 GMT",
       "source": "sky_sports",
       "title": "Calvert-Lewin's late strike snatches win for Leeds",
       "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 16:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Rose one off pace at Nedbank Golf Challenge with DeChambeau lurking",
-      "url": "https://www.skysports.com/golf/news/12040/13620360/nedbank-golf-challenge-justin-rose-one-shot-adrift-ahead-of-final-round-with-bryson-dechambeau-five-strokes-off-lead"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 14:06:00 GMT",
-      "source": "sky_sports",
-      "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
-      "url": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass"
     }
   ],
   "schema_version": 1,
@@ -81,5 +117,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-05T17:47:40Z"
+  "updated_at": "2026-12-05T23:53:19Z"
 }

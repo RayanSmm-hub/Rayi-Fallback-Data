@@ -1,147 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-23T23:20:37Z",
-      "matched_player_ids": [
-        259
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 22:52:00 BST",
-      "source": "sky_sports",
-      "title": "'A clear red' - Should Ipswich's Diop have been sent off?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13602915/ipswichs-issa-diop-escaped-a-red-card-for-a-foul-on-nottingham-forests-james-mcatee-but-was-it-the-right-call"
-    },
-    {
-      "detected_at": "2026-10-23T23:20:37Z",
-      "matched_player_ids": [
-        259
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 22:56:00 BST",
-      "source": "sky_sports",
-      "title": "Did Diop deny a clear goalscoring opportunity?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13602919/did-issa-diop-deny-james-mcatee-a-clear-goalscoring-opportunity"
-    },
-    {
-      "detected_at": "2026-10-23T23:20:37Z",
-      "matched_player_ids": [
-        259
-      ],
-      "published_at_raw": "Fri, 23 Oct 2026 22:47:00 BST",
-      "source": "sky_sports",
-      "title": "Glasner and O'Neil's contrasting views on Diop's controversial foul",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13602911/oliver-glasner-and-gary-oneils-contrasting-views-on-issa-diops-controversial-foul"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Arm injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-24T01:49:53Z",
-      "player_id": 469,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "N.Williams"
-    },
-    {
-      "detected_at": "2026-10-24T11:54:14Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Sat, 24 Oct 2026 11:27:40 GMT",
-      "source": "bbc_sport",
-      "title": "Barnsley legend Barry 'Spud' Murphy dies",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyqljyyg1lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-24T15:31:12Z",
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 24 Oct 2026 15:05:45 GMT",
-      "source": "bbc_sport",
-      "title": "Man City's leaky defence highlights Donnarumma & Guehi struggles",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kg7z700k7jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-24T15:31:12Z",
-      "matched_player_ids": [
-        10,
-        469
-      ],
-      "published_at_raw": "Sat, 24 Oct 2026 15:03:37 GMT",
-      "source": "bbc_sport",
-      "title": "'It's harsh' - was Arsenal's winning penalty a controversial decision?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw62ylp68m4po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-24T15:31:12Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Thu, 22 Oct 2026 15:17:00 BST",
-      "source": "sky_sports",
-      "title": "Gabriel extends Arsenal's lead vs Everton LIVE!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/arsenal-vs-everton/live/559514"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Hip injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-24T18:37:20Z",
-      "player_id": 8,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calafiori"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-10-24T18:37:20Z",
-      "player_id": 165,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "João Pedro"
-    },
-    {
       "detected_at": "2026-10-24T18:37:20Z",
       "matched_player_ids": [
         154
@@ -6167,8 +6026,128 @@
       "title": "DeChambeau angered by prankster before a golfing masterclass by fan!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13620270/bryson-angered-by-prankster-before-being-taught-a-golfing-masterclass"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 100
+        },
+        "news": {
+          "after": "Unspecified injury - 50% chance of playing",
+          "before": ""
+        },
+        "status": {
+          "after": "d",
+          "before": "a"
+        }
+      },
+      "detected_at": "2026-12-05T23:53:19Z",
+      "player_id": 423,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Shaw"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 21:58:18 GMT",
+      "source": "bbc_sport",
+      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:39:11 GMT",
+      "source": "bbc_sport",
+      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:46:16 GMT",
+      "source": "bbc_sport",
+      "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 19:40:41 GMT",
+      "source": "bbc_sport",
+      "title": "Pochettino credits players after 'tough' day",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
+      "source": "bbc_sport",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 22:13:00 GMT",
+      "source": "sky_sports",
+      "title": "Thiago taps in LATE equaliser against Man City",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13620619/brentford-1-1-manchester-city-premier-league-highlights"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 20:45:00 GMT",
+      "source": "sky_sports",
+      "title": "'More intuitive' Woods shoots his best round of week at Hero World Challenge",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/golf/news/12040/13620316/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 21:58:00 GMT",
+      "source": "sky_sports",
+      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city"
+    },
+    {
+      "detected_at": "2026-12-05T23:53:19Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 18:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:47:40Z"
+  "updated_at": "2026-12-05T23:53:19Z"
 }
