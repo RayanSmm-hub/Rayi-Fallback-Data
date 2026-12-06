@@ -12,6 +12,15 @@
     },
     {
       "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
+      "source": "bbc_sport",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         106
       ],
       "published_at_raw": "Sat, 05 Dec 2026 22:39:11 GMT",
@@ -30,30 +39,21 @@
     },
     {
       "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 05 Dec 2026 23:54:53 GMT",
+      "source": "bbc_sport",
+      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sat, 05 Dec 2026 19:40:41 GMT",
       "source": "bbc_sport",
       "title": "Pochettino credits players after 'tough' day",
       "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
-      "source": "bbc_sport",
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 19:27:35 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -100,15 +100,6 @@
       "source": "sky_sports",
       "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
       "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 17:15:00 GMT",
-      "source": "sky_sports",
-      "title": "Calvert-Lewin's late strike snatches win for Leeds",
-      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579"
     }
   ],
   "schema_version": 1,
@@ -117,5 +108,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-05T23:53:19Z"
+  "updated_at": "2026-12-06T06:14:05Z"
 }
