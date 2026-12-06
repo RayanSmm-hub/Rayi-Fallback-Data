@@ -3,21 +3,12 @@
   "items": [
     {
       "matched_player_ids": [
-        106
+        496
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 21:58:18 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 07:45:34 GMT",
       "source": "bbc_sport",
-      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
-      "source": "bbc_sport",
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+      "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -57,49 +48,39 @@
     },
     {
       "matched_player_ids": [
-        1,
-        399
+        106
       ],
-      "published_at_raw": "Wed, 02 Dec 2026 23:05:43 GMT",
+      "published_at_raw": "Sat, 05 Dec 2026 21:58:18 GMT",
       "source": "bbc_sport",
-      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss"
+      "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        106
+        346
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 22:13:00 GMT",
-      "source": "sky_sports",
-      "title": "Thiago taps in LATE equaliser against Man City",
-      "url": "https://www.skysports.com/watch/video/13620619/brentford-1-1-manchester-city-premier-league-highlights"
+      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
+      "source": "bbc_sport",
+      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 20:45:00 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 15:30:00 GMT",
       "source": "sky_sports",
-      "title": "'More intuitive' Woods shoots his best round of week at Hero World Challenge",
-      "url": "https://www.skysports.com/golf/news/12040/13620316/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
+      "title": "Woods in action on final day of Hero World Challenge LIVE!",
+      "url": "https://www.skysports.com/golf/live-blog/12040/13620808/hero-world-challenge-final-round-live-tiger-woods-in-action-as-scottie-scheffler-targets-third-title-in-four-years"
     },
     {
       "matched_player_ids": [
-        106
+        449
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 21:58:00 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 15:30:00 GMT",
       "source": "sky_sports",
-      "title": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "url": "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 05 Dec 2026 18:35:00 GMT",
-      "source": "sky_sports",
-      "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
-      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580"
+      "title": "DeChambeau falls short as Puig pips Rose in Sun City thriller",
+      "url": "https://www.skysports.com/golf/news/12040/13620650/dp-world-tour-david-puig-pips-justin-rose-to-nedbank-golf-challenge-win-as-bryson-dechambeau-finishes-four-back"
     }
   ],
   "schema_version": 1,
@@ -108,5 +89,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-06T06:14:05Z"
+  "updated_at": "2026-12-06T15:53:46Z"
 }
