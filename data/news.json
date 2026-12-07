@@ -12,6 +12,15 @@
     },
     {
       "matched_player_ids": [
+        226
+      ],
+      "published_at_raw": "Mon, 07 Dec 2026 12:04:07 GMT",
+      "source": "bbc_sport",
+      "title": "Pickford fined £86k for careless driving in Lamborghini",
+      "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         26
       ],
       "published_at_raw": "Sun, 06 Dec 2026 18:29:57 GMT",
@@ -33,82 +42,37 @@
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
-      "source": "bbc_sport",
-      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 19:46:28 GMT",
-      "source": "bbc_sport",
-      "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 07 Dec 2026 11:37:00 GMT",
+      "source": "sky_sports",
+      "title": "McLaren weighing up possible penalty challenge",
+      "url": "https://www.skysports.com/f1/news/12040/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 20:16:47 GMT",
-      "source": "bbc_sport",
-      "title": "Hallgrimsson pleased by four-team qualifying group",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 07 Dec 2026 10:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Stoke have won the most league games in top four divisions - is this their season?",
+      "url": "https://www.skysports.com/football/news/12040/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return"
     },
     {
       "matched_player_ids": [
-        346
+        385
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 20:32:02 GMT",
-      "source": "bbc_sport",
-      "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 07 Dec 2026 10:37:00 GMT",
+      "source": "sky_sports",
+      "title": "Merson: I can't believe Coventry played the game at Man Utd",
+      "url": "https://www.skysports.com/football/news/12040/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "published_at_raw": "Mon, 07 Dec 2026 11:50:00 GMT",
       "source": "sky_sports",
-      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
-      "url": "https://www.skysports.com/golf/news/12040/13621014/tiger-woods-wants-to-climb-again-but-knows-there-is-lots-of-work-to-do-after-finishing-last-on-pga-tour-golf-return"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 22:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Clinical Scheffler wins Hero World Challenge as Tiger flickers while coming last",
-      "url": "https://www.skysports.com/golf/news/12040/13621008/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 18:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Gabriel header denies Spurs north London derby win",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 18:37:00 GMT",
-      "source": "sky_sports",
-      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
-      "url": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 18:06:00 GMT",
-      "source": "sky_sports",
-      "title": "Gabriel heads home Rice free-kick to equalise!",
-      "url": "https://www.skysports.com/watch/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal"
+      "title": "Ref Watch: Was Mykolenko lucky to avoid a red card for his challenge on King?",
+      "url": "https://www.skysports.com/watch/video/13621151/ref-watch-was-vitalii-mykolenko-lucky-to-avoid-sending-off-for-challenge-on-josh-king"
     }
   ],
   "schema_version": 1,
@@ -117,5 +81,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-07T04:03:18Z"
+  "updated_at": "2026-12-07T15:59:08Z"
 }
