@@ -21,15 +21,6 @@
     },
     {
       "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
-      "source": "bbc_sport",
-      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         40,
         154
       ],
@@ -42,10 +33,10 @@
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 20:16:47 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
       "source": "bbc_sport",
-      "title": "Hallgrimsson pleased by four-team qualifying group",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss"
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -58,12 +49,12 @@
     },
     {
       "matched_player_ids": [
-        346
+        449
       ],
-      "published_at_raw": "Sat, 05 Dec 2026 23:54:53 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 20:16:47 GMT",
       "source": "bbc_sport",
-      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss"
+      "title": "Hallgrimsson pleased by four-team qualifying group",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -73,6 +64,15 @@
       "source": "bbc_sport",
       "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
       "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
+      "url": "https://www.skysports.com/golf/news/12040/13621014/tiger-woods-wants-to-climb-again-but-knows-there-is-lots-of-work-to-do-after-finishing-last-on-pga-tour-golf-return"
     },
     {
       "matched_player_ids": [
@@ -117,5 +117,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-06T22:39:52Z"
+  "updated_at": "2026-12-07T04:03:18Z"
 }

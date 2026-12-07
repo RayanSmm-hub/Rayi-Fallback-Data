@@ -1,65 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-25T19:54:08Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 25 Oct 2026 16:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Carrick drops Fernandes only to see Man Utd humbled by Bournemouth",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/manchester-united-vs-bournemouth/report/559522"
-    },
-    {
-      "detected_at": "2026-10-25T22:21:01Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 25 Oct 2026 20:00:19 GMT",
-      "source": "bbc_sport",
-      "title": "Pressure intensifies on Carrick as Man Utd lose to Bournemouth",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq0mepm1d774o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-25T22:21:01Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Sun, 25 Oct 2026 20:00:09 GMT",
-      "source": "bbc_sport",
-      "title": "Liverpool earn first league win at Anfield with victory over Brighton",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm3vq1vpv6zno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 47,
-          "before": 46
-        }
-      },
-      "detected_at": "2026-10-26T00:34:41Z",
-      "player_id": 31,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Konsa"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 56,
-          "before": 57
-        }
-      },
-      "detected_at": "2026-10-26T00:34:41Z",
-      "player_id": 249,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Barry"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 51,
@@ -6136,8 +6077,71 @@
       "title": "Gabriel heads home Rice free-kick to equalise!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13620920/goal-gabriel-74-tottenham-hotspur-1-1-arsenal"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 63,
+          "before": 62
+        }
+      },
+      "detected_at": "2026-12-07T04:03:18Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 94,
+          "before": 95
+        }
+      },
+      "detected_at": "2026-12-07T04:03:18Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 75,
+          "before": 76
+        }
+      },
+      "detected_at": "2026-12-07T04:03:18Z",
+      "player_id": 399,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Cherki"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 158,
+          "before": 157
+        }
+      },
+      "detected_at": "2026-12-07T04:03:18Z",
+      "player_id": 411,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Haaland"
+    },
+    {
+      "detected_at": "2026-12-07T04:03:18Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/golf/news/12040/13621014/tiger-woods-wants-to-climb-again-but-knows-there-is-lots-of-work-to-do-after-finishing-last-on-pga-tour-golf-return"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T22:39:52Z"
+  "updated_at": "2026-12-07T04:03:18Z"
 }
