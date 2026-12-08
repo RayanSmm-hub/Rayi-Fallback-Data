@@ -3,6 +3,24 @@
   "items": [
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 12:54:30 GMT",
+      "source": "bbc_sport",
+      "title": "Football's hidden climate costs - could clubs go out of business?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 11:01:45 GMT",
+      "source": "bbc_sport",
+      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         411
       ],
       "published_at_raw": "Mon, 07 Dec 2026 21:16:15 GMT",
@@ -18,51 +36,6 @@
       "source": "bbc_sport",
       "title": "Late Gabriel header rescues point for Arsenal against Spurs",
       "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        226
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 12:04:07 GMT",
-      "source": "bbc_sport",
-      "title": "Pickford fined £86k for careless driving in Lamborghini",
-      "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 18:00:00 GMT",
-      "source": "sky_sports",
-      "title": "What's next for Tiger? How Woods' comeback could set up big 2027",
-      "url": "https://www.skysports.com/golf/news/12040/13621233/where-will-tiger-woods-play-in-2027-how-pga-tour-return-and-pga-tour-champions-debut-could-follow-after-fresh-comeback"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 17:30:00 GMT",
-      "source": "sky_sports",
-      "title": "'She needs her A-game' - Could Greaves shock Wade in Worlds opener?",
-      "url": "https://www.skysports.com/darts/news/12040/13621150/world-darts-championship-could-beau-greaves-shock-james-wade-in-blockbuster-opener-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 11:37:00 GMT",
-      "source": "sky_sports",
-      "title": "McLaren weighing up possible penalty challenge",
-      "url": "https://www.skysports.com/f1/news/12040/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 10:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Stoke have won the most league games in top four divisions - is this their season?",
-      "url": "https://www.skysports.com/football/news/12040/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return"
     }
   ],
   "schema_version": 1,
@@ -71,5 +44,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-08T04:56:02Z"
+  "updated_at": "2026-12-08T16:22:50Z"
 }

@@ -1,6 +1,6 @@
 {
   "_fallback_meta": {
-    "captured_at": "2026-12-08T04:56:02Z",
+    "captured_at": "2026-12-08T16:22:50Z",
     "last_good": true,
     "source": "rayi_public_consumer_read",
     "target_event": 15
@@ -320,7 +320,7 @@
       "position": 3,
       "price_tenths": 70,
       "projection_variant": "1a5086bdf536cdc134d910d667ad27feff29c9a0295d09156a4909057c9161da",
-      "status": "i",
+      "status": "d",
       "team_id": 14,
       "uncertainty": 0.37,
       "xpts": 0
@@ -918,7 +918,7 @@
       "ok": true,
       "primary_verified": false,
       "source": "NONE",
-      "staged_plan": true,
+      "staged_plan": false,
       "version": "rayi_decision_contract_v3"
     },
     "decision_source_class": "NOT_LOCKED",
@@ -1020,9 +1020,12 @@
         94,
         165
       ],
-      "stale": false,
+      "stale": true,
+      "stale_at": "2026-12-08T16:21:00.525316+00:00",
+      "stale_reason": "Material planning inputs changed. Ray.i is rebuilding the decision.",
       "status": "PLAN_READY",
-      "status_label": "SIMULATION PLAN · T-3H",
+      "status_label": "STALE · UPDATE REQUIRED",
+      "superseded_by_snapshot": "0f38c259f291dc2117899f711c177f3e7d4a28e1d27165377fe200a72d86b524",
       "target_event": 15,
       "transfers": [
         {
@@ -1146,9 +1149,12 @@
         94,
         165
       ],
-      "stale": false,
+      "stale": true,
+      "stale_at": "2026-12-08T16:21:00.525316+00:00",
+      "stale_reason": "Material planning inputs changed. Ray.i is rebuilding the decision.",
       "status": "PLAN_READY",
-      "status_label": "SIMULATION PLAN · T-3H",
+      "status_label": "STALE · UPDATE REQUIRED",
+      "superseded_by_snapshot": "0f38c259f291dc2117899f711c177f3e7d4a28e1d27165377fe200a72d86b524",
       "target_event": 15,
       "transfers": [
         {
@@ -1249,7 +1255,7 @@
     "team_value_basis": "SELL_VALUE_PLUS_BANK",
     "team_value_tenths": 991,
     "type": "RAYI",
-    "updated_at": "2026-12-08T04:37:47.415644+00:00"
+    "updated_at": "2026-12-08T16:21:00.525316+00:00"
   },
   "timeline": [
     {
@@ -2152,14 +2158,14 @@
       "outcome_final": true,
       "outcome_phase": "FINAL",
       "rank": {
-        "captured_at": "2026-12-08T04:20:15.785898+00:00",
+        "captured_at": "2026-12-08T15:50:15.963674+00:00",
         "delta_vs_average": -2,
         "gw_average": 48,
         "gw_points": 46,
-        "rank_best": 8065932,
+        "rank_best": 8065922,
         "rank_type": "equivalent",
         "rank_value": null,
-        "rank_worst": 8095215,
+        "rank_worst": 8095205,
         "source": "official_fpl_overall_points_threshold_v2_final",
         "total_points": 655
       },
@@ -2189,7 +2195,7 @@
       "outcome_final": false,
       "rank": null,
       "status": "open",
-      "status_label": "SIMULATION PLAN · T-3H",
+      "status_label": "STALE · UPDATE REQUIRED",
       "transfers": [],
       "updated_at": "2026-12-07T04:47:59.641209+00:00",
       "vice_captain_id": null

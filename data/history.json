@@ -2,41 +2,6 @@
   "events": [
     {
       "changes": {
-        "now_cost": {
-          "after": 48,
-          "before": 49
-        }
-      },
-      "detected_at": "2026-10-27T02:19:30Z",
-      "player_id": 412,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Lammens"
-    },
-    {
-      "detected_at": "2026-10-27T02:19:30Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Mon, 26 Oct 2026 23:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Thunder's Williams requires surgery for broken leg and dislocated ankle",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/basketball/news/12040/13604207/jalen-williams-oklahoma-city-thunder-star-requires-surgery-for-broken-leg-and-dislocated-ankle"
-    },
-    {
-      "detected_at": "2026-10-27T08:14:38Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Tue, 27 Oct 2026 07:22:04 GMT",
-      "source": "bbc_sport",
-      "title": "No Saliba, no problem - Konsa stepping up for Arsenal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw5ynr87jdr0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
         "chance_of_playing_next_round": {
           "after": 0,
           "before": 75
@@ -6145,8 +6110,51 @@
       "title": "'She needs her A-game' - Could Greaves shock Wade in Worlds opener?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13621150/world-darts-championship-could-beau-greaves-shock-james-wade-in-blockbuster-opener-at-alexandra-palace"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 0
+        },
+        "news": {
+          "after": "Calf injury - 50% chance of playing",
+          "before": "Calf injury - Expected back 12 Dec"
+        },
+        "status": {
+          "after": "d",
+          "before": "i"
+        }
+      },
+      "detected_at": "2026-12-08T16:22:50Z",
+      "player_id": 367,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gakpo"
+    },
+    {
+      "detected_at": "2026-12-08T16:22:50Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 12:54:30 GMT",
+      "source": "bbc_sport",
+      "title": "Football's hidden climate costs - could clubs go out of business?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-08T16:22:50Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 11:01:45 GMT",
+      "source": "bbc_sport",
+      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T04:56:02Z"
+  "updated_at": "2026-12-08T16:22:50Z"
 }
