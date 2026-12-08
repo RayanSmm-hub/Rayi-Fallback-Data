@@ -1,77 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-26T12:24:42Z",
-      "matched_player_ids": [
-        259,
-        449
-      ],
-      "published_at_raw": "Mon, 26 Oct 2026 11:38:00 GMT",
-      "source": "sky_sports",
-      "title": "Should Ipswich's Diop have seen red vs Forest",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13603951/ref-watch-should-ipswichs-issa-diop-have-seen-red-vs-nottingham-forest"
-    },
-    {
-      "detected_at": "2026-10-26T12:24:42Z",
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Mon, 26 Oct 2026 11:18:00 GMT",
-      "source": "sky_sports",
-      "title": "'That's violent conduct' - Should Rogers have been sent off for Gallagher foul?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13603948/ref-watch-should-morgan-rogers-have-been-sent-off-for-conor-gallagher-foul"
-    },
-    {
-      "detected_at": "2026-10-26T12:24:42Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Mon, 26 Oct 2026 11:13:00 GMT",
-      "source": "sky_sports",
-      "title": "'He knows what he's doing!' - Ref Watch debate Palmer's red card against Spurs",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13603947/ref-watch-was-cole-palmers-sending-off-against-spurs-the-right-decision"
-    },
-    {
-      "detected_at": "2026-10-26T18:49:24Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Mon, 26 Oct 2026 14:12:43 GMT",
-      "source": "bbc_sport",
-      "title": "Which game will Chelsea's Palmer miss after red card?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4g1q54pj20o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 64,
-          "before": 63
-        }
-      },
-      "detected_at": "2026-10-27T02:19:30Z",
-      "player_id": 68,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Tavernier"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 57,
-          "before": 58
-        }
-      },
-      "detected_at": "2026-10-27T02:19:30Z",
-      "player_id": 391,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gvardiol"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 48,
@@ -6144,8 +6073,80 @@
       "title": "Ref Watch: Was Mykolenko lucky to avoid a red card for his challenge on King?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13621151/ref-watch-was-vitalii-mykolenko-lucky-to-avoid-sending-off-for-challenge-on-josh-king"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 52,
+          "before": 53
+        }
+      },
+      "detected_at": "2026-12-08T04:56:02Z",
+      "player_id": 10,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "White"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 56,
+          "before": 57
+        }
+      },
+      "detected_at": "2026-12-08T04:56:02Z",
+      "player_id": 569,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gonzalo"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 80,
+          "before": 79
+        }
+      },
+      "detected_at": "2026-12-08T04:56:02Z",
+      "player_id": 480,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gibbs-White"
+    },
+    {
+      "detected_at": "2026-12-08T04:56:02Z",
+      "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Mon, 07 Dec 2026 21:16:15 GMT",
+      "source": "bbc_sport",
+      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-08T04:56:02Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 07 Dec 2026 18:00:00 GMT",
+      "source": "sky_sports",
+      "title": "What's next for Tiger? How Woods' comeback could set up big 2027",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/golf/news/12040/13621233/where-will-tiger-woods-play-in-2027-how-pga-tour-return-and-pga-tour-champions-debut-could-follow-after-fresh-comeback"
+    },
+    {
+      "detected_at": "2026-12-08T04:56:02Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Mon, 07 Dec 2026 17:30:00 GMT",
+      "source": "sky_sports",
+      "title": "'She needs her A-game' - Could Greaves shock Wade in Worlds opener?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13621150/world-darts-championship-could-beau-greaves-shock-james-wade-in-blockbuster-opener-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-07T15:59:08Z"
+  "updated_at": "2026-12-08T04:56:02Z"
 }

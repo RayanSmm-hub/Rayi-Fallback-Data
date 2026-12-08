@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Mon, 07 Dec 2026 21:16:15 GMT",
+      "source": "bbc_sport",
+      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         4
       ],
       "published_at_raw": "Sun, 06 Dec 2026 20:00:11 GMT",
@@ -21,22 +30,21 @@
     },
     {
       "matched_player_ids": [
-        26
+        449
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 18:29:57 GMT",
-      "source": "bbc_sport",
-      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 07 Dec 2026 18:00:00 GMT",
+      "source": "sky_sports",
+      "title": "What's next for Tiger? How Woods' comeback could set up big 2027",
+      "url": "https://www.skysports.com/golf/news/12040/13621233/where-will-tiger-woods-play-in-2027-how-pga-tour-return-and-pga-tour-champions-debut-could-follow-after-fresh-comeback"
     },
     {
       "matched_player_ids": [
-        40,
-        154
+        306
       ],
-      "published_at_raw": "Sun, 06 Dec 2026 17:00:14 GMT",
-      "source": "bbc_sport",
-      "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Mon, 07 Dec 2026 17:30:00 GMT",
+      "source": "sky_sports",
+      "title": "'She needs her A-game' - Could Greaves shock Wade in Worlds opener?",
+      "url": "https://www.skysports.com/darts/news/12040/13621150/world-darts-championship-could-beau-greaves-shock-james-wade-in-blockbuster-opener-at-alexandra-palace"
     },
     {
       "matched_player_ids": [
@@ -55,24 +63,6 @@
       "source": "sky_sports",
       "title": "Stoke have won the most league games in top four divisions - is this their season?",
       "url": "https://www.skysports.com/football/news/12040/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 10:37:00 GMT",
-      "source": "sky_sports",
-      "title": "Merson: I can't believe Coventry played the game at Man Utd",
-      "url": "https://www.skysports.com/football/news/12040/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 07 Dec 2026 11:50:00 GMT",
-      "source": "sky_sports",
-      "title": "Ref Watch: Was Mykolenko lucky to avoid a red card for his challenge on King?",
-      "url": "https://www.skysports.com/watch/video/13621151/ref-watch-was-vitalii-mykolenko-lucky-to-avoid-sending-off-for-challenge-on-josh-king"
     }
   ],
   "schema_version": 1,
@@ -81,5 +71,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-07T15:59:08Z"
+  "updated_at": "2026-12-08T04:56:02Z"
 }
