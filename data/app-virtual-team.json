@@ -1,6 +1,6 @@
 {
   "_fallback_meta": {
-    "captured_at": "2026-12-09T02:00:18Z",
+    "captured_at": "2026-12-09T15:17:15Z",
     "last_good": true,
     "source": "rayi_public_consumer_read",
     "target_event": 15
@@ -2152,14 +2152,14 @@
       "outcome_final": true,
       "outcome_phase": "FINAL",
       "rank": {
-        "captured_at": "2026-12-09T00:10:13.15007+00:00",
+        "captured_at": "2026-12-09T14:30:14.183841+00:00",
         "delta_vs_average": -2,
         "gw_average": 48,
         "gw_points": 46,
-        "rank_best": 8065904,
+        "rank_best": 8065895,
         "rank_type": "equivalent",
         "rank_value": null,
-        "rank_worst": 8095187,
+        "rank_worst": 8095178,
         "source": "official_fpl_overall_points_threshold_v2_final",
         "total_points": 655
       },

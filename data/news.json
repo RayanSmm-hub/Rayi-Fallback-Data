@@ -3,11 +3,20 @@
   "items": [
     {
       "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 10:22:54 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Tue, 08 Dec 2026 23:51:39 GMT",
       "source": "bbc_sport",
-      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -32,10 +41,10 @@
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Tue, 08 Dec 2026 12:54:30 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
       "source": "bbc_sport",
-      "title": "Football's hidden climate costs - could clubs go out of business?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss"
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -53,5 +62,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-09T02:00:18Z"
+  "updated_at": "2026-12-09T15:17:15Z"
 }

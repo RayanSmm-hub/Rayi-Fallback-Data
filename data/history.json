@@ -1,31 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-27T19:52:13Z",
-      "matched_player_ids": [
-        12,
-        469
-      ],
-      "published_at_raw": "Tue, 27 Oct 2026 15:45:00 GMT",
-      "source": "sky_sports",
-      "title": "Osaka's outfit dazzles again in Japan win as Williams loses to teenager",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/tennis/news/12040/13604425/wta-tour-naomi-osaka-wears-japan-inspired-outfit-during-tokyo-win-as-venus-williams-loses-to-teenager-at-guangzhou-open"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 78,
-          "before": 79
-        }
-      },
-      "detected_at": "2026-10-28T04:28:38Z",
-      "player_id": 165,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "João Pedro"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 91,
@@ -6153,8 +6128,30 @@
       "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+    },
+    {
+      "detected_at": "2026-12-09T15:17:15Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 10:22:54 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-09T15:17:15Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
+      "source": "bbc_sport",
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-09T02:00:18Z"
+  "updated_at": "2026-12-09T15:17:15Z"
 }
