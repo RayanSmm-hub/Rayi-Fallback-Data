@@ -3,57 +3,48 @@
   "items": [
     {
       "matched_player_ids": [
+        423
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 22:40:46 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 21:59:33 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd hang on for stuttering draw against Leipzig",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        31
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 23:22:00 GMT",
+      "source": "bbc_sport",
+      "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 16:03:21 GMT",
+      "source": "bbc_sport",
+      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Wed, 09 Dec 2026 10:22:54 GMT",
       "source": "bbc_sport",
       "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Tue, 08 Dec 2026 23:51:39 GMT",
-      "source": "bbc_sport",
-      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 20:00:11 GMT",
-      "source": "bbc_sport",
-      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Tue, 08 Dec 2026 11:01:45 GMT",
-      "source": "bbc_sport",
-      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
-      "source": "bbc_sport",
-      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 08 Dec 2026 20:11:00 GMT",
-      "source": "sky_sports",
-      "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
-      "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
     }
   ],
   "schema_version": 1,
@@ -62,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-09T15:17:15Z"
+  "updated_at": "2026-12-10T05:53:10Z"
 }
