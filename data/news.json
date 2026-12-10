@@ -3,15 +3,6 @@
   "items": [
     {
       "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Wed, 09 Dec 2026 22:40:46 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Wed, 09 Dec 2026 21:59:33 GMT",
@@ -21,12 +12,40 @@
     },
     {
       "matched_player_ids": [
-        31
+        449
       ],
-      "published_at_raw": "Wed, 09 Dec 2026 23:22:00 GMT",
+      "published_at_raw": "Thu, 10 Dec 2026 17:00:05 GMT",
       "source": "bbc_sport",
-      "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss"
+      "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        423
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 22:40:46 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        249,
+        449
+      ],
+      "published_at_raw": "Thu, 10 Dec 2026 10:51:40 GMT",
+      "source": "bbc_sport",
+      "title": "'Understated' Bannan set for 500th Sheff Wed game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5zjr2z979vyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 10 Dec 2026 18:01:54 GMT",
+      "source": "bbc_sport",
+      "title": "Williams and O'Leary depart as Swansea name staff",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -36,15 +55,6 @@
       "source": "bbc_sport",
       "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Wed, 09 Dec 2026 10:22:54 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
@@ -53,5 +63,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-10T05:53:10Z"
+  "updated_at": "2026-12-10T22:04:20Z"
 }

@@ -1,52 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-29T15:26:23Z",
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Thu, 29 Oct 2026 08:05:00 GMT",
-      "source": "sky_sports",
-      "title": "Osaka stunned by 18-year-old Pohankova at Pan Pacific Open in Japan",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/tennis/news/12040/13605209/pan-pacific-open-naomi-osaka-stunned-by-18-year-old-mia-pohankova-and-knocked-out-in-front-of-home-crowd-in-tokyo"
-    },
-    {
-      "detected_at": "2026-10-29T20:28:39Z",
-      "matched_player_ids": [
-        1
-      ],
-      "published_at_raw": "Thu, 29 Oct 2026 16:21:00 GMT",
-      "source": "bbc_sport",
-      "title": "Euro Leagues",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pkb7f8?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-29T20:28:39Z",
-      "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Thu, 29 Oct 2026 15:13:00 GMT",
-      "source": "sky_sports",
-      "title": "Arsenal striker dilemma: Should Arteta keep faith in Havertz?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13605389/arsenals-kai-havertz-in-goal-drought-so-should-mikel-arteta-keep-faith-in-him-ahead-of-viktor-gyokeres-against-liverpool"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 59,
-          "before": 60
-        }
-      },
-      "detected_at": "2026-10-30T00:12:36Z",
-      "player_id": 8,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calafiori"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 74,
@@ -6148,8 +6102,63 @@
       "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 100
+        },
+        "news": {
+          "after": "Knee injury - 75% chance of playing",
+          "before": ""
+        },
+        "status": {
+          "after": "d",
+          "before": "a"
+        }
+      },
+      "detected_at": "2026-12-10T22:04:20Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "detected_at": "2026-12-10T22:04:20Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 10 Dec 2026 17:00:05 GMT",
+      "source": "bbc_sport",
+      "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-10T22:04:20Z",
+      "matched_player_ids": [
+        249,
+        449
+      ],
+      "published_at_raw": "Thu, 10 Dec 2026 10:51:40 GMT",
+      "source": "bbc_sport",
+      "title": "'Understated' Bannan set for 500th Sheff Wed game",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5zjr2z979vyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-10T22:04:20Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 10 Dec 2026 18:01:54 GMT",
+      "source": "bbc_sport",
+      "title": "Williams and O'Leary depart as Swansea name staff",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T05:53:10Z"
+  "updated_at": "2026-12-10T22:04:20Z"
 }
