@@ -3,95 +3,6 @@
     {
       "changes": {
         "now_cost": {
-          "after": 74,
-          "before": 75
-        }
-      },
-      "detected_at": "2026-10-30T00:12:36Z",
-      "player_id": 26,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Havertz"
-    },
-    {
-      "detected_at": "2026-10-30T00:12:36Z",
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Thu, 29 Oct 2026 21:40:24 GMT",
-      "source": "bbc_sport",
-      "title": "Chelsea linked with Alexander-Arnold - Friday's gossip",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck1l396jqv4zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-30T00:12:36Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Thu, 29 Oct 2026 21:05:00 GMT",
-      "source": "sky_sports",
-      "title": "'Lack of talent' - Alonso doubles down on Albon criticism",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/f1/news/12040/13605423/fernando-alonso-doubles-down-on-alex-albon-and-f1-field-criticism-ahead-of-mexico-city-grand-prix"
-    },
-    {
-      "detected_at": "2026-10-30T13:21:23Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Fri, 30 Oct 2026 09:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Duckett promises 'confidence' in Australia ODIs after dismal Ashes",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13605680/england-vs-australia-ben-duckett-says-odi-task-completely-different-to-ashes-ahead-of-november-series"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 50,
-          "before": 0
-        },
-        "news": {
-          "after": "Hamstring injury - 50% chance of playing",
-          "before": "Hamstring injury - Unknown return date"
-        },
-        "status": {
-          "after": "d",
-          "before": "i"
-        }
-      },
-      "detected_at": "2026-10-30T18:44:52Z",
-      "player_id": 368,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Szoboszlai"
-    },
-    {
-      "detected_at": "2026-10-30T18:44:52Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 30 Oct 2026 16:27:13 GMT",
-      "source": "bbc_sport",
-      "title": "What Howe could bring to Man Utd - and what are the challenges?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr74pd99vwq3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-30T18:44:52Z",
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Fri, 30 Oct 2026 10:26:53 GMT",
-      "source": "bbc_sport",
-      "title": "Calvert-Lewin set for new Leeds deal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w1epxx8yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
           "after": 80,
           "before": 79
         }
@@ -6157,8 +6068,91 @@
       "title": "Williams and O'Leary depart as Swansea name staff",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 75
+        },
+        "news": {
+          "after": "Knee injury - 50% chance of playing",
+          "before": "Knee injury - 75% chance of playing"
+        }
+      },
+      "detected_at": "2026-12-11T11:42:06Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Sun, 06 Dec 2026 20:00:11 GMT",
+      "source": "bbc_sport",
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
+      "source": "bbc_sport",
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Sun, 28 May 2023 21:02:25 GMT",
+      "source": "bbc_sport",
+      "title": "Alex Jones looks back at Barry Humphries' career highlights",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 20:11:00 GMT",
+      "source": "sky_sports",
+      "title": "McLaren's bid to overturn penalty that cost team $10m being heard today",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 10:24:00 GMT",
+      "source": "sky_sports",
+      "title": "How tactical change could help Palmer shine on Man City return",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13621845/chelseas-cole-palmer-is-benefitting-from-a-tactical-change-which-could-help-him-star-on-return-to-man-city"
+    },
+    {
+      "detected_at": "2026-12-11T11:42:06Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "How close are London City to challenging the WSL elite?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13621320/how-close-are-london-city-lionesses-to-challenging-womens-super-league-elite-clubs-chelsea-manchester-city-and-arsenal"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T22:04:20Z"
+  "updated_at": "2026-12-11T11:42:06Z"
 }

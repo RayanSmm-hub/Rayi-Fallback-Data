@@ -3,12 +3,12 @@
   "items": [
     {
       "matched_player_ids": [
-        385
+        4
       ],
-      "published_at_raw": "Wed, 09 Dec 2026 21:59:33 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 20:00:11 GMT",
       "source": "bbc_sport",
-      "title": "Man Utd hang on for stuttering draw against Leipzig",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss"
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -21,31 +21,21 @@
     },
     {
       "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Wed, 09 Dec 2026 22:40:46 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        249,
         449
       ],
-      "published_at_raw": "Thu, 10 Dec 2026 10:51:40 GMT",
+      "published_at_raw": "Sun, 06 Dec 2026 17:13:21 GMT",
       "source": "bbc_sport",
-      "title": "'Understated' Bannan set for 500th Sheff Wed game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5zjr2z979vyo?at_medium=RSS&at_campaign=rss"
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        469
+        249
       ],
-      "published_at_raw": "Thu, 10 Dec 2026 18:01:54 GMT",
+      "published_at_raw": "Sun, 28 May 2023 21:02:25 GMT",
       "source": "bbc_sport",
-      "title": "Williams and O'Leary depart as Swansea name staff",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss"
+      "title": "Alex Jones looks back at Barry Humphries' career highlights",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC"
     },
     {
       "matched_player_ids": [
@@ -55,6 +45,33 @@
       "source": "bbc_sport",
       "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Tue, 08 Dec 2026 20:11:00 GMT",
+      "source": "sky_sports",
+      "title": "McLaren's bid to overturn penalty that cost team $10m being heard today",
+      "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+    },
+    {
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Wed, 09 Dec 2026 10:24:00 GMT",
+      "source": "sky_sports",
+      "title": "How tactical change could help Palmer shine on Man City return",
+      "url": "https://www.skysports.com/football/news/12040/13621845/chelseas-cole-palmer-is-benefitting-from-a-tactical-change-which-could-help-him-star-on-return-to-man-city"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "How close are London City to challenging the WSL elite?",
+      "url": "https://www.skysports.com/football/news/12040/13621320/how-close-are-london-city-lionesses-to-challenging-womens-super-league-elite-clubs-chelsea-manchester-city-and-arsenal"
     }
   ],
   "schema_version": 1,
@@ -63,5 +80,5 @@
     "sky_sports"
   ],
   "target_event": 15,
-  "updated_at": "2026-12-10T22:04:20Z"
+  "updated_at": "2026-12-11T11:42:06Z"
 }
