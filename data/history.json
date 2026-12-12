@@ -1,57 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-10-31T22:45:01Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Sat, 31 Oct 2026 14:35:50 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers shines, 3/10 for sent-off Martinez - player ratings for Chelsea v Man Utd",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3j47prvlz04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 66,
-          "before": 65
-        }
-      },
-      "detected_at": "2026-11-01T01:55:28Z",
-      "player_id": 68,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Tavernier"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 54,
-          "before": 53
-        }
-      },
-      "detected_at": "2026-11-01T01:55:28Z",
-      "player_id": 115,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "De Cuyper"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 77,
-          "before": 78
-        }
-      },
-      "detected_at": "2026-11-01T01:55:28Z",
-      "player_id": 165,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "João Pedro"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 92,
@@ -6158,8 +6107,53 @@
       "title": "BBC Women's Football Weekly",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-12T20:57:45Z",
+      "matched_player_ids": [
+        40,
+        154
+      ],
+      "published_at_raw": "Sat, 12 Dec 2026 19:34:49 GMT",
+      "source": "bbc_sport",
+      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-12T20:57:45Z",
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Sat, 12 Dec 2026 20:42:26 GMT",
+      "source": "bbc_sport",
+      "title": "Jesus scores double as Barcelona put six past Malaga",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-12T20:57:45Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sat, 12 Dec 2026 18:40:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship: Zonneveld in action with Wade vs Greaves to come LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13622919/world-darts-championship-live-scores-updates-highlights-with-james-wade-vs-beau-greaves-and-cameron-menzies-in-action-on-day-two"
+    },
+    {
+      "detected_at": "2026-12-12T20:57:45Z",
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Sat, 12 Dec 2026 18:47:00 GMT",
+      "source": "sky_sports",
+      "title": "Liverpool latest: Szoboszlai says Reds must do better in final third",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-12T05:19:16Z"
+  "updated_at": "2026-12-12T20:57:45Z"
 }

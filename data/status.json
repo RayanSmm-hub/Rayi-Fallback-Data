@@ -1,16 +1,16 @@
 {
   "app_snapshot_refreshed": true,
-  "deadline_time": "2026-12-12T13:30:00Z",
+  "deadline_time": "2026-12-19T11:00:00Z",
   "errors": [],
   "fixture_count": 10,
   "live_available": true,
-  "news_matches": 3,
+  "news_matches": 6,
   "note": "Temporary public read-only fallback. No secrets, private model code, or personal identifiers.",
   "players_found": 53,
   "schema_version": 1,
   "service": "Ray.i FPL fallback data",
   "state": "OK",
-  "target_event": 15,
-  "updated_at": "2026-12-12T05:19:16Z",
+  "target_event": 16,
+  "updated_at": "2026-12-12T20:57:45Z",
   "watchlist_count": 53
 }
