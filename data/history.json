@@ -1,90 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 80,
-          "before": 79
-        }
-      },
-      "detected_at": "2026-10-31T02:04:17Z",
-      "player_id": 4,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gabriel"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 65,
-          "before": 64
-        }
-      },
-      "detected_at": "2026-10-31T02:04:17Z",
-      "player_id": 68,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Tavernier"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 81,
-          "before": 80
-        }
-      },
-      "detected_at": "2026-10-31T02:04:17Z",
-      "player_id": 40,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Rogers"
-    },
-    {
-      "detected_at": "2026-10-31T15:08:05Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Sat, 31 Oct 2026 14:35:50 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers shines, 3/10 for sent-off Martinez - player ratings for Chelsea v Man Utd",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3j47prvlz04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-31T19:27:47Z",
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sat, 31 Oct 2026 16:34:42 GMT",
-      "source": "bbc_sport",
-      "title": "Returning Estevao brings X-factor to strikerless Chelsea",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwnv0p143qzyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-10-31T19:27:47Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 31 Oct 2026 17:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Bournemouth punish Trafford horror error to sink Leeds",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/bournemouth-vs-leeds-united/report/559525"
-    },
-    {
-      "detected_at": "2026-10-31T22:45:01Z",
-      "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Sat, 31 Oct 2026 22:29:11 GMT",
-      "source": "bbc_sport",
-      "title": "Thiago on target as Brentford beat Forest",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck1l3z063n8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-10-31T22:45:01Z",
       "matched_player_ids": [
         40,
@@ -6151,8 +6067,99 @@
       "title": "How close are London City to challenging the WSL elite?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13621320/how-close-are-london-city-lionesses-to-challenging-womens-super-league-elite-clubs-chelsea-manchester-city-and-arsenal"
+    },
+    {
+      "changes": {
+        "news": {
+          "after": "Thigh injury - Expected back 27 Dec",
+          "before": "Thigh injury - Expected back 20 Dec"
+        }
+      },
+      "detected_at": "2026-12-12T05:19:16Z",
+      "player_id": 12,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Saka"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 47,
+          "before": 48
+        }
+      },
+      "detected_at": "2026-12-12T05:19:16Z",
+      "player_id": 31,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Konsa"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 76,
+          "before": 77
+        }
+      },
+      "detected_at": "2026-12-12T05:19:16Z",
+      "player_id": 427,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Mbeumo"
+    },
+    {
+      "changes": {
+        "news": {
+          "after": "Knee injury - Unknown return date",
+          "before": "Knee injury - Expected back 13 Dec"
+        }
+      },
+      "detected_at": "2026-12-12T05:19:16Z",
+      "player_id": 542,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "E.Le Fée"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 50
+        },
+        "news": {
+          "after": "Muscular injury - 75% chance of playing",
+          "before": "Muscular injury - 50% chance of playing"
+        }
+      },
+      "detected_at": "2026-12-12T05:19:16Z",
+      "player_id": 552,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Brobbey"
+    },
+    {
+      "detected_at": "2026-12-12T05:19:16Z",
+      "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Fri, 11 Dec 2026 22:11:22 GMT",
+      "source": "bbc_sport",
+      "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-12T05:19:16Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Fri, 11 Dec 2026 22:08:00 GMT",
+      "source": "bbc_sport",
+      "title": "BBC Women's Football Weekly",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-11T11:42:06Z"
+  "updated_at": "2026-12-12T05:19:16Z"
 }
