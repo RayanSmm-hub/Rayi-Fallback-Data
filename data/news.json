@@ -22,15 +22,6 @@
     },
     {
       "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sun, 06 Dec 2026 20:00:11 GMT",
-      "source": "bbc_sport",
-      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         10
       ],
       "published_at_raw": "Fri, 11 Dec 2026 22:08:00 GMT",
@@ -42,19 +33,28 @@
       "matched_player_ids": [
         306
       ],
-      "published_at_raw": "Sat, 12 Dec 2026 18:40:00 GMT",
+      "published_at_raw": "Sun, 13 Dec 2026 07:45:00 GMT",
       "source": "sky_sports",
-      "title": "World Darts Championship: Zonneveld in action with Wade vs Greaves to come LIVE!",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13622919/world-darts-championship-live-scores-updates-highlights-with-james-wade-vs-beau-greaves-and-cameron-menzies-in-action-on-day-two"
+      "title": "'Greaves can go a lot further' - What next for Beau after statement win?",
+      "url": "https://www.skysports.com/darts/news/12040/13623245/world-darts-championship-what-next-for-beau-greaves-after-historic-victory-over-james-wade-at-alexandra-palace"
     },
     {
       "matched_player_ids": [
-        368
+        306
       ],
-      "published_at_raw": "Sat, 12 Dec 2026 18:47:00 GMT",
+      "published_at_raw": "Sat, 12 Dec 2026 22:24:00 GMT",
       "source": "sky_sports",
-      "title": "Liverpool latest: Szoboszlai says Reds must do better in final third",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      "title": "'A moment I'll never forget' - Greaves' emotional interview after first win at Worlds",
+      "url": "https://www.skysports.com/watch/video/13623234/world-darts-championship-beau-greaves-in-tears-after-first-win-at-tournament"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sat, 12 Dec 2026 23:29:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves dominates Wade in historic victory at the Worlds",
+      "url": "https://www.skysports.com/darts/news/12040/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace-sta"
     }
   ],
   "schema_version": 1,
@@ -63,5 +63,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-12T20:57:45Z"
+  "updated_at": "2026-12-13T09:02:27Z"
 }
