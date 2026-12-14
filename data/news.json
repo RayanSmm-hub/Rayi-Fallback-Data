@@ -1,67 +1,11 @@
 {
   "errors": [],
-  "items": [
-    {
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Sat, 12 Dec 2026 19:34:49 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sat, 12 Dec 2026 20:42:26 GMT",
-      "source": "bbc_sport",
-      "title": "Jesus scores double as Barcelona put six past Malaga",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Fri, 11 Dec 2026 22:08:00 GMT",
-      "source": "bbc_sport",
-      "title": "BBC Women's Football Weekly",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 13 Dec 2026 07:45:00 GMT",
-      "source": "sky_sports",
-      "title": "'Greaves can go a lot further' - What next for Beau after statement win?",
-      "url": "https://www.skysports.com/darts/news/12040/13623245/world-darts-championship-what-next-for-beau-greaves-after-historic-victory-over-james-wade-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 12 Dec 2026 22:24:00 GMT",
-      "source": "sky_sports",
-      "title": "'A moment I'll never forget' - Greaves' emotional interview after first win at Worlds",
-      "url": "https://www.skysports.com/watch/video/13623234/world-darts-championship-beau-greaves-in-tears-after-first-win-at-tournament"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 12 Dec 2026 23:29:00 GMT",
-      "source": "sky_sports",
-      "title": "Greaves dominates Wade in historic victory at the Worlds",
-      "url": "https://www.skysports.com/darts/news/12040/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace-sta"
-    }
-  ],
+  "items": [],
   "schema_version": 1,
   "sources": [
     "bbc_sport",
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-13T09:02:27Z"
+  "updated_at": "2026-12-14T01:15:13Z"
 }

@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-01T15:50:51Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 11:15:42 GMT",
-      "source": "bbc_sport",
-      "title": "Wednesday appoint former Stockport boss Challinor",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckzd6er2025qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 50
-        },
-        "news": {
-          "after": "",
-          "before": "Hamstring injury - 50% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-01T20:16:58Z",
-      "player_id": 368,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Szoboszlai"
-    },
-    {
-      "detected_at": "2026-11-01T20:16:58Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 19:37:44 GMT",
-      "source": "bbc_sport",
-      "title": "'Everyone saw it' - Iraola confused by Isak penalty decision",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjdx3dpvevngo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-01T20:16:58Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 17:54:43 GMT",
-      "source": "bbc_sport",
-      "title": "Clinical Man City edge past London City in WSL thriller",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4g1rgey8j7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-01T20:16:58Z",
       "matched_player_ids": [
         26
@@ -6144,8 +6090,68 @@
       "title": "Greaves dominates Wade in historic victory at the Worlds",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13623164/world-darts-championship-beau-greaves-dominates-james-wade-to-become-second-woman-ever-to-reach-second-round-at-alexandra-palace-sta"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 58,
+          "before": 59
+        }
+      },
+      "detected_at": "2026-12-14T01:15:13Z",
+      "player_id": 94,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Schade"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 64,
+          "before": 63
+        }
+      },
+      "detected_at": "2026-12-14T01:15:13Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 93,
+          "before": 94
+        }
+      },
+      "detected_at": "2026-12-14T01:15:13Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Muscular injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-14T01:15:13Z",
+      "player_id": 552,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Brobbey"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-13T09:02:27Z"
+  "updated_at": "2026-12-14T01:15:13Z"
 }
