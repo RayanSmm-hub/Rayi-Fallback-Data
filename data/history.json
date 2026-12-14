@@ -3,17 +3,6 @@
     {
       "detected_at": "2026-11-01T20:16:58Z",
       "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 18:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Arsenal win at Anfield for first time in 14 years to move top",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/liverpool-vs-arsenal/report/559530"
-    },
-    {
-      "detected_at": "2026-11-01T20:16:58Z",
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 01 Nov 2026 16:45:00 GMT",
@@ -6150,8 +6139,19 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Brobbey"
+    },
+    {
+      "detected_at": "2026-12-14T16:08:34Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Sun, 28 May 2023 21:02:25 GMT",
+      "source": "bbc_sport",
+      "title": "Alex Jones looks back at Barry Humphries' career highlights",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-14T01:15:13Z"
+  "updated_at": "2026-12-14T16:08:34Z"
 }
