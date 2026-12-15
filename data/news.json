@@ -3,12 +3,21 @@
   "items": [
     {
       "matched_player_ids": [
-        249
+        496
       ],
-      "published_at_raw": "Sun, 28 May 2023 21:02:25 GMT",
+      "published_at_raw": "Mon, 14 Dec 2026 22:32:57 GMT",
       "source": "bbc_sport",
-      "title": "Alex Jones looks back at Barry Humphries' career highlights",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC"
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        496
+      ],
+      "published_at_raw": "Mon, 14 Dec 2026 22:31:00 GMT",
+      "source": "sky_sports",
+      "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
+      "url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
     }
   ],
   "schema_version": 1,
@@ -17,5 +26,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-14T16:08:34Z"
+  "updated_at": "2026-12-15T12:56:01Z"
 }

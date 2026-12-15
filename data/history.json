@@ -1,50 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-01T20:16:58Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 16:45:00 GMT",
-      "source": "sky_sports",
-      "title": "Neville: Man Utd stuck in a rut - and it's really worrying",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13606708/manchester-united-gary-neville-says-club-are-in-a-rut-and-is-unimpressed-with-lisandro-martinez-amid-tough-run-of-games-for-michael-carricks-side"
-    },
-    {
-      "detected_at": "2026-11-01T23:46:49Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 20:05:00 GMT",
-      "source": "sky_sports",
-      "title": "Isak's non-penalty and Madueke-Mac Allister 'headbutt' - were big calls right?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13606793/liverpool-0-1-arsenal-alexander-isak-jurrien-timber-shirt-pull-and-noni-madueke-alexis-mac-allister-headbutt-show-good-and-bad-sides-of-var"
-    },
-    {
-      "detected_at": "2026-11-02T04:50:50Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 00:00:03 GMT",
-      "source": "bbc_sport",
-      "title": "Were Arsenal 'lucky' not to concede penalty at Liverpool?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-02T04:50:50Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 00:00:11 GMT",
-      "source": "bbc_sport",
-      "title": "'He's been fantastic' - how Konsa has fitted in seamlessly at Arsenal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmwy4000q97ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-02T13:11:40Z",
       "matched_player_ids": [
         379
@@ -6150,8 +6106,56 @@
       "title": "Alex Jones looks back at Barry Humphries' career highlights",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 46,
+          "before": 47
+        }
+      },
+      "detected_at": "2026-12-15T12:56:01Z",
+      "player_id": 31,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Konsa"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 54,
+          "before": 53
+        }
+      },
+      "detected_at": "2026-12-15T12:56:01Z",
+      "player_id": 334,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Muharemović"
+    },
+    {
+      "detected_at": "2026-12-15T12:56:01Z",
+      "matched_player_ids": [
+        496
+      ],
+      "published_at_raw": "Mon, 14 Dec 2026 22:32:57 GMT",
+      "source": "bbc_sport",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-15T12:56:01Z",
+      "matched_player_ids": [
+        496
+      ],
+      "published_at_raw": "Mon, 14 Dec 2026 22:31:00 GMT",
+      "source": "sky_sports",
+      "title": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:08:34Z"
+  "updated_at": "2026-12-15T12:56:01Z"
 }
