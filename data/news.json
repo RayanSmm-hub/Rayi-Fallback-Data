@@ -3,13 +3,12 @@
   "items": [
     {
       "matched_player_ids": [
-        1,
-        399
+        449
       ],
-      "published_at_raw": "Tue, 15 Dec 2026 23:20:06 GMT",
+      "published_at_raw": "Wed, 16 Dec 2026 07:28:27 GMT",
       "source": "bbc_sport",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -31,41 +30,22 @@
     },
     {
       "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Tue, 15 Dec 2026 07:29:45 GMT",
-      "source": "bbc_sport",
-      "title": "Celtic-linked Chiakha could make January move - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
+        1,
         399
       ],
-      "published_at_raw": "Tue, 15 Dec 2026 22:57:00 GMT",
-      "source": "sky_sports",
-      "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      "published_at_raw": "Tue, 15 Dec 2026 23:20:06 GMT",
+      "source": "bbc_sport",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Tue, 15 Dec 2026 19:00:00 GMT",
-      "source": "sky_sports",
-      "title": "‘Money can’t buy memories’ - but PSL cash poses big questions for cricket",
-      "url": "https://www.skysports.com/cricket/news/12040/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract"
-    },
-    {
-      "matched_player_ids": [
-        1,
-        399,
         449
       ],
-      "published_at_raw": "Tue, 15 Dec 2026 22:14:00 GMT",
+      "published_at_raw": "Wed, 16 Dec 2026 14:45:00 GMT",
       "source": "sky_sports",
-      "title": "'The new Cantona!?' - Given gives BOLD Cherki comparison to PL Hall of Famer",
-      "url": "https://www.skysports.com/watch/video/13624259/shay-given-gives-bold-rayan-cherki-comparison-to-premier-league-hall-of-famer-eric-cantona"
+      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
+      "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun"
     }
   ],
   "schema_version": 1,
@@ -74,5 +54,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-16T06:23:12Z"
+  "updated_at": "2026-12-16T17:29:08Z"
 }
