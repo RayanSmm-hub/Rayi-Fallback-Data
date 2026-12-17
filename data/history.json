@@ -1,45 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 48,
-          "before": 47
-        }
-      },
-      "detected_at": "2026-11-04T00:06:48Z",
-      "player_id": 31,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Konsa"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 82,
-          "before": 81
-        }
-      },
-      "detected_at": "2026-11-04T00:06:48Z",
-      "player_id": 40,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Rogers"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 49,
-          "before": 50
-        }
-      },
-      "detected_at": "2026-11-04T00:06:48Z",
-      "player_id": 445,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Thiaw"
-    },
-    {
       "detected_at": "2026-11-04T00:06:48Z",
       "matched_player_ids": [
         1,
@@ -6157,8 +6118,61 @@
       "title": "'REMARKABLE!' - Rory almost makes hole in one… with his putter off the tee!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13624704/14-club-challenge-rory-mcilroy-nearly-made-a-hole-in-one-using-a-putter-off-the-tee"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 0
+        },
+        "news": {
+          "after": "Thigh injury - 75% chance of playing",
+          "before": "Thigh injury - Unknown return date"
+        },
+        "status": {
+          "after": "d",
+          "before": "i"
+        }
+      },
+      "detected_at": "2026-12-17T17:18:54Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 100
+        },
+        "news": {
+          "after": "Knock - 75% chance of playing",
+          "before": ""
+        },
+        "status": {
+          "after": "d",
+          "before": "a"
+        }
+      },
+      "detected_at": "2026-12-17T17:18:54Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "detected_at": "2026-12-17T17:18:54Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Thu, 17 Dec 2026 16:37:00 GMT",
+      "source": "sky_sports",
+      "title": "The Bullet signs off in style! Bunting clinches victory with brilliant Shanghai checkout!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13624987/bunting-winning-darts-and-iv-mxf"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T11:29:42Z"
+  "updated_at": "2026-12-17T17:18:54Z"
 }
