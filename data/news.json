@@ -3,30 +3,21 @@
   "items": [
     {
       "matched_player_ids": [
-        445
+        154
       ],
-      "published_at_raw": "Wed, 16 Dec 2026 17:57:44 GMT",
+      "published_at_raw": "Thu, 17 Dec 2026 07:13:29 GMT",
       "source": "bbc_sport",
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss"
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        26
+        469
       ],
-      "published_at_raw": "Wed, 16 Dec 2026 23:24:15 GMT",
+      "published_at_raw": "Thu, 17 Dec 2026 07:59:07 GMT",
       "source": "bbc_sport",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 16 Dec 2026 07:28:27 GMT",
-      "source": "bbc_sport",
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
+      "title": "The Spurs player who returned four months after brain surgery",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,21 +30,39 @@
     },
     {
       "matched_player_ids": [
-        12
+        26
       ],
-      "published_at_raw": "Wed, 16 Dec 2026 16:20:00 GMT",
-      "source": "sky_sports",
-      "title": "World Darts Championship schedule: Price, Bunting, Sakai play on Thursday",
-      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+      "published_at_raw": "Wed, 16 Dec 2026 23:24:15 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        445
+      ],
+      "published_at_raw": "Wed, 16 Dec 2026 17:57:44 GMT",
+      "source": "bbc_sport",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
         449
       ],
-      "published_at_raw": "Wed, 16 Dec 2026 14:45:00 GMT",
+      "published_at_raw": "Wed, 16 Dec 2026 07:28:27 GMT",
+      "source": "bbc_sport",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 17 Dec 2026 08:25:00 GMT",
       "source": "sky_sports",
-      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-      "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun"
+      "title": "'REMARKABLE!' - Rory almost makes hole in one… with his putter off the tee!",
+      "url": "https://www.skysports.com/watch/video/13624704/14-club-challenge-rory-mcilroy-nearly-made-a-hole-in-one-using-a-putter-off-the-tee"
     }
   ],
   "schema_version": 1,
@@ -62,5 +71,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-17T04:55:50Z"
+  "updated_at": "2026-12-17T11:29:42Z"
 }

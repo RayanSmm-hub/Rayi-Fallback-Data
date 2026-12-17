@@ -1,39 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-03T19:11:43Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Tue, 03 Nov 2026 12:28:26 GMT",
-      "source": "bbc_sport",
-      "title": "Shaw among big names to miss out on FifPro World XI",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8dx37gxzvgyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-03T19:11:43Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Tue, 03 Nov 2026 19:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Esteve hoping for Champions League debut – and Haaland reunion",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13605575/maxime-esteve-interview-rb-leipzig-defender-on-his-erling-haaland-reunion-after-two-own-goals-against-man-city"
-    },
-    {
-      "detected_at": "2026-11-03T19:11:43Z",
-      "matched_player_ids": [
-        552
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 11:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Sunderland latest: Brobbey signs long-term deal",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 48,
@@ -6157,8 +6124,41 @@
       "title": "World Darts Championship schedule: Price, Bunting, Sakai play on Thursday",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "detected_at": "2026-12-17T11:29:42Z",
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Thu, 17 Dec 2026 07:13:29 GMT",
+      "source": "bbc_sport",
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-17T11:29:42Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 17 Dec 2026 07:59:07 GMT",
+      "source": "bbc_sport",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-17T11:29:42Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 17 Dec 2026 08:25:00 GMT",
+      "source": "sky_sports",
+      "title": "'REMARKABLE!' - Rory almost makes hole in one… with his putter off the tee!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13624704/14-club-challenge-rory-mcilroy-nearly-made-a-hole-in-one-using-a-putter-off-the-tee"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:55:50Z"
+  "updated_at": "2026-12-17T11:29:42Z"
 }
