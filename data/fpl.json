@@ -239,7 +239,7 @@
       "news_added": "2026-09-24T22:00:09.120308Z",
       "now_cost": 74,
       "position": "FWD",
-      "selected_by_percent": "5.9",
+      "selected_by_percent": "6.0",
       "status": "a",
       "team_id": 1,
       "team_name": "Arsenal",
@@ -599,7 +599,7 @@
       "news_added": null,
       "now_cost": 54,
       "position": "DEF",
-      "selected_by_percent": "13.3",
+      "selected_by_percent": "13.4",
       "status": "a",
       "team_id": 13,
       "team_name": "Leeds",
@@ -869,7 +869,7 @@
       "news_added": "2026-11-27T13:00:06.141043Z",
       "now_cost": 117,
       "position": "MID",
-      "selected_by_percent": "20.7",
+      "selected_by_percent": "20.6",
       "status": "a",
       "team_id": 16,
       "team_name": "Man Utd",
@@ -1083,7 +1083,7 @@
       "minutes": 374,
       "news": "",
       "news_added": null,
-      "now_cost": 44,
+      "now_cost": 43,
       "position": "DEF",
       "selected_by_percent": "0.9",
       "status": "a",
@@ -1095,5 +1095,5 @@
   ],
   "schema_version": 1,
   "target_event": 16,
-  "updated_at": "2026-12-16T23:31:12Z"
+  "updated_at": "2026-12-17T04:55:50Z"
 }

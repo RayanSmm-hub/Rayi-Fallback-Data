@@ -39,13 +39,12 @@
     },
     {
       "matched_player_ids": [
-        1,
-        399
+        12
       ],
-      "published_at_raw": "Tue, 15 Dec 2026 23:20:06 GMT",
-      "source": "bbc_sport",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Wed, 16 Dec 2026 16:20:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship schedule: Price, Bunting, Sakai play on Thursday",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
     },
     {
       "matched_player_ids": [
@@ -63,5 +62,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-16T23:31:12Z"
+  "updated_at": "2026-12-17T04:55:50Z"
 }

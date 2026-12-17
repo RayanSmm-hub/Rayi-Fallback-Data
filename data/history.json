@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-03T03:38:32Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 23:01:13 GMT",
-      "source": "bbc_sport",
-      "title": "Jaissle unhappy with 'clear foul' before Barry goal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c680zn5y19lgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-03T11:40:34Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 17:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Man Utd beware! Malen is a man transformed at Roma",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13607180/donyell-malen-at-roma-man-utd-face-the-top-scorer-in-europes-major-leagues-in-2026-with-the-dutchman-transformed"
-    },
-    {
       "detected_at": "2026-11-03T19:11:43Z",
       "matched_player_ids": [
         423
@@ -6155,8 +6133,32 @@
       "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 43,
+          "before": 44
+        }
+      },
+      "detected_at": "2026-12-17T04:55:50Z",
+      "player_id": 649,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Maitland-Niles"
+    },
+    {
+      "detected_at": "2026-12-17T04:55:50Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Wed, 16 Dec 2026 16:20:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship schedule: Price, Bunting, Sakai play on Thursday",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T23:31:12Z"
+  "updated_at": "2026-12-17T04:55:50Z"
 }
