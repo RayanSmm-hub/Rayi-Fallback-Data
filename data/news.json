@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        496
+      ],
+      "published_at_raw": "Mon, 14 Dec 2026 22:32:57 GMT",
+      "source": "bbc_sport",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         154
       ],
       "published_at_raw": "Thu, 17 Dec 2026 07:13:29 GMT",
@@ -21,24 +30,6 @@
     },
     {
       "matched_player_ids": [
-        496
-      ],
-      "published_at_raw": "Mon, 14 Dec 2026 22:32:57 GMT",
-      "source": "bbc_sport",
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Wed, 16 Dec 2026 23:24:15 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         445
       ],
       "published_at_raw": "Wed, 16 Dec 2026 17:57:44 GMT",
@@ -50,10 +41,10 @@
       "matched_player_ids": [
         249
       ],
-      "published_at_raw": "Thu, 17 Dec 2026 18:30:00 GMT",
+      "published_at_raw": "Thu, 17 Dec 2026 21:55:00 GMT",
       "source": "sky_sports",
-      "title": "Barry gets his second to put Everton in control at Fleetwood LIVE!",
-      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049"
+      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
     },
     {
       "matched_player_ids": [
@@ -63,15 +54,6 @@
       "source": "sky_sports",
       "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
       "url": "https://www.skysports.com/football/news/12040/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar"
-    },
-    {
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Thu, 17 Dec 2026 16:37:00 GMT",
-      "source": "sky_sports",
-      "title": "The Bullet signs off in style! Bunting clinches victory with brilliant Shanghai checkout!",
-      "url": "https://www.skysports.com/watch/video/13624987/bunting-winning-darts-and-iv-mxf"
     }
   ],
   "schema_version": 1,
@@ -80,5 +62,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-17T21:26:42Z"
+  "updated_at": "2026-12-18T00:54:55Z"
 }
