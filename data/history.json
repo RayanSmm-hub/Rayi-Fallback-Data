@@ -1,50 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-05T01:43:27Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 22:15:31 GMT",
-      "source": "bbc_sport",
-      "title": "Haaland scores winner as Man City beat Leipzig",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckz65ey5q29zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-05T01:43:27Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 22:04:05 GMT",
-      "source": "bbc_sport",
-      "title": "Manchester United beat Roma in epic second-half comeback",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqrmy8lrz0wno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-05T01:43:27Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 22:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Haaland nets Man City winner to haunt RB Leipzig again",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/rb-leipzig-vs-manchester-city/report/577666"
-    },
-    {
-      "detected_at": "2026-11-05T09:04:35Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 07:17:20 GMT",
-      "source": "bbc_sport",
-      "title": "A must pick or unreliable? Tuchel's Palmer dilemma",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yne3912jeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-05T17:33:47Z",
       "matched_player_ids": [
         449
@@ -6184,8 +6140,52 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Virgil"
+    },
+    {
+      "detected_at": "2026-12-18T22:18:22Z",
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 20:53:24 GMT",
+      "source": "bbc_sport",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-18T22:18:22Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 22:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Eye-infected Van Gerwen into second round as Sherrock loses to Barry",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
+    },
+    {
+      "detected_at": "2026-12-18T22:18:22Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 20:51:00 GMT",
+      "source": "sky_sports",
+      "title": "'The Queen of the Palace's place!' Sherrock pins huge 156 finish",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13625468/world-darts-championship-fallon-sherrock-pins-huge-156-finish-on-way-to-set-win"
+    },
+    {
+      "detected_at": "2026-12-18T22:18:22Z",
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Sat, 01 Aug 2026 07:00:00 BST",
+      "source": "sky_sports",
+      "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:17:06Z"
+  "updated_at": "2026-12-18T22:18:22Z"
 }

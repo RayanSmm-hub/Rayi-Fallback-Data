@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 20:53:24 GMT",
+      "source": "bbc_sport",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         496
       ],
       "published_at_raw": "Mon, 14 Dec 2026 22:32:57 GMT",
@@ -27,6 +36,33 @@
       "source": "bbc_sport",
       "title": "The Spurs player who returned four months after brain surgery",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 22:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Eye-infected Van Gerwen into second round as Sherrock loses to Barry",
+      "url": "https://www.skysports.com/darts/news/12040/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 20:51:00 GMT",
+      "source": "sky_sports",
+      "title": "'The Queen of the Palace's place!' Sherrock pins huge 156 finish",
+      "url": "https://www.skysports.com/watch/video/13625468/world-darts-championship-fallon-sherrock-pins-huge-156-finish-on-way-to-set-win"
+    },
+    {
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Sat, 01 Aug 2026 07:00:00 BST",
+      "source": "sky_sports",
+      "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+      "url": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward"
     }
   ],
   "schema_version": 1,
@@ -35,5 +71,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-18T18:17:06Z"
+  "updated_at": "2026-12-18T22:18:22Z"
 }
