@@ -1,39 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-04T15:11:36Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 11:49:23 GMT",
-      "source": "bbc_sport",
-      "title": "Real Madrid reach verbal agreement to sign Gabriel",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq146dnrn541o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-04T15:11:36Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 09:28:00 GMT",
-      "source": "sky_sports",
-      "title": "Real Madrid reach verbal agreement with Man Utd teen star JJ Gabriel",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13607845/jj-gabriel-real-madrid-reach-verbal-agreement-with-man-utd-teenager-who-requested-to-leave-old-trafford"
-    },
-    {
-      "detected_at": "2026-11-04T21:26:37Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Wed, 04 Nov 2026 15:22:00 GMT",
-      "source": "sky_sports",
-      "title": "Should Man Utd teenager JJ Gabriel leave for Real Madrid?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13607990/jj-gabriel-should-the-manchester-united-teenager-leave-for-real-madrid"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 78,
@@ -6170,8 +6137,51 @@
       "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 0
+        },
+        "news": {
+          "after": "Knee injury - 50% chance of playing",
+          "before": "Knee injury - Unknown return date"
+        },
+        "status": {
+          "after": "d",
+          "before": "i"
+        }
+      },
+      "detected_at": "2026-12-18T13:11:43Z",
+      "player_id": 542,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "E.Le Fée"
+    },
+    {
+      "detected_at": "2026-12-18T13:11:43Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 16 Dec 2026 07:28:27 GMT",
+      "source": "bbc_sport",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-18T13:11:43Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13622170/world-darts-championship-fallon-sherrock-more-determined-motivated-and-confident-ahead-of-alexandra-palace-return"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-18T06:18:34Z"
+  "updated_at": "2026-12-18T13:11:43Z"
 }
