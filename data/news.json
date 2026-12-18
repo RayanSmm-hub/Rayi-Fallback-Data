@@ -27,15 +27,6 @@
       "source": "bbc_sport",
       "title": "The Spurs player who returned four months after brain surgery",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Sherrock: I'm more determined, motivated and confident ahead of Worlds",
-      "url": "https://www.skysports.com/darts/news/12040/13622170/world-darts-championship-fallon-sherrock-more-determined-motivated-and-confident-ahead-of-alexandra-palace-return"
     }
   ],
   "schema_version": 1,
@@ -44,5 +35,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-18T13:11:43Z"
+  "updated_at": "2026-12-18T18:17:06Z"
 }
