@@ -1,60 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-06T11:52:46Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 09:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Lacey and Man Utd's next generation can rescue Carrick",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608473/manchester-united-reporter-notebook-shea-lacey-and-old-trafford-young-guns-offer-michael-carrick-hope-of-unlikely-revival"
-    },
-    {
-      "detected_at": "2026-11-06T11:52:46Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 10:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Palmer left out of England squad as Jobe and King called up",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608698/england-squad-cole-palmer-phil-foden-and-kobbie-mainoo-left-out-as-jobe-bellingham-and-josh-king-called-up"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Knee injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-06T18:58:56Z",
-      "player_id": 31,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Konsa"
-    },
-    {
-      "detected_at": "2026-11-06T18:58:56Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 16:30:03 GMT",
-      "source": "bbc_sport",
-      "title": "Is Palmer's England career over under Tuchel?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9e8ll62rp68o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-06T18:58:56Z",
       "matched_player_ids": [
         449
@@ -6179,8 +6125,64 @@
       "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Knock - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-19T18:08:33Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "detected_at": "2026-12-19T18:08:33Z",
+      "matched_player_ids": [
+        384,
+        411
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601"
+    },
+    {
+      "detected_at": "2026-12-19T18:08:33Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"
+    },
+    {
+      "detected_at": "2026-12-19T18:08:33Z",
+      "matched_player_ids": [
+        82,
+        453
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 14:20:00 GMT",
+      "source": "sky_sports",
+      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:53:35Z"
+  "updated_at": "2026-12-19T18:08:33Z"
 }

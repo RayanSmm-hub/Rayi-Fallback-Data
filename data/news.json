@@ -13,12 +13,12 @@
     },
     {
       "matched_player_ids": [
-        4
+        449
       ],
-      "published_at_raw": "Fri, 18 Dec 2026 20:53:24 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 10:29:06 GMT",
       "source": "bbc_sport",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -31,12 +31,12 @@
     },
     {
       "matched_player_ids": [
-        449
+        4
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 10:29:06 GMT",
+      "published_at_raw": "Fri, 18 Dec 2026 20:53:24 GMT",
       "source": "bbc_sport",
-      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -67,57 +67,32 @@
     },
     {
       "matched_player_ids": [
-        1
+        384,
+        411
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
       "source": "sky_sports",
-      "title": "Bournemouth bring in Adli for Rayan vs Coventry LIVE!",
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595"
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601"
     },
     {
       "matched_player_ids": [
-        399
+        12
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
       "source": "sky_sports",
-      "title": "Man City vs Hull City team news as Cherki starts LIVE!",
-      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601"
+      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"
     },
     {
       "matched_player_ids": [
-        4
+        82,
+        453
       ],
-      "published_at_raw": "Fri, 18 Dec 2026 23:18:00 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 14:20:00 GMT",
       "source": "sky_sports",
-      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-      "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 09:05:00 GMT",
-      "source": "sky_sports",
-      "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "source": "sky_sports",
-      "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
-      "url": "https://www.skysports.com/football/news/12040/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
-    },
-    {
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Fri, 18 Dec 2026 18:35:00 GMT",
-      "source": "sky_sports",
-      "title": "Barry regrets taunting fans after beating Sherrock at World Darts",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace"
+      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"
     }
   ],
   "schema_version": 1,
@@ -126,5 +101,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-19T13:53:35Z"
+  "updated_at": "2026-12-19T18:08:33Z"
 }
