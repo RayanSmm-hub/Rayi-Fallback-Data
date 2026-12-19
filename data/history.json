@@ -1,70 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-05T17:33:47Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 13:03:43 GMT",
-      "source": "bbc_sport",
-      "title": "Coleman in 'hybrid role' with Republic of Ireland",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn9rwn7eyv4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-05T17:33:47Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 16:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Palmer to return? Mainoo recall? Tuchel's England squad dilemmas",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608436/england-squad-cole-palmer-to-return-kobbie-mainoo-recall-thomas-tuchels-big-selection-dilemmas-analysed"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Knee injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-06T03:33:35Z",
-      "player_id": 31,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Konsa"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Foot injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-06T03:33:35Z",
-      "player_id": 346,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calvert-Lewin"
-    },
-    {
       "detected_at": "2026-11-06T03:33:35Z",
       "matched_player_ids": [
         154
@@ -6184,8 +6120,56 @@
       "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 78,
+          "before": 77
+        }
+      },
+      "detected_at": "2026-12-19T01:30:50Z",
+      "player_id": 106,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Thiago"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 64,
+          "before": 65
+        }
+      },
+      "detected_at": "2026-12-19T01:30:50Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "detected_at": "2026-12-19T01:30:50Z",
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 23:18:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid"
+    },
+    {
+      "detected_at": "2026-12-19T01:30:50Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 18:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Barry regrets taunting fans after beating Sherrock at World Darts",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:18:22Z"
+  "updated_at": "2026-12-19T01:30:50Z"
 }

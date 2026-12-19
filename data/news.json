@@ -39,6 +39,24 @@
     },
     {
       "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 23:18:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "url": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 18:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Barry regrets taunting fans after beating Sherrock at World Darts",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
         249
       ],
       "published_at_raw": "Fri, 18 Dec 2026 22:05:00 GMT",
@@ -71,5 +89,5 @@
     "sky_sports"
   ],
   "target_event": 16,
-  "updated_at": "2026-12-18T22:18:22Z"
+  "updated_at": "2026-12-19T01:30:50Z"
 }
