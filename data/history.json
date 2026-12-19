@@ -1,94 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 19:00:04 GMT",
-      "source": "bbc_sport",
-      "title": "England check on Palmer - what are Tuchel's other big choices?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw4g1rdn2nl8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 22:26:23 GMT",
-      "source": "bbc_sport",
-      "title": "Keep or sell Konsa? - FPL gameweek 10 dilemmas",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4g112qp051o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 23:01:13 GMT",
-      "source": "bbc_sport",
-      "title": "Jaissle unhappy with 'clear foul' before Barry goal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c680zn5y19lgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 00:00:03 GMT",
-      "source": "bbc_sport",
-      "title": "Were Arsenal 'lucky' not to concede penalty at Liverpool?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7vpy99y606o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Mon, 02 Nov 2026 00:00:11 GMT",
-      "source": "bbc_sport",
-      "title": "'He's been fantastic' - how Konsa has fitted in seamlessly at Arsenal",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmwy4000q97ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Sun, 01 Nov 2026 19:37:44 GMT",
-      "source": "bbc_sport",
-      "title": "'Everyone saw it' - Iraola confused by Isak penalty decision",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjdx3dpvevngo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        1
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 20:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Bournemouth's super subs extend winning run with Sparta Prague victory",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/sparta-prague-vs-bournemouth/report/577809"
-    },
-    {
-      "detected_at": "2026-11-06T03:33:35Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Thu, 05 Nov 2026 17:45:00 GMT",
-      "source": "sky_sports",
-      "title": "Is Rashid still England's No 1 spinner in ODI cricket?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13608505/is-adil-rashid-still-englands-no-1-spinner-in-one-day-international-cricket"
-    },
-    {
       "detected_at": "2026-11-06T11:52:46Z",
       "matched_player_ids": [
         385
@@ -6168,8 +6080,107 @@
       "title": "Barry regrets taunting fans after beating Sherrock at World Darts",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 0,
+          "before": null
+        },
+        "news": {
+          "after": "Suspended until 30 Dec",
+          "before": ""
+        },
+        "status": {
+          "after": "s",
+          "before": "a"
+        }
+      },
+      "detected_at": "2026-12-19T13:53:35Z",
+      "player_id": 82,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Kelleher"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        1,
+        399
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 07:39:44 GMT",
+      "source": "bbc_sport",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 10:38:08 GMT",
+      "source": "bbc_sport",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 10:29:06 GMT",
+      "source": "bbc_sport",
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        1
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Bournemouth bring in Adli for Rayan vs Coventry LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        399
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Man City vs Hull City team news as Cherki starts LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 09:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    },
+    {
+      "detected_at": "2026-12-19T13:53:35Z",
+      "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 10:00:00 GMT",
+      "source": "sky_sports",
+      "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:31:32Z"
+  "updated_at": "2026-12-19T13:53:35Z"
 }
