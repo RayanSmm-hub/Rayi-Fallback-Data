@@ -1,203 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-06T18:58:56Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 15:21:40 GMT",
-      "source": "bbc_sport",
-      "title": "The Fifa hopeful hoping to take Infantino down with 'samurai spirit'",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyvv7pkqrno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T18:58:56Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 11:59:37 GMT",
-      "source": "bbc_sport",
-      "title": "Palmer misses too many chances to impress - Tuchel",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9kgjjdg30r4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T18:58:56Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sun, 10 May 2026 23:07:07 GMT",
-      "source": "bbc_sport",
-      "title": "Zac Efron and Jeremy Allen White star as the Von Erich brothers",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m002w9wy?at_mid=Z14L5CUf9Q&at_campaign=The_Iron_Claw&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002w9wy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Iron_Claw&at_bbc_team=BBC&at_creation=Film"
-    },
-    {
-      "detected_at": "2026-11-06T18:58:56Z",
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 11:54:00 GMT",
-      "source": "sky_sports",
-      "title": "Tuchel explains Palmer exclusion",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608819/england-squad-thomas-tuchel-makes-statement-with-cole-palmer-exclusion-but-insists-its-not-personal"
-    },
-    {
-      "detected_at": "2026-11-06T23:42:04Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 22:30:12 GMT",
-      "source": "bbc_sport",
-      "title": "Barry scores twice as Everton fight back to beat Coventry",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c62l44geqvlyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-06T23:42:04Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 22:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Barry leads Everton comeback win vs Coventry - who suffer triple VAR woe",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/everton-vs-coventry-city/report/559537"
-    },
-    {
-      "detected_at": "2026-11-06T23:42:04Z",
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 22:02:00 GMT",
-      "source": "sky_sports",
-      "title": "Barry shines with four-minute double as Everton come back to beat Coventry",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13609101/everton-3-1-coventry-premier-league-highlights"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 81,
-          "before": 80
-        }
-      },
-      "detected_at": "2026-11-07T04:58:39Z",
-      "player_id": 4,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gabriel"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 61,
-          "before": 62
-        }
-      },
-      "detected_at": "2026-11-07T04:58:39Z",
-      "player_id": 94,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Schade"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 57,
-          "before": 56
-        }
-      },
-      "detected_at": "2026-11-07T04:58:39Z",
-      "player_id": 249,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Barry"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 60,
-          "before": 61
-        }
-      },
-      "detected_at": "2026-11-07T04:58:39Z",
-      "player_id": 346,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calvert-Lewin"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 52,
-          "before": 53
-        }
-      },
-      "detected_at": "2026-11-07T04:58:39Z",
-      "player_id": 449,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Hall"
-    },
-    {
-      "detected_at": "2026-11-07T04:58:39Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 23:53:06 GMT",
-      "source": "bbc_sport",
-      "title": "England 'disappointment' fuels Dewsbury-Hall's Everton heroics",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4g114p9e7go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Foot injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-07T11:38:16Z",
-      "player_id": 346,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Calvert-Lewin"
-    },
-    {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 07:16:37 GMT",
-      "source": "bbc_sport",
-      "title": "I left Man City for my mental wellbeing - Trafford",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckly00wq495zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        226,
-        385
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 10:00:00 GMT",
-      "source": "bbc_sport",
-      "title": "Football Daily",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pln6dk?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-07T11:38:16Z",
       "matched_player_ids": [
         385
@@ -6181,8 +5984,185 @@
       "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
+      "source": "bbc_sport",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        411
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:18 GMT",
+      "source": "bbc_sport",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        453
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:34 GMT",
+      "source": "bbc_sport",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:31 GMT",
+      "source": "bbc_sport",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:40 GMT",
+      "source": "bbc_sport",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 19:24:58 GMT",
+      "source": "bbc_sport",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 18:46:10 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:47:37 GMT",
+      "source": "bbc_sport",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:41:48 GMT",
+      "source": "bbc_sport",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 19:25:00 GMT",
+      "source": "sky_sports",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 19:39:00 GMT",
+      "source": "sky_sports",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367,
+        384
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:20:00 GMT",
+      "source": "sky_sports",
+      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 15:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 17:24:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights"
+    },
+    {
+      "detected_at": "2026-12-19T21:35:38Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 18:34:00 GMT",
+      "source": "sky_sports",
+      "title": "Maresca admits he was 'shaking' after Donnarumma error",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:08:33Z"
+  "updated_at": "2026-12-19T21:35:38Z"
 }
