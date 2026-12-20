@@ -1,38 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-07T17:31:19Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 11:49:00 GMT",
-      "source": "sky_sports",
-      "title": "Rahm leads in Abu Dhabi with Hatton and McIlroy challenging",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/golf/news/12040/13609184/jon-rahm-leads-abu-dhabi-championship-with-rory-mcilroy-among-challengers-going-into-final-round"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-07T21:31:21Z",
-      "player_id": 388,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Guéhi"
-    },
-    {
       "changes": {
         "chance_of_playing_next_round": {
           "after": 75,
@@ -6168,8 +6136,31 @@
       "title": "Could Valdimarsson have saved Barnes' free-kick?",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T11:49:33Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 07:42:48 GMT",
+      "source": "bbc_sport",
+      "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T11:49:33Z",
+      "matched_player_ids": [
+        4,
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 07:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves set for Clemens clash with more history on line",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:56:16Z"
+  "updated_at": "2026-12-20T11:49:33Z"
 }

@@ -5,6 +5,24 @@
       "matched_player_ids": [
         367
       ],
+      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
+      "source": "bbc_sport",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        367
+      ],
       "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
       "source": "bbc_sport",
       "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -45,24 +63,6 @@
       "source": "bbc_sport",
       "title": "Coventry earn late point to extend Bournemouth's winless run",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
-      "source": "bbc_sport",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
-      "source": "bbc_sport",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -122,12 +122,22 @@
     },
     {
       "matched_player_ids": [
-        469
+        10
       ],
-      "published_at_raw": "Thu, 17 Dec 2026 07:59:07 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 07:42:48 GMT",
       "source": "bbc_sport",
-      "title": "The Spurs player who returned four months after brain surgery",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
+      "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        4,
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 07:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves set for Clemens clash with more history on line",
+      "url": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
     },
     {
       "matched_player_ids": [
@@ -155,44 +165,6 @@
       "source": "sky_sports",
       "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
       "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
-    },
-    {
-      "matched_player_ids": [
-        384,
-        411
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Haaland sees off Hull despite scare after Donnarumma error",
-      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601"
-    },
-    {
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 17:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595"
-    },
-    {
-      "matched_player_ids": [
-        367,
-        384
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-      "url": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 15:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
     }
   ],
   "schema_version": 1,
@@ -201,5 +173,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-20T05:56:16Z"
+  "updated_at": "2026-12-20T11:49:33Z"
 }
