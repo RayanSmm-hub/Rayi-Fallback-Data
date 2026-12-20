@@ -1,65 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-07T21:31:21Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 19:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Norris claims Sao Paulo GP pole after treacherous rain-hit qualifying",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/f1/news/12040/13609197/sao-paulo-gp-qualifying-lando-norris-claims-rain-hit-pole-in-wild-conditions-with-lewis-hamilton-max-verstappen-to-start-at-back"
-    },
-    {
-      "detected_at": "2026-11-07T21:31:21Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 20:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Hits and misses: Could Konsa hold off Saliba's return?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13609127/could-arsenals-ezri-konsa-hold-off-william-saliba-from-reuniting-partnership-with-gabriel-premier-league-hits-and-misses"
-    },
-    {
-      "detected_at": "2026-11-07T21:31:21Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 18:08:00 GMT",
-      "source": "sky_sports",
-      "title": "The King of Violence has arrived! INCREDIBLE debut and post-fight rant",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13609486/the-king-of-violence-has-arrived-incredible-debut-and-post-fight-rant"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 94,
-          "before": 95
-        }
-      },
-      "detected_at": "2026-11-08T01:08:36Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 67,
-          "before": 66
-        }
-      },
-      "detected_at": "2026-11-08T01:08:36Z",
-      "player_id": 68,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Tavernier"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 116,
@@ -6159,8 +6100,64 @@
       "title": "Who are the 49ers' biggest challengers in the NFC?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13626232/nfc-playoff-picture-who-are-the-49ers-biggest-challengers"
+    },
+    {
+      "detected_at": "2026-12-20T23:47:54Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:31 GMT",
+      "source": "bbc_sport",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T23:47:54Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T23:47:54Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 21:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves credits Pro Tour experience for historic Worlds performance",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13626167/beau-greaves-credits-pro-tour-experience-for-historic-world-darts-championship-performance-i-never-realised-how-different-it-would-be"
+    },
+    {
+      "detected_at": "2026-12-20T23:47:54Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 21:50:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves delivers epic comeback as Littler breezes through at Ally Pally",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-20T23:47:54Z",
+      "matched_player_ids": [
+        4,
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 21:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves produces incredible comeback to make history in Ally Pally classic",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:29:58Z"
+  "updated_at": "2026-12-20T23:47:54Z"
 }

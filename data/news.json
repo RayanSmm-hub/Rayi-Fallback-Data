@@ -12,12 +12,21 @@
     },
     {
       "matched_player_ids": [
-        411
+        346
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:00:18 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 20:00:31 GMT",
       "source": "bbc_sport",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -30,33 +39,6 @@
     },
     {
       "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
-      "source": "bbc_sport",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 22:50:08 GMT",
-      "source": "bbc_sport",
-      "title": "Watkins attracting Premier League interest - Sunday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:47 GMT",
-      "source": "bbc_sport",
-      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         10
       ],
       "published_at_raw": "Sun, 20 Dec 2026 07:42:48 GMT",
@@ -66,12 +48,31 @@
     },
     {
       "matched_player_ids": [
-        449
+        306
       ],
-      "published_at_raw": "Sun, 20 Dec 2026 17:53:00 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 21:00:00 GMT",
       "source": "sky_sports",
-      "title": "Who are the 49ers' biggest challengers in the NFC?",
-      "url": "https://www.skysports.com/watch/video/13626232/nfc-playoff-picture-who-are-the-49ers-biggest-challengers"
+      "title": "Greaves credits Pro Tour experience for historic Worlds performance",
+      "url": "https://www.skysports.com/darts/news/12040/13626167/beau-greaves-credits-pro-tour-experience-for-historic-world-darts-championship-performance-i-never-realised-how-different-it-would-be"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 21:50:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves delivers epic comeback as Littler breezes through at Ally Pally",
+      "url": "https://www.skysports.com/darts/news/12040/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
+        4,
+        306
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 21:35:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves produces incredible comeback to make history in Ally Pally classic",
+      "url": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights"
     }
   ],
   "schema_version": 1,
@@ -80,5 +81,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-20T20:29:58Z"
+  "updated_at": "2026-12-20T23:47:54Z"
 }
