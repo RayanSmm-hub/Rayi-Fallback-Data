@@ -50,6 +50,24 @@
       "matched_player_ids": [
         367
       ],
+      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
+      "source": "bbc_sport",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        367
+      ],
       "published_at_raw": "Sat, 19 Dec 2026 19:24:58 GMT",
       "source": "bbc_sport",
       "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
@@ -57,30 +75,31 @@
     },
     {
       "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 18:46:10 GMT",
-      "source": "bbc_sport",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         368
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:47:37 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 22:50:08 GMT",
       "source": "bbc_sport",
       "title": "Watkins attracting Premier League interest - Sunday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        449
+        384
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:41:48 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:47 GMT",
       "source": "bbc_sport",
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        82,
+        453
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:33 GMT",
+      "source": "bbc_sport",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -91,6 +110,15 @@
       "source": "bbc_sport",
       "title": "Fernandez v Cherki - Man City's revolving door at number 10",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:41:48 GMT",
+      "source": "bbc_sport",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -165,24 +193,6 @@
       "source": "sky_sports",
       "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
       "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 17:24:00 GMT",
-      "source": "sky_sports",
-      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
-      "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 18:34:00 GMT",
-      "source": "sky_sports",
-      "title": "Maresca admits he was 'shaking' after Donnarumma error",
-      "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error"
     }
   ],
   "schema_version": 1,
@@ -191,5 +201,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-19T21:35:38Z"
+  "updated_at": "2026-12-20T00:31:29Z"
 }

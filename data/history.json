@@ -1,72 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 07:27:40 GMT",
-      "source": "bbc_sport",
-      "title": "I had to play regularly for my mental wellbeing - Trafford on summer move",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq62yyveznrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 10:55:00 GMT",
-      "source": "sky_sports",
-      "title": "Calvert-Lewin fit for Leeds as Porro starts for Tottenham LIVE!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/leeds-united-vs-tottenham-hotspur/live/559540"
-    },
-    {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 08:10:00 GMT",
-      "source": "sky_sports",
-      "title": "Magomedov beats Gabriel in ONE Championship to stay perfect",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/mma/news/12040/13609162/one-championship-fight-night-49-magomed-magomedov-beats-lucas-gabriel-to-maintain-perfect-record"
-    },
-    {
-      "detected_at": "2026-11-07T11:38:16Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 07:00:00 GMT",
-      "source": "sky_sports",
-      "title": "White: I have the next heavyweight superstar",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/boxing/news/12040/13609039/dana-white-says-damazion-vanhouter-can-be-next-superstar-of-the-heavyweight-division"
-    },
-    {
-      "detected_at": "2026-11-07T17:31:19Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 12:25:14 GMT",
-      "source": "bbc_sport",
-      "title": "My dream is to win Ballon d'Or - Gabriel",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy4x9yq3xg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-07T17:31:19Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 15:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Bronze mistake, Chelsea frustration, Shaw hat-trick - WSL round-up",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608977/man-city-5-0-west-ham-chelsea-1-1-everton-reigning-wsl-champions-make-title-statement-as-bunny-shaw-scores-hat-trick"
-    },
-    {
       "detected_at": "2026-11-07T17:31:19Z",
       "matched_player_ids": [
         449
@@ -6161,8 +6095,81 @@
       "title": "Maresca admits he was 'shaking' after Donnarumma error",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 58,
+          "before": 57
+        }
+      },
+      "detected_at": "2026-12-20T00:31:29Z",
+      "player_id": 115,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "De Cuyper"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 92,
+          "before": 93
+        }
+      },
+      "detected_at": "2026-12-20T00:31:29Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 159,
+          "before": 158
+        }
+      },
+      "detected_at": "2026-12-20T00:31:29Z",
+      "player_id": 411,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Haaland"
+    },
+    {
+      "detected_at": "2026-12-20T00:31:29Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
+      "source": "bbc_sport",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T00:31:29Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:47 GMT",
+      "source": "bbc_sport",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-20T00:31:29Z",
+      "matched_player_ids": [
+        82,
+        453
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:33 GMT",
+      "source": "bbc_sport",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:35:38Z"
+  "updated_at": "2026-12-20T00:31:29Z"
 }
