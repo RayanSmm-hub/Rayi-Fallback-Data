@@ -5,24 +5,6 @@
       "matched_player_ids": [
         367
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
-      "source": "bbc_sport",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
-      "source": "bbc_sport",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
       "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
       "source": "bbc_sport",
       "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -66,21 +48,12 @@
     },
     {
       "matched_player_ids": [
-        367
+        384
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 19:24:58 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
       "source": "bbc_sport",
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 22:50:08 GMT",
-      "source": "bbc_sport",
-      "title": "Watkins attracting Premier League interest - Sunday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -103,13 +76,21 @@
     },
     {
       "matched_player_ids": [
-        1,
-        399
+        367
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 07:39:44 GMT",
+      "published_at_raw": "Sat, 19 Dec 2026 21:58:13 GMT",
       "source": "bbc_sport",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        368
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 22:50:08 GMT",
+      "source": "bbc_sport",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -131,40 +112,12 @@
     },
     {
       "matched_player_ids": [
-        4,
-        306
+        469
       ],
-      "published_at_raw": "Sun, 20 Dec 2026 07:00:00 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 12:00:00 GMT",
       "source": "sky_sports",
-      "title": "Greaves set for Clemens clash with more history on line",
-      "url": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 19:25:00 GMT",
-      "source": "sky_sports",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 19:39:00 GMT",
-      "source": "sky_sports",
-      "title": "Gakpo double sees Liverpool jump to third in PL table",
-      "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "source": "sky_sports",
-      "title": "World Darts Championship schedule: Littler and Greaves headline Sunday",
-      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+      "title": "World Darts Championship LIVE! Williams shocks Cullen after Drayton, 20, wins",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
@@ -173,5 +126,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-20T11:49:33Z"
+  "updated_at": "2026-12-20T16:56:48Z"
 }

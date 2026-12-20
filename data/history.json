@@ -1,38 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-07T21:31:21Z",
-      "player_id": 391,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gvardiol"
-    },
-    {
-      "detected_at": "2026-11-07T21:31:21Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 16:35:26 GMT",
-      "source": "bbc_sport",
-      "title": "Tottenham set to complain to Pro Ref after Bogle escapes red card",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c39wz9llg255o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-07T21:31:21Z",
       "matched_player_ids": [
         423
@@ -6159,8 +6127,40 @@
       "title": "Greaves set for Clemens clash with more history on line",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 100
+        },
+        "news": {
+          "after": "Hamstring injury - 75% chance of playing",
+          "before": ""
+        },
+        "status": {
+          "after": "d",
+          "before": "a"
+        }
+      },
+      "detected_at": "2026-12-20T16:56:48Z",
+      "player_id": 552,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Brobbey"
+    },
+    {
+      "detected_at": "2026-12-20T16:56:48Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 12:00:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship LIVE! Williams shocks Cullen after Drayton, 20, wins",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:49:33Z"
+  "updated_at": "2026-12-20T16:56:48Z"
 }
