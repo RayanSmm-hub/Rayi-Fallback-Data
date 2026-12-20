@@ -21,58 +21,12 @@
     },
     {
       "matched_player_ids": [
-        453
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:00:34 GMT",
-      "source": "bbc_sport",
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:00:31 GMT",
-      "source": "bbc_sport",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:00:40 GMT",
-      "source": "bbc_sport",
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
       "source": "bbc_sport",
       "title": "Donnarumma slips up again to leave questions over Man City keeper",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:47 GMT",
-      "source": "bbc_sport",
-      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        82,
-        453
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:33 GMT",
-      "source": "bbc_sport",
-      "title": "Could Valdimarsson have saved Barnes' free-kick?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -94,12 +48,12 @@
     },
     {
       "matched_player_ids": [
-        449
+        384
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:41:48 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 00:01:47 GMT",
       "source": "bbc_sport",
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -112,12 +66,12 @@
     },
     {
       "matched_player_ids": [
-        469
+        449
       ],
-      "published_at_raw": "Sun, 20 Dec 2026 12:00:00 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 17:53:00 GMT",
       "source": "sky_sports",
-      "title": "World Darts Championship LIVE! Williams shocks Cullen after Drayton, 20, wins",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace"
+      "title": "Who are the 49ers' biggest challengers in the NFC?",
+      "url": "https://www.skysports.com/watch/video/13626232/nfc-playoff-picture-who-are-the-49ers-biggest-challengers"
     }
   ],
   "schema_version": 1,
@@ -126,5 +80,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-20T16:56:48Z"
+  "updated_at": "2026-12-20T20:29:58Z"
 }

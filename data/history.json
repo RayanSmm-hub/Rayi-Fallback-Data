@@ -3,17 +3,6 @@
     {
       "detected_at": "2026-11-07T21:31:21Z",
       "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 18:35:43 GMT",
-      "source": "bbc_sport",
-      "title": "Shaw hat-trick gives five-star Man City dominant win over West Ham",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyek7wpnl0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-07T21:31:21Z",
-      "matched_player_ids": [
         449
       ],
       "published_at_raw": "Sat, 07 Nov 2026 19:00:00 GMT",
@@ -6159,8 +6148,19 @@
       "title": "World Darts Championship LIVE! Williams shocks Cullen after Drayton, 20, wins",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-20T20:29:58Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 17:53:00 GMT",
+      "source": "sky_sports",
+      "title": "Who are the 49ers' biggest challengers in the NFC?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13626232/nfc-playoff-picture-who-are-the-49ers-biggest-challengers"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:56:48Z"
+  "updated_at": "2026-12-20T20:29:58Z"
 }
