@@ -1,40 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-08T14:49:51Z",
-      "matched_player_ids": [
-        1,
-        226
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 09:57:58 GMT",
-      "source": "bbc_sport",
-      "title": "Raya, Pickford and Wales' search for a new keeper",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cry8335l96q5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-08T14:49:51Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 10:55:00 GMT",
-      "source": "sky_sports",
-      "title": "Man City latest: Brighton more likely to challenge Arsenal for title, says Redknapp",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "detected_at": "2026-11-08T14:49:51Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Fri, 06 Nov 2026 09:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Man Utd's next generation can rescue Carrick",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13608473/manchester-united-reporter-notebook-shea-lacey-and-old-trafford-young-guns-offer-michael-carrick-hope-of-unlikely-revival"
-    },
-    {
       "detected_at": "2026-11-08T19:22:21Z",
       "matched_player_ids": [
         552
@@ -6148,8 +6114,52 @@
       "title": "Merson: The next six games will decide Chelsea's season",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Thigh injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-21T21:14:15Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "detected_at": "2026-12-21T21:14:15Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 12:35:27 GMT",
+      "source": "bbc_sport",
+      "title": "England assistant Barry on Ipswich job shortlist",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-21T21:14:15Z",
+      "matched_player_ids": [
+        4,
+        306
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 10:32:00 GMT",
+      "source": "sky_sports",
+      "title": "Mardle: 'World class' Greaves belongs on darts' biggest stages",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13626449/wayne-mardle-says-world-class-beau-greaves-showing-why-shes-future-top-16-player-at-world-darts-championship"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:12:15Z"
+  "updated_at": "2026-12-21T21:14:15Z"
 }
