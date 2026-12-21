@@ -3,21 +3,21 @@
   "items": [
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
+      "source": "bbc_sport",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         367
       ],
       "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
       "source": "bbc_sport",
       "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
       "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:00:31 GMT",
-      "source": "bbc_sport",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,49 +39,12 @@
     },
     {
       "matched_player_ids": [
-        384
+        449
       ],
-      "published_at_raw": "Sun, 20 Dec 2026 00:01:36 GMT",
-      "source": "bbc_sport",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 07:42:48 GMT",
-      "source": "bbc_sport",
-      "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 21:00:00 GMT",
+      "published_at_raw": "Mon, 21 Dec 2026 08:00:00 GMT",
       "source": "sky_sports",
-      "title": "Greaves credits Pro Tour experience for historic Worlds performance",
-      "url": "https://www.skysports.com/darts/news/12040/13626167/beau-greaves-credits-pro-tour-experience-for-historic-world-darts-championship-performance-i-never-realised-how-different-it-would-be"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 21:50:00 GMT",
-      "source": "sky_sports",
-      "title": "Greaves delivers epic comeback as Littler breezes through at Ally Pally",
-      "url": "https://www.skysports.com/darts/news/12040/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        4,
-        306
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 21:35:00 GMT",
-      "source": "sky_sports",
-      "title": "Greaves produces incredible comeback to make history in Ally Pally classic",
-      "url": "https://www.skysports.com/watch/video/13626313/beau-greaves-vs-gabriel-clemens-world-darts-championship-highlights"
+      "title": "Merson: The next six games will decide Chelsea's season",
+      "url": "https://www.skysports.com/football/news/12040/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
     }
   ],
   "schema_version": 1,
@@ -90,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-21T04:24:28Z"
+  "updated_at": "2026-12-21T12:12:15Z"
 }

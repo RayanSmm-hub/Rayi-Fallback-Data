@@ -1,38 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-08T07:45:42Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 07:00:00 GMT",
-      "source": "sky_sports",
-      "title": "White: Billam-Smith was stopped too soon",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/boxing/news/12040/13609610/dana-white-chris-billam-smith-stopped-too-soon-in-shock-defeat-to-cheavon-clarke"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": null
-        },
-        "news": {
-          "after": "Suspended until 5 Dec",
-          "before": ""
-        },
-        "status": {
-          "after": "s",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-08T14:49:51Z",
-      "player_id": 106,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Thiago"
-    },
-    {
       "detected_at": "2026-11-08T14:49:51Z",
       "matched_player_ids": [
         1,
@@ -6158,8 +6126,30 @@
       "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-21T12:12:15Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
+      "source": "bbc_sport",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-21T12:12:15Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Merson: The next six games will decide Chelsea's season",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T04:24:28Z"
+  "updated_at": "2026-12-21T12:12:15Z"
 }
