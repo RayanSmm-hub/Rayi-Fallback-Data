@@ -45,16 +45,6 @@
       "source": "bbc_sport",
       "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        4,
-        306
-      ],
-      "published_at_raw": "Mon, 21 Dec 2026 10:32:00 GMT",
-      "source": "sky_sports",
-      "title": "Mardle: 'World class' Greaves belongs on darts' biggest stages",
-      "url": "https://www.skysports.com/darts/news/12040/13626449/wayne-mardle-says-world-class-beau-greaves-showing-why-shes-future-top-16-player-at-world-darts-championship"
     }
   ],
   "schema_version": 1,
@@ -63,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-21T21:14:15Z"
+  "updated_at": "2026-12-22T02:48:45Z"
 }

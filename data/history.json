@@ -3,28 +3,6 @@
     {
       "detected_at": "2026-11-08T19:22:21Z",
       "matched_player_ids": [
-        552
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 16:13:36 GMT",
-      "source": "bbc_sport",
-      "title": "Failed to deal with Brobbey - player ratings for Sunderland v Chelsea",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c94g1n4pzev3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-08T19:22:21Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 15:31:43 GMT",
-      "source": "bbc_sport",
-      "title": "'Dreamland!' - Cray score brilliant free-kick as Stockport down to 10",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c64g1n4w70p9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-08T19:22:21Z",
-      "matched_player_ids": [
         368
       ],
       "published_at_raw": "Sun, 08 Nov 2026 14:46:00 GMT",
@@ -6158,8 +6136,34 @@
       "title": "Mardle: 'World class' Greaves belongs on darts' biggest stages",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13626449/wayne-mardle-says-world-class-beau-greaves-showing-why-shes-future-top-16-player-at-world-darts-championship"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 55,
+          "before": 56
+        }
+      },
+      "detected_at": "2026-12-22T02:48:45Z",
+      "player_id": 8,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calafiori"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 68,
+          "before": 69
+        }
+      },
+      "detected_at": "2026-12-22T02:48:45Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:14:15Z"
+  "updated_at": "2026-12-22T02:48:45Z"
 }
