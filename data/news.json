@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
+      "source": "bbc_sport",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         249
       ],
       "published_at_raw": "Mon, 21 Dec 2026 12:35:27 GMT",
@@ -18,15 +27,6 @@
       "source": "bbc_sport",
       "title": "'I felt I was representing all girls' - life as a female Premier League official",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
-      "source": "bbc_sport",
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -53,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-22T02:48:45Z"
+  "updated_at": "2026-12-22T09:53:35Z"
 }
