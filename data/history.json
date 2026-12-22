@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-08T19:22:21Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 18:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Man Utd score two in stoppage-time to salvage 4-4 draw with Villa",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/manchester-united-vs-aston-villa/report/559541"
-    },
-    {
       "detected_at": "2026-11-08T23:00:18Z",
       "matched_player_ids": [
         385
@@ -6162,8 +6151,19 @@
       "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round"
+    },
+    {
+      "detected_at": "2026-12-22T22:18:35Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Tue, 22 Dec 2026 20:19:51 GMT",
+      "source": "bbc_sport",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:25:38Z"
+  "updated_at": "2026-12-22T22:18:35Z"
 }

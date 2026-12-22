@@ -3,21 +3,21 @@
   "items": [
     {
       "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Tue, 22 Dec 2026 20:19:51 GMT",
+      "source": "bbc_sport",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
       "source": "bbc_sport",
       "title": "Man Utd players need to acknowledge relegation battle - Rooney",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Mon, 21 Dec 2026 12:35:27 GMT",
-      "source": "bbc_sport",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -53,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-22T17:25:38Z"
+  "updated_at": "2026-12-22T22:18:35Z"
 }
