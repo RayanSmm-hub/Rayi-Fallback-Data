@@ -3,12 +3,12 @@
   "items": [
     {
       "matched_player_ids": [
-        367
+        385
       ],
-      "published_at_raw": "Sat, 19 Dec 2026 20:17:15 GMT",
+      "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
       "source": "bbc_sport",
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -30,21 +30,21 @@
     },
     {
       "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         4
       ],
       "published_at_raw": "Mon, 21 Dec 2026 00:00:44 GMT",
       "source": "bbc_sport",
       "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 23:40:00 GMT",
+      "source": "sky_sports",
+      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+      "url": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round"
     }
   ],
   "schema_version": 1,
@@ -53,5 +53,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-22T09:53:35Z"
+  "updated_at": "2026-12-22T17:25:38Z"
 }

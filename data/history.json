@@ -3,17 +3,6 @@
     {
       "detected_at": "2026-11-08T19:22:21Z",
       "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 14:46:00 GMT",
-      "source": "sky_sports",
-      "title": "Mac Allister heads home Szoboszlai's free kick to give Liverpool opener",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13609739/goal-a-mac-allister-crystal-palace-0-1-liverpool"
-    },
-    {
-      "detected_at": "2026-11-08T19:22:21Z",
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 08 Nov 2026 18:30:00 GMT",
@@ -6162,8 +6151,19 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Tavernier"
+    },
+    {
+      "detected_at": "2026-12-22T17:25:38Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Fri, 18 Dec 2026 23:40:00 GMT",
+      "source": "sky_sports",
+      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:53:35Z"
+  "updated_at": "2026-12-22T17:25:38Z"
 }
