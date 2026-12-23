@@ -21,15 +21,6 @@
     },
     {
       "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 15:58:56 GMT",
-      "source": "bbc_sport",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         552
       ],
       "published_at_raw": "Wed, 23 Dec 2026 15:53:52 GMT",
@@ -39,12 +30,12 @@
     },
     {
       "matched_player_ids": [
-        249
+        154
       ],
-      "published_at_raw": "Tue, 22 Dec 2026 20:19:51 GMT",
+      "published_at_raw": "Wed, 23 Dec 2026 15:58:56 GMT",
       "source": "bbc_sport",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -54,6 +45,15 @@
       "source": "bbc_sport",
       "title": "Man Utd players need to acknowledge relegation battle - Rooney",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Tue, 22 Dec 2026 20:19:51 GMT",
+      "source": "bbc_sport",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -75,12 +75,12 @@
     },
     {
       "matched_player_ids": [
-        449
+        249
       ],
-      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
-      "source": "bbc_sport",
-      "title": "'I felt I was representing all girls' - life as a female Premier League official",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+      "published_at_raw": "Wed, 23 Dec 2026 21:08:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship LIVE! MVG battles past Barry as seeds make shock exits",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
@@ -89,5 +89,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-23T17:03:21Z"
+  "updated_at": "2026-12-23T22:02:58Z"
 }

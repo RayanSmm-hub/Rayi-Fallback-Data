@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-09T02:53:18Z",
-      "matched_player_ids": [
-        552
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 23:53:15 GMT",
-      "source": "bbc_sport",
-      "title": "Why defenders hate playing against brilliant Brobbey",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c69qz8z2d3yqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-09T10:59:19Z",
       "matched_player_ids": [
         469
@@ -6174,8 +6163,19 @@
       "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+    },
+    {
+      "detected_at": "2026-12-23T22:02:58Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 21:08:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship LIVE! MVG battles past Barry as seeds make shock exits",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T17:03:21Z"
+  "updated_at": "2026-12-23T22:02:58Z"
 }
