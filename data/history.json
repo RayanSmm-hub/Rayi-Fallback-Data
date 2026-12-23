@@ -1,93 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-08T23:00:18Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 19:39:24 GMT",
-      "source": "bbc_sport",
-      "title": "'Frustrated and disappointed' - Emery on Man Utd draw",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9dr812v01lzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-08T23:00:18Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 19:25:00 GMT",
-      "source": "sky_sports",
-      "title": "Villa boss Emery explains why he went down tunnel before full-time",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13609937/unai-emery-aston-villa-boss-reveals-why-he-went-down-old-trafford-tunnel-before-full-time-in-eight-goal-thriller-at-man-utd"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 55,
-          "before": 54
-        }
-      },
-      "detected_at": "2026-11-09T02:53:18Z",
-      "player_id": 115,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "De Cuyper"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 76,
-          "before": 77
-        }
-      },
-      "detected_at": "2026-11-09T02:53:18Z",
-      "player_id": 165,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "João Pedro"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 93,
-          "before": 92
-        }
-      },
-      "detected_at": "2026-11-09T02:53:18Z",
-      "player_id": 379,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Isak"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 54,
-          "before": 55
-        }
-      },
-      "detected_at": "2026-11-09T02:53:18Z",
-      "player_id": 384,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Donnarumma"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 56,
-          "before": 57
-        }
-      },
-      "detected_at": "2026-11-09T02:53:18Z",
-      "player_id": 391,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gvardiol"
-    },
-    {
       "detected_at": "2026-11-09T02:53:18Z",
       "matched_player_ids": [
         552
@@ -6172,8 +6085,97 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Barnes"
+    },
+    {
+      "changes": {
+        "news": {
+          "after": "Thigh injury - Expected back 30 Dec",
+          "before": "Thigh injury - Expected back 27 Dec"
+        }
+      },
+      "detected_at": "2026-12-23T17:03:21Z",
+      "player_id": 12,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Saka"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 0,
+          "before": 75
+        },
+        "news": {
+          "after": "Unspecified injury - Unknown return date",
+          "before": "Hamstring injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "i",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-23T17:03:21Z",
+      "player_id": 552,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Brobbey"
+    },
+    {
+      "detected_at": "2026-12-23T17:03:21Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:59:43 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-23T17:03:21Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-23T17:03:21Z",
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:58:56 GMT",
+      "source": "bbc_sport",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-23T17:03:21Z",
+      "matched_player_ids": [
+        552
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:53:52 GMT",
+      "source": "bbc_sport",
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-23T17:03:21Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
+      "source": "bbc_sport",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:38:51Z"
+  "updated_at": "2026-12-23T17:03:21Z"
 }

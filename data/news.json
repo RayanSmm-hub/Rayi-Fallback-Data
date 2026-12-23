@@ -3,6 +3,42 @@
   "items": [
     {
       "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:59:43 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:58:56 GMT",
+      "source": "bbc_sport",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        552
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:53:52 GMT",
+      "source": "bbc_sport",
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         249
       ],
       "published_at_raw": "Tue, 22 Dec 2026 20:19:51 GMT",
@@ -21,21 +57,30 @@
     },
     {
       "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
-      "source": "bbc_sport",
-      "title": "'I felt I was representing all girls' - life as a female Premier League official",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         4
       ],
       "published_at_raw": "Mon, 21 Dec 2026 00:00:44 GMT",
       "source": "bbc_sport",
       "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
+      "source": "bbc_sport",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
+      "source": "bbc_sport",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
@@ -44,5 +89,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-23T09:38:51Z"
+  "updated_at": "2026-12-23T17:03:21Z"
 }
