@@ -329,7 +329,7 @@
       "news_added": null,
       "now_cost": 68,
       "position": "MID",
-      "selected_by_percent": "35.0",
+      "selected_by_percent": "34.9",
       "status": "a",
       "team_id": 3,
       "team_name": "Bournemouth",
@@ -401,7 +401,7 @@
       "news_added": "2026-11-08T14:30:09.097484Z",
       "now_cost": 79,
       "position": "FWD",
-      "selected_by_percent": "9.4",
+      "selected_by_percent": "9.5",
       "status": "a",
       "team_id": 4,
       "team_name": "Brentford",
@@ -455,7 +455,7 @@
       "news_added": "2026-10-24T16:30:09.687729Z",
       "now_cost": 75,
       "position": "FWD",
-      "selected_by_percent": "24.3",
+      "selected_by_percent": "24.4",
       "status": "a",
       "team_id": 6,
       "team_name": "Chelsea",
@@ -1095,5 +1095,5 @@
   ],
   "schema_version": 1,
   "target_event": 17,
-  "updated_at": "2026-12-23T02:44:52Z"
+  "updated_at": "2026-12-23T09:38:51Z"
 }
