@@ -1,49 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-09T10:59:19Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 22:48:00 GMT",
-      "source": "sky_sports",
-      "title": "What a pick! Williams' toe-tap INT delights mum in the stands!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13610019/what-a-pick-evan-williams-toe-tap-int-delights-mum-in-the-stands"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-09T21:23:31Z",
-      "player_id": 356,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Virgil"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 19:00:10 GMT",
-      "source": "bbc_sport",
-      "title": "People don't know full story behind England exile - White",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6rmym3p419no?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-09T21:23:31Z",
       "matched_player_ids": [
         346
@@ -6174,8 +6131,41 @@
       "title": "World Darts Championship LIVE! MVG battles past Barry as seeds make shock exits",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-24T02:52:38Z",
+      "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 21:40:37 GMT",
+      "source": "bbc_sport",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-24T02:52:38Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 22:04:00 GMT",
+      "source": "sky_sports",
+      "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-24T02:52:38Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 21:37:00 GMT",
+      "source": "sky_sports",
+      "title": "'That's magic!'  - Barry takes out four ton-plus finishes against MvG!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T22:02:58Z"
+  "updated_at": "2026-12-24T02:52:38Z"
 }

@@ -12,12 +12,12 @@
     },
     {
       "matched_player_ids": [
-        384
+        40
       ],
-      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "published_at_raw": "Wed, 23 Dec 2026 21:40:37 GMT",
       "source": "bbc_sport",
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -36,6 +36,15 @@
       "source": "bbc_sport",
       "title": "Palmer's mansion burgled as Chelsea played Villa",
       "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -77,10 +86,19 @@
       "matched_player_ids": [
         249
       ],
-      "published_at_raw": "Wed, 23 Dec 2026 21:08:00 GMT",
+      "published_at_raw": "Wed, 23 Dec 2026 22:04:00 GMT",
       "source": "sky_sports",
-      "title": "World Darts Championship LIVE! MVG battles past Barry as seeds make shock exits",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace"
+      "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
+      "url": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 21:37:00 GMT",
+      "source": "sky_sports",
+      "title": "'That's magic!'  - Barry takes out four ton-plus finishes against MvG!",
+      "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg"
     }
   ],
   "schema_version": 1,
@@ -89,5 +107,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-23T22:02:58Z"
+  "updated_at": "2026-12-24T02:52:38Z"
 }
