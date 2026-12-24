@@ -3,39 +3,6 @@
     {
       "detected_at": "2026-11-09T21:23:31Z",
       "matched_player_ids": [
-        368
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 16:25:33 GMT",
-      "source": "bbc_sport",
-      "title": "Szoboszlai a doubt for Nations League conclusion",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3g31gvxkgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 08 Nov 2026 13:19:22 GMT",
-      "source": "bbc_sport",
-      "title": "A shock departure and key results - inside Wrexham's seismic week",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkyg434y84o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 16:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Grand Slam of Darts 2026: Littler alongside Greaves in mouth-watering Group A",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/news/12040/13610177/grand-slam-of-darts-2026-luke-littler-grouped-with-beau-greaves-as-he-looks-to-defend-title-in-wolverhampton"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
         10
       ],
       "published_at_raw": "Mon, 09 Nov 2026 12:00:00 GMT",
@@ -6164,8 +6131,41 @@
       "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
+    },
+    {
+      "detected_at": "2026-12-24T17:04:10Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Thu, 24 Dec 2026 12:59:24 GMT",
+      "source": "bbc_sport",
+      "title": "Barry to remain with England as Ipswich move off",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-24T17:04:10Z",
+      "matched_player_ids": [
+        249
+      ],
+      "published_at_raw": "Thu, 24 Dec 2026 11:55:00 GMT",
+      "source": "sky_sports",
+      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor"
+    },
+    {
+      "detected_at": "2026-12-24T17:04:10Z",
+      "matched_player_ids": [
+        367
+      ],
+      "published_at_raw": "Thu, 24 Dec 2026 10:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:54:43Z"
+  "updated_at": "2026-12-24T17:04:10Z"
 }
