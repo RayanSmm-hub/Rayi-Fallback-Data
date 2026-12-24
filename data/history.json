@@ -3,28 +3,6 @@
     {
       "detected_at": "2026-11-09T21:23:31Z",
       "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 21:13:37 GMT",
-      "source": "bbc_sport",
-      "title": "Atletico target Zubimendi move - Tuesday's gossip",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjn5v5xypez2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 15:25:55 GMT",
-      "source": "bbc_sport",
-      "title": "Every goal from the Women's Super League - matchweek nine",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4g1g3p2qngo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
         368
       ],
       "published_at_raw": "Mon, 09 Nov 2026 16:25:33 GMT",
@@ -6164,8 +6142,30 @@
       "title": "'That's magic!'  - Barry takes out four ton-plus finishes against MvG!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg"
+    },
+    {
+      "detected_at": "2026-12-24T09:54:43Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
+      "source": "bbc_sport",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-24T09:54:43Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Thu, 24 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T02:52:38Z"
+  "updated_at": "2026-12-24T09:54:43Z"
 }

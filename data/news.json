@@ -12,21 +12,21 @@
     },
     {
       "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 21:40:37 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         552
       ],
       "published_at_raw": "Wed, 23 Dec 2026 15:53:52 GMT",
       "source": "bbc_sport",
       "title": "Sunderland's Brobbey suffers 'significant' injury setback",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 21:40:37 GMT",
+      "source": "bbc_sport",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,21 +39,21 @@
     },
     {
       "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
-      "source": "bbc_sport",
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
       "source": "bbc_sport",
       "title": "Man Utd players need to acknowledge relegation battle - Rooney",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 13:06:21 GMT",
+      "source": "bbc_sport",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -77,10 +77,28 @@
       "matched_player_ids": [
         449
       ],
+      "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
+      "source": "bbc_sport",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
       "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
       "source": "bbc_sport",
       "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Thu, 24 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
     },
     {
       "matched_player_ids": [
@@ -90,15 +108,6 @@
       "source": "sky_sports",
       "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
       "url": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 21:37:00 GMT",
-      "source": "sky_sports",
-      "title": "'That's magic!'  - Barry takes out four ton-plus finishes against MvG!",
-      "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg"
     }
   ],
   "schema_version": 1,
@@ -107,5 +116,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-24T02:52:38Z"
+  "updated_at": "2026-12-24T09:54:43Z"
 }
