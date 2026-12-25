@@ -5,17 +5,6 @@
       "matched_player_ids": [
         10
       ],
-      "published_at_raw": "Mon, 09 Nov 2026 12:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Fleming turns to uncapped spinner amid big calls for first Test series as England coach",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13609716/england-test-squad-for-south-africa-uncapped-spinner-liam-patterson-white-called-up-and-jacob-bethell-returns"
-    },
-    {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        10
-      ],
       "published_at_raw": "Mon, 09 Nov 2026 16:16:00 GMT",
       "source": "sky_sports",
       "title": "'Fantastic test for us' - North on facing South Africa & Patterson-White selection",
@@ -6164,8 +6153,21 @@
       "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 45,
+          "before": 46
+        }
+      },
+      "detected_at": "2026-12-25T02:42:42Z",
+      "player_id": 31,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Konsa"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T22:07:13Z"
+  "updated_at": "2026-12-25T02:42:42Z"
 }
