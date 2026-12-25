@@ -21,15 +21,6 @@
     },
     {
       "matched_player_ids": [
-        12
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 15:59:43 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
@@ -54,6 +45,15 @@
       "source": "bbc_sport",
       "title": "Sunderland's Brobbey suffers 'significant' injury setback",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 15:59:43 GMT",
+      "source": "bbc_sport",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -88,7 +88,7 @@
       ],
       "published_at_raw": "Fri, 25 Dec 2026 09:00:00 GMT",
       "source": "sky_sports",
-      "title": "England's Archer 'up for the challenge' of new bowling role",
+      "title": "Archer 'up for the challenge' of new bowling role",
       "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day"
     },
     {
@@ -108,15 +108,6 @@
       "source": "sky_sports",
       "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
       "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor"
-    },
-    {
-      "matched_player_ids": [
-        367
-      ],
-      "published_at_raw": "Thu, 24 Dec 2026 10:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
     }
   ],
   "schema_version": 1,
@@ -125,5 +116,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-25T09:57:12Z"
+  "updated_at": "2026-12-25T17:09:47Z"
 }
