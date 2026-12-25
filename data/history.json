@@ -1,49 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-09T21:23:31Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 16:16:00 GMT",
-      "source": "sky_sports",
-      "title": "'Fantastic test for us' - North on facing South Africa & Patterson-White selection",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13610306/england-cricket-marcus-north-on-facing-south-africa-liam-patterson-white-selection"
-    },
-    {
-      "detected_at": "2026-11-10T03:43:14Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Mon, 09 Nov 2026 21:33:00 GMT",
-      "source": "bbc_sport",
-      "title": "Football Daily",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pm5xwv?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Muscular injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-10T12:14:19Z",
-      "player_id": 552,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Brobbey"
-    },
-    {
       "detected_at": "2026-11-10T12:14:19Z",
       "matched_player_ids": [
         31
@@ -6166,8 +6123,41 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Konsa"
+    },
+    {
+      "detected_at": "2026-12-25T09:57:12Z",
+      "matched_player_ids": [
+        397
+      ],
+      "published_at_raw": "Tue, 23 Jun 2026 11:40:47 GMT",
+      "source": "bbc_sport",
+      "title": "From non-league to the World Cup - the Semenyo story",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-25T09:57:12Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 25 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "England's Archer 'up for the challenge' of new bowling role",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day"
+    },
+    {
+      "detected_at": "2026-12-25T09:57:12Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 25 Dec 2026 07:00:00 GMT",
+      "source": "sky_sports",
+      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T02:42:42Z"
+  "updated_at": "2026-12-25T09:57:12Z"
 }

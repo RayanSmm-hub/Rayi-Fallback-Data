@@ -12,6 +12,15 @@
     },
     {
       "matched_player_ids": [
+        397
+      ],
+      "published_at_raw": "Tue, 23 Jun 2026 11:40:47 GMT",
+      "source": "bbc_sport",
+      "title": "From non-league to the World Cup - the Semenyo story",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         12
       ],
       "published_at_raw": "Wed, 23 Dec 2026 15:59:43 GMT",
@@ -75,6 +84,24 @@
     },
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 25 Dec 2026 09:00:00 GMT",
+      "source": "sky_sports",
+      "title": "England's Archer 'up for the challenge' of new bowling role",
+      "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 25 Dec 2026 07:00:00 GMT",
+      "source": "sky_sports",
+      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+      "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler"
+    },
+    {
+      "matched_player_ids": [
         249
       ],
       "published_at_raw": "Thu, 24 Dec 2026 11:55:00 GMT",
@@ -90,15 +117,6 @@
       "source": "sky_sports",
       "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
       "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Thu, 24 Dec 2026 09:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-      "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
     }
   ],
   "schema_version": 1,
@@ -107,5 +125,5 @@
     "sky_sports"
   ],
   "target_event": 17,
-  "updated_at": "2026-12-25T02:42:42Z"
+  "updated_at": "2026-12-25T09:57:12Z"
 }
