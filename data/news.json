@@ -12,24 +12,6 @@
     },
     {
       "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Thu, 24 Dec 2026 12:59:24 GMT",
-      "source": "bbc_sport",
-      "title": "Barry to remain with England as Ipswich move off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        397
-      ],
-      "published_at_raw": "Tue, 23 Jun 2026 11:40:47 GMT",
-      "source": "bbc_sport",
-      "title": "From non-league to the World Cup - the Semenyo story",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
@@ -39,21 +21,12 @@
     },
     {
       "matched_player_ids": [
-        552
+        249
       ],
-      "published_at_raw": "Wed, 23 Dec 2026 15:53:52 GMT",
+      "published_at_raw": "Thu, 24 Dec 2026 12:59:24 GMT",
       "source": "bbc_sport",
-      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Wed, 23 Dec 2026 21:40:37 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
+      "title": "Barry to remain with England as Ipswich move off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -72,33 +45,6 @@
       "source": "bbc_sport",
       "title": "'I felt I was representing all girls' - life as a female Premier League official",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 26 Dec 2026 07:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 25 Dec 2026 09:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Archer 'up for the challenge' of new bowling role",
-      "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 25 Dec 2026 07:00:00 GMT",
-      "source": "sky_sports",
-      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
-      "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler"
     }
   ],
   "schema_version": 1,
@@ -106,6 +52,6 @@
     "bbc_sport",
     "sky_sports"
   ],
-  "target_event": 17,
-  "updated_at": "2026-12-26T09:29:22Z"
+  "target_event": 18,
+  "updated_at": "2026-12-26T15:50:57Z"
 }
