@@ -3,6 +3,25 @@
   "items": [
     {
       "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:37:47 GMT",
+      "source": "bbc_sport",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384,
+        411
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:00:02 GMT",
+      "source": "bbc_sport",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         379
       ],
       "published_at_raw": "Sat, 26 Dec 2026 19:34:43 GMT",
@@ -14,19 +33,10 @@
       "matched_player_ids": [
         384
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 08:28:00 GMT",
+      "published_at_raw": "Sat, 26 Dec 2026 23:02:03 GMT",
       "source": "bbc_sport",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 23:17:20 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -36,6 +46,42 @@
       "source": "bbc_sport",
       "title": "'I felt I was representing all girls' - life as a female Premier League official",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:24:00 GMT",
+      "source": "sky_sports",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 26 Jul 2026 21:47:00 BST",
+      "source": "sky_sports",
+      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 18:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612"
     }
   ],
   "schema_version": 1,
@@ -44,5 +90,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-26T19:57:14Z"
+  "updated_at": "2026-12-26T23:29:39Z"
 }

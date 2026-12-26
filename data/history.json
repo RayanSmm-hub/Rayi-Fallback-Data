@@ -1,83 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-11T15:03:10Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Wed, 11 Nov 2026 10:23:37 GMT",
-      "source": "bbc_sport",
-      "title": "Shirt pull on Isak should have been penalty - panel",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6n8d8kl125vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-11T15:03:10Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 11 Nov 2026 10:32:23 GMT",
-      "source": "bbc_sport",
-      "title": "Bromley signings 'not good enough' - ex-boss Woodman",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5x2wle9nnvzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-11T15:03:10Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Wed, 11 Nov 2026 10:17:00 GMT",
-      "source": "sky_sports",
-      "title": "England's Bethell out of Australia tour and a doubt for South Africa Tests",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13610898/jacob-bethell-england-batter-out-of-australia-white-ball-tour-and-doubt-for-test-series-in-south-africa"
-    },
-    {
-      "detected_at": "2026-11-11T15:03:10Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Wed, 11 Nov 2026 10:33:00 GMT",
-      "source": "sky_sports",
-      "title": "Liverpool incorrectly denied pen vs Arsenal says independent panel",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13610916/liverpool-incorrectly-denied-penalty-for-jurrien-timber-pull-on-alexander-isak-vs-arsenal-rules-independent-panel"
-    },
-    {
-      "detected_at": "2026-11-11T15:03:10Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sun, 20 Sep 2026 08:00:00 BST",
-      "source": "sky_sports",
-      "title": "Australia in turmoil, Bethell's injury and Patterson-White's England Test call up",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/podcasts/36578/11933948/sky-sports-cricket-podcast-with-nasser-hussain-and-michael-atherton"
-    },
-    {
-      "detected_at": "2026-11-12T03:14:42Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 11 Nov 2026 22:19:00 GMT",
-      "source": "sky_sports",
-      "title": "Korda seeks LPGA Hall of Fame place and familiar success at The Annika",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/golf/news/12040/13611240/the-annika-nelly-korda-seeks-lpga-hall-of-fame-place-and-familiar-success-at-pelican-golf-club-live-on-sky-sports"
-    },
-    {
-      "detected_at": "2026-11-12T11:40:31Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 04:32:42 GMT",
-      "source": "bbc_sport",
-      "title": "Wales' James warns of Norwegian revenge in Oslo",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jl1kenvyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-12T11:40:31Z",
       "matched_player_ids": [
         385
@@ -6180,8 +6103,86 @@
       "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:37:47 GMT",
+      "source": "bbc_sport",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384,
+        411
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:00:02 GMT",
+      "source": "bbc_sport",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 23:02:03 GMT",
+      "source": "bbc_sport",
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:24:00 GMT",
+      "source": "sky_sports",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 22:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 26 Jul 2026 21:47:00 BST",
+      "source": "sky_sports",
+      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
+    },
+    {
+      "detected_at": "2026-12-26T23:29:39Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 18:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:57:14Z"
+  "updated_at": "2026-12-26T23:29:39Z"
 }
