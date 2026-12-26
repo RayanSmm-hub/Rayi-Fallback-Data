@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        379
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 19:34:43 GMT",
+      "source": "bbc_sport",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sat, 26 Dec 2026 08:28:00 GMT",
@@ -21,24 +30,6 @@
     },
     {
       "matched_player_ids": [
-        249
-      ],
-      "published_at_raw": "Thu, 24 Dec 2026 12:59:24 GMT",
-      "source": "bbc_sport",
-      "title": "Barry to remain with England as Ipswich move off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Mon, 21 Dec 2026 00:00:44 GMT",
-      "source": "bbc_sport",
-      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         449
       ],
       "published_at_raw": "Mon, 21 Dec 2026 06:49:31 GMT",
@@ -53,5 +44,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-26T15:50:57Z"
+  "updated_at": "2026-12-26T19:57:14Z"
 }
