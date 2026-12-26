@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-10T19:55:06Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 10 Nov 2026 15:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Brundle's verdict as Mercedes seal title in 'chaotic Interlagos style'",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/f1/news/12040/13610204/sao-paulo-gp-martin-brundles-verdict-as-mercedes-seal-2026-f1-constructors-title-and-lando-norris-wins-wet-race-in-brazil"
-    },
-    {
-      "detected_at": "2026-11-11T00:26:54Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Tue, 10 Nov 2026 22:44:00 GMT",
-      "source": "sky_sports",
-      "title": "Papers: Berrada and Wilcox set to remain at Old Trafford",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13610742/omar-berrada-and-jason-wilcox-set-to-remain-at-man-utd-with-michael-carricks-future-in-doubt-paper-talk"
-    },
-    {
       "detected_at": "2026-11-11T06:58:21Z",
       "matched_player_ids": [
         226
@@ -6160,8 +6138,30 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Guéhi"
+    },
+    {
+      "detected_at": "2026-12-26T09:29:22Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 08:28:00 GMT",
+      "source": "bbc_sport",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-26T09:29:22Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 07:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T02:31:08Z"
+  "updated_at": "2026-12-26T09:29:22Z"
 }
