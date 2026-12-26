@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-10T12:14:19Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Tue, 10 Nov 2026 11:41:27 GMT",
-      "source": "bbc_sport",
-      "title": "Hill gets first England call-up as Konsa cover",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckjrwrggjlryo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-10T19:55:06Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 10 Nov 2026 19:14:14 GMT",
-      "source": "bbc_sport",
-      "title": "Lecturer's bid to challenge Fifa president Infantino",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5656p79elo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-10T19:55:06Z",
       "matched_player_ids": [
         449
@@ -6156,8 +6134,34 @@
       "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 57,
+          "before": 58
+        }
+      },
+      "detected_at": "2026-12-26T02:31:08Z",
+      "player_id": 94,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Schade"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 58,
+          "before": 59
+        }
+      },
+      "detected_at": "2026-12-26T02:31:08Z",
+      "player_id": 388,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Guéhi"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:04:12Z"
+  "updated_at": "2026-12-26T02:31:08Z"
 }
