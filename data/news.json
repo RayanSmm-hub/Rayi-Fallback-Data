@@ -5,19 +5,19 @@
       "matched_player_ids": [
         384
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 22:37:47 GMT",
+      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
       "source": "bbc_sport",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
         384
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
+      "published_at_raw": "Sat, 26 Dec 2026 22:37:47 GMT",
       "source": "bbc_sport",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -67,39 +67,30 @@
     },
     {
       "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 15:23:00 GMT",
+      "source": "sky_sports",
+      "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
+      "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea"
+    },
+    {
+      "matched_player_ids": [
+        154
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 15:21:00 GMT",
+      "source": "sky_sports",
+      "title": "Joao Pedro and Palmer combine for Chelsea's second",
+      "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sun, 27 Dec 2026 07:05:00 GMT",
       "source": "sky_sports",
       "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
       "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 26 Dec 2026 22:15:00 GMT",
-      "source": "sky_sports",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 26 Jul 2026 21:47:00 BST",
-      "source": "sky_sports",
-      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 08:12:00 GMT",
-      "source": "sky_sports",
-      "title": "Commanders defeat Vikings with late touchdown",
-      "url": "https://www.skysports.com/nfl/news/12040/13627792/nfl-washington-commanders-win-17-10-with-late-touchdown-as-minnesota-vikings-miss-chance-to-secure-playoff-berth"
     }
   ],
   "schema_version": 1,
@@ -108,5 +99,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-27T09:53:07Z"
+  "updated_at": "2026-12-27T16:49:20Z"
 }
