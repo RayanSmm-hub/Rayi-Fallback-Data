@@ -3,6 +3,42 @@
   "items": [
     {
       "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 18:07:23 GMT",
+      "source": "bbc_sport",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 20:11:58 GMT",
+      "source": "bbc_sport",
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 18:24:04 GMT",
+      "source": "bbc_sport",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 20:48:13 GMT",
+      "source": "bbc_sport",
+      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
@@ -21,22 +57,21 @@
     },
     {
       "matched_player_ids": [
-        379
+        385
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 19:34:43 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 19:14:52 GMT",
       "source": "bbc_sport",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+      "title": "Pochettino 'so happy' with win over Forest",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        384,
-        411
+        385
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 22:00:02 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 19:13:56 GMT",
       "source": "bbc_sport",
-      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -60,37 +95,10 @@
       "matched_player_ids": [
         306
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 07:00:00 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 19:47:00 GMT",
       "source": "sky_sports",
-      "title": "History-chasing Greaves reveals she 'didn't want to play again' before Worlds",
-      "url": "https://www.skysports.com/darts/news/12040/13627534/beau-greaves-reveals-she-didnt-want-to-play-again-before-world-darts-championship-as-she-chases-history"
-    },
-    {
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 15:23:00 GMT",
-      "source": "sky_sports",
-      "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-      "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea"
-    },
-    {
-      "matched_player_ids": [
-        154
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 15:21:00 GMT",
-      "source": "sky_sports",
-      "title": "Joao Pedro and Palmer combine for Chelsea's second",
-      "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 07:05:00 GMT",
-      "source": "sky_sports",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
+      "title": "Greaves leads Drayton after Schindler's nine-dart magic in epic victory LIVE!",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
@@ -99,5 +107,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-27T16:49:20Z"
+  "updated_at": "2026-12-27T21:16:16Z"
 }

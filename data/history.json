@@ -1,97 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-14T08:52:37Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 07:22:00 GMT",
-      "source": "sky_sports",
-      "title": "Goalkeeper Owono given 12-match ban after De Miguel's death from collision",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13612118/goalkeeper-jesus-owono-given-12-match-ban-after-tenerife-forward-jesus-de-miguels-death-following-collision"
-    },
-    {
-      "detected_at": "2026-11-14T15:37:27Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 09:57:20 GMT",
-      "source": "bbc_sport",
-      "title": "NI target challenge of Nations League promotion",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e0dzvy0vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-14T20:28:18Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 19:23:13 GMT",
-      "source": "bbc_sport",
-      "title": "Haaland helps Norway to win over Wales in Nations League",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr20vgxv43p8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-14T20:28:18Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 23:09:07 GMT",
-      "source": "bbc_sport",
-      "title": "'A lie' & 'nonsense' - Palmer committed to England, says Rogers",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kjne5y8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-14T20:28:18Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 18:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Grand Slam of Darts LIVE! Wade and Price win with Littler vs Greaves to come",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13611907/grand-slam-of-darts-commentary-updates-scores-analysis-with-luke-littler-beau-greaves-luke-humphries-in-action"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 49,
-          "before": 48
-        }
-      },
-      "detected_at": "2026-11-15T00:09:20Z",
-      "player_id": 31,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Konsa"
-    },
-    {
-      "detected_at": "2026-11-15T00:09:20Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 22:26:56 GMT",
-      "source": "bbc_sport",
-      "title": "White has 'exciting future' despite boos - Rice",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq0mdzrjn0j2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-15T00:09:20Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 22:40:02 GMT",
-      "source": "bbc_sport",
-      "title": "Hallgrimsson rues 'painful' defeat for Republic of Ireland",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e4w75wxpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-15T00:09:20Z",
       "matched_player_ids": [
         306
@@ -6211,8 +6120,98 @@
       "title": "Joao Pedro and Palmer combine for Chelsea's second",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea"
+    },
+    {
+      "changes": {
+        "news": {
+          "after": "Knee injury - 75% chance of playing",
+          "before": "Unspecified injury - 75% chance of playing"
+        }
+      },
+      "detected_at": "2026-12-27T21:16:16Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 18:07:23 GMT",
+      "source": "bbc_sport",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 20:11:58 GMT",
+      "source": "bbc_sport",
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 18:24:04 GMT",
+      "source": "bbc_sport",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 20:48:13 GMT",
+      "source": "bbc_sport",
+      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 19:14:52 GMT",
+      "source": "bbc_sport",
+      "title": "Pochettino 'so happy' with win over Forest",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 19:13:56 GMT",
+      "source": "bbc_sport",
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T21:16:16Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 19:47:00 GMT",
+      "source": "sky_sports",
+      "title": "Greaves leads Drayton after Schindler's nine-dart magic in epic victory LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:49:20Z"
+  "updated_at": "2026-12-27T21:16:16Z"
 }
