@@ -12,6 +12,15 @@
     },
     {
       "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
+      "source": "bbc_sport",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384,
         411
       ],
@@ -28,6 +37,15 @@
       "source": "bbc_sport",
       "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 00:10:52 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -73,15 +91,6 @@
       "source": "sky_sports",
       "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 26 Dec 2026 18:05:00 GMT",
-      "source": "sky_sports",
-      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612"
     }
   ],
   "schema_version": 1,
@@ -90,5 +99,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-26T23:29:39Z"
+  "updated_at": "2026-12-27T02:47:26Z"
 }

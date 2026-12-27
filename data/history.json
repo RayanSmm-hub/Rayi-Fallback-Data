@@ -1,96 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-12T11:40:31Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 10:50:00 GMT",
-      "source": "sky_sports",
-      "title": "From Champions League finish to drop zone: How Carrick's reign unravelled",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13602738/michael-carrick-sacked-by-man-utd-how-his-old-trafford-reign-unravelled-in-worst-start-to-a-season-in-40-years"
-    },
-    {
-      "detected_at": "2026-11-12T19:38:15Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 14:49:00 GMT",
-      "source": "sky_sports",
-      "title": "Neville 'disgusted' at Man Utd's treatment of Carrick",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13611501/gary-neville-man-utds-treatment-of-michael-carrick-disgusting-as-mauricio-pochettino-prepares-to-take-over-at-old-trafford"
-    },
-    {
-      "detected_at": "2026-11-12T19:38:15Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 14:10:00 GMT",
-      "source": "sky_sports",
-      "title": "Greaves 'excited' to face Littler at Grand Slam of Darts",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/news/12040/13611422/beau-greaves-excited-to-face-luke-littler-at-grand-slam-of-darts-in-wolverhampton-this-saturday"
-    },
-    {
-      "detected_at": "2026-11-13T00:55:30Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Thu, 12 Nov 2026 23:09:07 GMT",
-      "source": "bbc_sport",
-      "title": "'A lie' & 'nonsense' - Palmer committed to England, says Rogers",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kjne5y8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-13T00:55:30Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 07 Nov 2026 18:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Arsenal latest: White won't walk away from England boos, says Tuchel",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "detected_at": "2026-11-13T00:55:30Z",
-      "matched_player_ids": [
-        40,
-        154
-      ],
-      "published_at_raw": "Tue, 10 Nov 2026 21:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Chelsea latest: Tuchel responds to Rogers' passionate defence of Palmer",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "detected_at": "2026-11-13T07:39:52Z",
-      "matched_player_ids": [
-        356
-      ],
-      "published_at_raw": "Fri, 13 Nov 2026 06:57:25 GMT",
-      "source": "bbc_sport",
-      "title": "Liverpool and Van Dijk have a decision to make",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnd2pgd06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-13T15:57:21Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Fri, 13 Nov 2026 10:00:46 GMT",
-      "source": "bbc_sport",
-      "title": "The club preparing to play again after the death of a player",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6vg7gz9w5edo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-13T15:57:21Z",
       "matched_player_ids": [
         411
@@ -6181,8 +6091,108 @@
       "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 84,
+          "before": 83
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 4,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gabriel"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 67,
+          "before": 68
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 81,
+          "before": 80
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 40,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Rogers"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 76,
+          "before": 75
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 91,
+          "before": 92
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 47,
+          "before": 48
+        }
+      },
+      "detected_at": "2026-12-27T02:47:26Z",
+      "player_id": 469,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "N.Williams"
+    },
+    {
+      "detected_at": "2026-12-27T02:47:26Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
+      "source": "bbc_sport",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-27T02:47:26Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 00:10:52 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T23:29:39Z"
+  "updated_at": "2026-12-27T02:47:26Z"
 }
