@@ -1,138 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-15T00:09:20Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 22:08:00 GMT",
-      "source": "sky_sports",
-      "title": "Littler opens bid for third Grand Slam crown with stunning Greaves win",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/news/12040/13612232/grand-slam-of-darts-luke-littler-turns-on-magical-display-to-defeat-beau-greaves-as-ross-smith-suffers-shock-defeat"
-    },
-    {
-      "detected_at": "2026-11-15T00:09:20Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sat, 14 Nov 2026 22:08:00 GMT",
-      "source": "sky_sports",
-      "title": "Reigning champion Littler 'unplayable' in emphatic win over Greaves",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13612359/luke-littler-vs-beau-greaves-grand-slam-of-darts-highlights"
-    },
-    {
-      "detected_at": "2026-11-15T14:39:48Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 15 Nov 2026 11:28:25 GMT",
-      "source": "bbc_sport",
-      "title": "Wenger decides not to challenge Fifa chief Infantino",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c539gn33z1l3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-15T14:39:48Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 15 Nov 2026 14:06:19 GMT",
-      "source": "bbc_sport",
-      "title": "Club's first match since player's death abandoned because of serious injury",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm98xd2dpjd7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-15T20:11:41Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 15 Nov 2026 18:40:00 GMT",
-      "source": "sky_sports",
-      "title": "Grand Slam of Darts LIVE! Greaves in must-win clash with Evans, Smith also playing",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13612309/grand-slam-of-darts-commentary-updates-scores-analysis-with-jonny-clayton-josh-rock-ross-smith-in-action"
-    },
-    {
-      "detected_at": "2026-11-15T20:11:41Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 15 Nov 2026 18:49:00 GMT",
-      "source": "sky_sports",
-      "title": "Ex-Aussie bowler rejects Cummins' sandpapergate claim: 'Everyone knew'",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13612567/chadd-sayers-former-australian-bowler-rejects-pat-cummins-claims-about-sandpapergate-everyone-knew-what-was-going-on"
-    },
-    {
-      "detected_at": "2026-11-16T00:11:44Z",
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 15 Nov 2026 22:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Grand Slam of Darts: Four seeds crash out as Greaves exits despite win",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/darts/news/12040/13612535/grand-slam-of-darts-jonny-clayton-ross-smith-josh-rock-luke-woodhouse-and-beau-greaves-all-exit-tournament"
-    },
-    {
-      "detected_at": "2026-11-16T17:18:13Z",
-      "matched_player_ids": [
-        226,
-        385
-      ],
-      "published_at_raw": "Mon, 16 Nov 2026 13:01:41 GMT",
-      "source": "bbc_sport",
-      "title": "Has Trafford replaced Pickford as England No 1?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r752ykzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-16T17:18:13Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Mon, 16 Nov 2026 15:55:16 GMT",
-      "source": "bbc_sport",
-      "title": "Wales without Williams for Portugal as Bellamy makes Vitinha point",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgk3nv6pqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Ankle injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-17T00:58:14Z",
-      "player_id": 469,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "N.Williams"
-    },
-    {
-      "detected_at": "2026-11-17T00:58:14Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Mon, 16 Nov 2026 22:06:32 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd to resurrect Hall interest - Tuesday's gossip",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91x7nz85jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-17T00:58:14Z",
       "matched_player_ids": [
         385
@@ -6210,8 +6078,136 @@
       "title": "Greaves leads Drayton after Schindler's nine-dart magic in epic victory LIVE!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 77,
+          "before": 76
+        }
+      },
+      "detected_at": "2026-12-28T01:29:13Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 67,
+          "before": 66
+        }
+      },
+      "detected_at": "2026-12-28T01:29:13Z",
+      "player_id": 453,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barnes"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 79,
+          "before": 80
+        }
+      },
+      "detected_at": "2026-12-28T01:29:13Z",
+      "player_id": 480,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Gibbs-White"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 21:32:23 GMT",
+      "source": "bbc_sport",
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        26
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:18 GMT",
+      "source": "bbc_sport",
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        26
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
+      "source": "bbc_sport",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Littler continues title charge after Greaves makes Ally Pally history",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:00 GMT",
+      "source": "sky_sports",
+      "title": "Highlights: Greaves makes history with sensational win over Drayton",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        449,
+        469
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:18:00 GMT",
+      "source": "sky_sports",
+      "title": "Highlights: Littler wins battle of the showboaters!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
+    },
+    {
+      "detected_at": "2026-12-28T01:29:13Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T21:16:16Z"
+  "updated_at": "2026-12-28T01:29:13Z"
 }

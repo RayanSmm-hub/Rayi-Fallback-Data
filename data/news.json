@@ -3,9 +3,36 @@
   "items": [
     {
       "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 21:32:23 GMT",
+      "source": "bbc_sport",
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        26
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:18 GMT",
+      "source": "bbc_sport",
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        26
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
+      "source": "bbc_sport",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         40
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 18:07:23 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 21:32:06 GMT",
       "source": "bbc_sport",
       "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
@@ -14,7 +41,7 @@
       "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 20:11:58 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 21:30:29 GMT",
       "source": "bbc_sport",
       "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
@@ -23,7 +50,7 @@
       "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 18:24:04 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 21:30:23 GMT",
       "source": "bbc_sport",
       "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
@@ -45,15 +72,6 @@
       "source": "bbc_sport",
       "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
       "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 26 Dec 2026 22:37:47 GMT",
-      "source": "bbc_sport",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -95,10 +113,56 @@
       "matched_player_ids": [
         306
       ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Littler continues title charge after Greaves makes Ally Pally history",
+      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
+        469
+      ],
       "published_at_raw": "Sun, 27 Dec 2026 19:47:00 GMT",
       "source": "sky_sports",
-      "title": "Greaves leads Drayton after Schindler's nine-dart magic in epic victory LIVE!",
+      "title": "'It would have been adios!' - Littler feared deciding set threat against Williams",
       "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:00 GMT",
+      "source": "sky_sports",
+      "title": "Highlights: Greaves makes history with sensational win over Drayton",
+      "url": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton"
+    },
+    {
+      "matched_player_ids": [
+        449,
+        469
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 23:18:00 GMT",
+      "source": "sky_sports",
+      "title": "Highlights: Littler wins battle of the showboaters!",
+      "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+      "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
     }
   ],
   "schema_version": 1,
@@ -107,5 +171,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-27T21:16:16Z"
+  "updated_at": "2026-12-28T01:29:13Z"
 }
