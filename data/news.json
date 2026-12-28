@@ -21,21 +21,21 @@
     },
     {
       "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
-      "source": "bbc_sport",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sun, 27 Dec 2026 20:48:13 GMT",
       "source": "bbc_sport",
       "title": "Inter weigh up Donnarumma move  - Monday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sun, 20 Dec 2026 22:06:06 GMT",
+      "source": "bbc_sport",
+      "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -57,30 +57,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        26
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 21:30:23 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
       "source": "bbc_sport",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 22:06:06 GMT",
-      "source": "bbc_sport",
-      "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
-      "source": "bbc_sport",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -111,6 +93,24 @@
     },
     {
       "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Sun, 27 Dec 2026 21:30:23 GMT",
+      "source": "bbc_sport",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
+      "source": "bbc_sport",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sat, 26 Dec 2026 23:02:03 GMT",
@@ -122,46 +122,10 @@
       "matched_player_ids": [
         306
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:05:00 GMT",
+      "published_at_raw": "Mon, 28 Dec 2026 16:25:00 GMT",
       "source": "sky_sports",
-      "title": "Littler continues title charge after Greaves makes Ally Pally history",
-      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Mon, 28 Dec 2026 07:00:00 GMT",
-      "source": "sky_sports",
-      "title": "'One for the ages' - Littler hoping to meet Greaves in quarter-finals",
-      "url": "https://www.skysports.com/darts/news/12040/13627848/luke-littler-hoping-to-meet-beau-greaves-in-world-darts-championship-quarter-finals-for-match-of-the-ages"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 22:00:00 GMT",
-      "source": "sky_sports",
-      "title": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
-      "url": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 19:47:00 GMT",
-      "source": "sky_sports",
-      "title": "'It would have been adios!' - Littler feared deciding set threat against Williams",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:01:00 GMT",
-      "source": "sky_sports",
-      "title": "Highlights: Greaves makes history with sensational win over Drayton",
-      "url": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton"
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace"
     },
     {
       "matched_player_ids": [
@@ -172,6 +136,15 @@
       "source": "sky_sports",
       "title": "Highlights: Littler wins battle of the showboaters!",
       "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Mon, 28 Dec 2026 08:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+      "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side"
     }
   ],
   "schema_version": 1,
@@ -180,5 +153,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-28T08:46:11Z"
+  "updated_at": "2026-12-28T19:49:45Z"
 }
