@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-17T18:26:50Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 17 Nov 2026 14:28:00 GMT",
-      "source": "sky_sports",
-      "title": "Tiger confirms date for fresh PGA Tour comeback",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/golf/news/12040/13613268/tiger-woods-15-time-major-champion-to-make-pga-tour-comeback-at-decembers-hero-world-challenge-in-bahamas"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 60,
@@ -6220,8 +6209,19 @@
       "title": "Papers: Cherki considering his Man City future",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
+    },
+    {
+      "detected_at": "2026-12-29T10:30:52Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Mon, 28 Dec 2026 12:00:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:48:24Z"
+  "updated_at": "2026-12-29T10:30:52Z"
 }

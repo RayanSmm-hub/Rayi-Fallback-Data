@@ -32,24 +32,6 @@
       "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 21:30:29 GMT",
-      "source": "bbc_sport",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
-      "source": "bbc_sport",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
       "published_at_raw": "Sun, 27 Dec 2026 19:14:52 GMT",
       "source": "bbc_sport",
       "title": "Pochettino 'so happy' with win over Forest",
@@ -77,19 +59,19 @@
       "matched_player_ids": [
         385
       ],
-      "published_at_raw": "Sun, 27 Dec 2026 21:30:23 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 21:30:29 GMT",
       "source": "bbc_sport",
-      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
-        384
+        26
       ],
-      "published_at_raw": "Sat, 26 Dec 2026 23:41:23 GMT",
+      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
       "source": "bbc_sport",
-      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -102,31 +84,21 @@
     },
     {
       "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Mon, 28 Dec 2026 12:00:00 GMT",
+      "source": "sky_sports",
+      "title": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+    },
+    {
+      "matched_player_ids": [
         399
       ],
       "published_at_raw": "Mon, 28 Dec 2026 22:15:00 GMT",
       "source": "sky_sports",
       "title": "Papers: Cherki considering his Man City future",
       "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Mon, 28 Dec 2026 16:25:00 GMT",
-      "source": "sky_sports",
-      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        449,
-        469
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:18:00 GMT",
-      "source": "sky_sports",
-      "title": "Highlights: Littler wins battle of the showboaters!",
-      "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
     }
   ],
   "schema_version": 1,
@@ -135,5 +107,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-29T02:48:24Z"
+  "updated_at": "2026-12-29T10:30:52Z"
 }
