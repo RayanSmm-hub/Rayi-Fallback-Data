@@ -21,24 +21,6 @@
     },
     {
       "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 20:48:13 GMT",
-      "source": "bbc_sport",
-      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        106
-      ],
-      "published_at_raw": "Sun, 20 Dec 2026 22:06:06 GMT",
-      "source": "bbc_sport",
-      "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         40
       ],
       "published_at_raw": "Sun, 27 Dec 2026 21:32:06 GMT",
@@ -120,6 +102,15 @@
     },
     {
       "matched_player_ids": [
+        399
+      ],
+      "published_at_raw": "Mon, 28 Dec 2026 22:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Papers: Cherki considering his Man City future",
+      "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
+    },
+    {
+      "matched_player_ids": [
         306
       ],
       "published_at_raw": "Mon, 28 Dec 2026 16:25:00 GMT",
@@ -136,15 +127,6 @@
       "source": "sky_sports",
       "title": "Highlights: Littler wins battle of the showboaters!",
       "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Mon, 28 Dec 2026 08:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-      "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side"
     }
   ],
   "schema_version": 1,
@@ -153,5 +135,5 @@
     "sky_sports"
   ],
   "target_event": 18,
-  "updated_at": "2026-12-28T19:49:45Z"
+  "updated_at": "2026-12-29T02:48:24Z"
 }
