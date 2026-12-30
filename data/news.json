@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        356
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 07:43:30 GMT",
+      "source": "bbc_sport",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Tue, 29 Dec 2026 20:00:14 GMT",
@@ -12,12 +21,12 @@
     },
     {
       "matched_player_ids": [
-        356
+        384
       ],
-      "published_at_raw": "Wed, 30 Dec 2026 07:43:30 GMT",
+      "published_at_raw": "Tue, 29 Dec 2026 23:03:00 GMT",
       "source": "bbc_sport",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -75,12 +84,13 @@
     },
     {
       "matched_player_ids": [
-        306
+        10,
+        480
       ],
-      "published_at_raw": "Tue, 29 Dec 2026 21:53:00 GMT",
+      "published_at_raw": "Wed, 30 Dec 2026 18:16:00 GMT",
       "source": "sky_sports",
-      "title": "Cross and Greaves play out Ally Pally thriller!",
-      "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights"
+      "title": "Comeback complete! Gibbs-White pulls Forest level at Newcastle LIVE!",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622"
     }
   ],
   "schema_version": 1,
@@ -89,5 +99,5 @@
     "sky_sports"
   ],
   "target_event": 19,
-  "updated_at": "2026-12-30T14:58:39Z"
+  "updated_at": "2026-12-30T21:12:37Z"
 }

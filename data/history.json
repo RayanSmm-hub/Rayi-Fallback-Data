@@ -2,75 +2,6 @@
   "events": [
     {
       "changes": {
-        "news": {
-          "after": "Hip injury - 75% chance of playing",
-          "before": "Unspecified injury - 75% chance of playing"
-        }
-      },
-      "detected_at": "2026-11-20T21:27:31Z",
-      "player_id": 388,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Guéhi"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Unspecified injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-20T21:27:31Z",
-      "player_id": 391,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gvardiol"
-    },
-    {
-      "detected_at": "2026-11-20T21:27:31Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 20 Nov 2026 20:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Drones, data and Bruno - Pochettino on his early Man Utd challenges",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13614363/mauricio-pochettino-manchester-united-head-coach-discusses-drone-footage-his-approach-to-data-and-bruno-fernandes-ahead-of-first-game"
-    },
-    {
-      "detected_at": "2026-11-20T21:27:31Z",
-      "matched_player_ids": [
-        356
-      ],
-      "published_at_raw": "Fri, 20 Nov 2026 20:15:00 GMT",
-      "source": "sky_sports",
-      "title": "Van Dijk uncertain on Liverpool future",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13614508/liverpool-virgil-van-dijk-uncertain-on-anfield-future-beyond-the-summer-but-believes-he-can-play-for-many-more-years"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 63,
-          "before": 62
-        }
-      },
-      "detected_at": "2026-11-21T02:44:01Z",
-      "player_id": 1,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Raya"
-    },
-    {
-      "changes": {
         "now_cost": {
           "after": 59,
           "before": 60
@@ -6218,8 +6149,94 @@
       "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Knee injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-30T21:12:37Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Head injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-30T21:12:37Z",
+      "player_id": 445,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Thiaw"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 50
+        },
+        "news": {
+          "after": "",
+          "before": "Knee injury - 50% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2026-12-30T21:12:37Z",
+      "player_id": 542,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "E.Le Fée"
+    },
+    {
+      "detected_at": "2026-12-30T21:12:37Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:03:00 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-30T21:12:37Z",
+      "matched_player_ids": [
+        10,
+        480
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 18:16:00 GMT",
+      "source": "sky_sports",
+      "title": "Comeback complete! Gibbs-White pulls Forest level at Newcastle LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:58:39Z"
+  "updated_at": "2026-12-30T21:12:37Z"
 }

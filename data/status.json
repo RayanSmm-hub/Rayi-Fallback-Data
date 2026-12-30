@@ -9,13 +9,13 @@
   ],
   "fixture_count": 10,
   "live_available": true,
-  "news_matches": 9,
+  "news_matches": 10,
   "note": "Temporary public read-only fallback. No secrets, private model code, or personal identifiers.",
   "players_found": 53,
   "schema_version": 1,
   "service": "Ray.i FPL fallback data",
   "state": "DEGRADED",
   "target_event": 19,
-  "updated_at": "2026-12-30T14:58:39Z",
+  "updated_at": "2026-12-30T21:12:37Z",
   "watchlist_count": 53
 }
