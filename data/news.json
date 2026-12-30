@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 20:00:14 GMT",
+      "source": "bbc_sport",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 27 Dec 2026 19:14:52 GMT",
@@ -21,39 +30,30 @@
     },
     {
       "matched_player_ids": [
+        399
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 22:12:39 GMT",
+      "source": "bbc_sport",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:03:00 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         384
       ],
       "published_at_raw": "Sun, 27 Dec 2026 00:10:52 GMT",
       "source": "bbc_sport",
       "title": "Donnarumma needs to be taken out of Man City team - Rooney",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 21:32:06 GMT",
-      "source": "bbc_sport",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 21:30:29 GMT",
-      "source": "bbc_sport",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        26
-      ],
-      "published_at_raw": "Sun, 27 Dec 2026 23:01:46 GMT",
-      "source": "bbc_sport",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -66,12 +66,39 @@
     },
     {
       "matched_player_ids": [
-        449
+        306
       ],
-      "published_at_raw": "Tue, 29 Dec 2026 16:11:00 GMT",
+      "published_at_raw": "Tue, 29 Dec 2026 21:53:00 GMT",
       "source": "sky_sports",
-      "title": "Smokehouse continues dream season for Snowden and Sheehan",
-      "url": "https://www.skysports.com/racing/news/12040/13628375/newbury-smokehouse-continues-dream-season-for-jamie-snowden-and-gavin-sheehan"
+      "title": "Cross and Greaves play out Ally Pally thriller!",
+      "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:51:00 GMT",
+      "source": "sky_sports",
+      "title": "'My own fault' - Greaves takes positives from 'massive' Worlds run",
+      "url": "https://www.skysports.com/darts/news/12040/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault"
+    },
+    {
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown",
+      "url": "https://www.skysports.com/darts/news/12040/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+    },
+    {
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 22:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
     }
   ],
   "schema_version": 1,
@@ -79,6 +106,6 @@
     "bbc_sport",
     "sky_sports"
   ],
-  "target_event": 18,
-  "updated_at": "2026-12-29T18:34:01Z"
+  "target_event": 19,
+  "updated_at": "2026-12-30T00:10:30Z"
 }

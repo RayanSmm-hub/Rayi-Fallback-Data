@@ -1,196 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-18T01:11:58Z",
-      "matched_player_ids": [
-        356
-      ],
-      "published_at_raw": "Tue, 17 Nov 2026 22:25:16 GMT",
-      "source": "bbc_sport",
-      "title": "Liverpool lead Chelsea in Camara race - Wednesday's gossip",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvx2xwx604y0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-18T01:11:58Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Tue, 17 Nov 2026 18:29:00 GMT",
-      "source": "sky_sports",
-      "title": "JJ Gabriel says goodbye to Man Utd with Real Madrid move close",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13613361/jj-gabriel-transfer-news-manchester-united-teenager-announces-departure-from-club-amid-real-madrid-agreement"
-    },
-    {
-      "detected_at": "2026-11-18T01:11:58Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Tue, 17 Nov 2026 21:49:00 GMT",
-      "source": "sky_sports",
-      "title": "Northern Ireland promoted to Nations League top tier with draw in Hungary",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/hungary-vs-northern-ireland/report/554131"
-    },
-    {
-      "detected_at": "2026-11-18T17:52:07Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 18 Nov 2026 13:05:48 GMT",
-      "source": "bbc_sport",
-      "title": "Israel row a 'defining moment for us' - Hallgrimsson",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/credqnv9xe4vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-18T17:52:07Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Wed, 18 Nov 2026 10:48:39 GMT",
-      "source": "bbc_sport",
-      "title": "Williams to join temporary Swansea coaching team",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5lyk9rp0vjgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-18T17:52:07Z",
-      "matched_player_ids": [
-        31
-      ],
-      "published_at_raw": "Wed, 18 Nov 2026 10:00:00 GMT",
-      "source": "sky_sports",
-      "title": "What does Arteta do with Konsa once Saliba returns?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13610324/william-saliba-or-ezri-konsa-mikel-arteta-has-tough-arsenal-selection-dilemma-when-french-defender-returns-to-full-fitness"
-    },
-    {
-      "detected_at": "2026-11-18T23:58:13Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Wed, 18 Nov 2026 20:55:01 GMT",
-      "source": "bbc_sport",
-      "title": "FA explored legal challenge to Infantino staying on",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3eg1w4ypz5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-18T23:58:13Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Wed, 18 Nov 2026 20:25:40 GMT",
-      "source": "bbc_sport",
-      "title": "Hemp and Shaw star as Manchester City get vital win at Hacken",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c32l50p1yk8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 58,
-          "before": 59
-        }
-      },
-      "detected_at": "2026-11-19T07:08:12Z",
-      "player_id": 569,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gonzalo"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 0,
-          "before": 75
-        },
-        "news": {
-          "after": "Muscular injury - Unknown return date",
-          "before": "Muscular injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "i",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-19T16:42:52Z",
-      "player_id": 552,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Brobbey"
-    },
-    {
-      "detected_at": "2026-11-19T16:42:52Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Thu, 19 Nov 2026 15:20:00 GMT",
-      "source": "sky_sports",
-      "title": "Leeds latest: 'I’m a bit bored,' jokes Farke after Trafford frenzy",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "detected_at": "2026-11-19T16:42:52Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 19 Nov 2026 16:00:00 GMT",
-      "source": "sky_sports",
-      "title": "WBC open door for Canelo to fight Hutchinson for light-heavy title",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/boxing/news/12040/13613969/wbc-open-door-for-canelo-alvarez-to-challenge-britains-willy-hutchinson-for-light-heavyweight-world-championship"
-    },
-    {
-      "detected_at": "2026-11-19T23:25:40Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Thu, 19 Nov 2026 16:42:00 GMT",
-      "source": "bbc_sport",
-      "title": "Football Daily",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sounds/play/m003501m?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-20T04:10:48Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 19 Nov 2026 23:57:54 GMT",
-      "source": "bbc_sport",
-      "title": "Arsenal 'have ingredients' but Europe's elite on another level",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnxz8dvx1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "news": {
-          "after": "Thigh injury - Expected back 20 Dec",
-          "before": "Thigh injury - Unknown return date"
-        }
-      },
-      "detected_at": "2026-11-20T13:27:03Z",
-      "player_id": 12,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Saka"
-    },
-    {
-      "detected_at": "2026-11-20T13:27:03Z",
-      "matched_player_ids": [
-        397
-      ],
-      "published_at_raw": "Fri, 20 Nov 2026 11:12:35 GMT",
-      "source": "bbc_sport",
-      "title": "Fan found not guilty of racially abusing Semenyo",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jvg27j2po?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "detected_at": "2026-11-20T13:27:03Z",
       "matched_player_ids": [
         411
@@ -6224,8 +6034,202 @@
       "title": "Smokehouse continues dream season for Snowden and Sheehan",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/racing/news/12040/13628375/newbury-smokehouse-continues-dream-season-for-jamie-snowden-and-gavin-sheehan"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 76,
+          "before": 75
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 26,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Havertz"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 80,
+          "before": 79
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 106,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Thiago"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 59,
+          "before": 58
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 115,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "De Cuyper"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 54,
+          "before": 55
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 226,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Pickford"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 56,
+          "before": 57
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 249,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barry"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 48,
+          "before": 47
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 572,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tzolakis"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 66,
+          "before": 65
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 346,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calvert-Lewin"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 118,
+          "before": 117
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 426,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "B.Fernandes"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 53,
+          "before": 52
+        }
+      },
+      "detected_at": "2026-12-30T00:10:30Z",
+      "player_id": 449,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Hall"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 20:00:14 GMT",
+      "source": "bbc_sport",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        399
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 22:12:39 GMT",
+      "source": "bbc_sport",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:03:00 GMT",
+      "source": "bbc_sport",
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 21:53:00 GMT",
+      "source": "sky_sports",
+      "title": "Cross and Greaves play out Ally Pally thriller!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:51:00 GMT",
+      "source": "sky_sports",
+      "title": "'My own fault' - Greaves takes positives from 'massive' Worlds run",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        306
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/darts/news/12040/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+    },
+    {
+      "detected_at": "2026-12-30T00:10:30Z",
+      "matched_player_ids": [
+        384
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 22:15:00 GMT",
+      "source": "sky_sports",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:34:01Z"
+  "updated_at": "2026-12-30T00:10:30Z"
 }
