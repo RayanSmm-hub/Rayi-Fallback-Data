@@ -1,38 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-20T13:27:03Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Fri, 20 Nov 2026 11:30:00 GMT",
-      "source": "sky_sports",
-      "title": "England to face Norway in Nations League last eight",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13614281/nations-league-quarter-finals-england-to-face-norway-in-the-last-eight-with-a-potential-semi-final-tie-with-germany-waiting"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Unspecified injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-20T21:27:31Z",
-      "player_id": 356,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Virgil"
-    },
-    {
       "changes": {
         "news": {
           "after": "Hip injury - 75% chance of playing",
@@ -6228,8 +6196,30 @@
       "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+    },
+    {
+      "detected_at": "2026-12-30T14:58:39Z",
+      "matched_player_ids": [
+        356
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 07:43:30 GMT",
+      "source": "bbc_sport",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-30T14:58:39Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
+      "source": "bbc_sport",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:59:37Z"
+  "updated_at": "2026-12-30T14:58:39Z"
 }

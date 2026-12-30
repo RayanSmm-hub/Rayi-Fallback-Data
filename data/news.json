@@ -12,6 +12,24 @@
     },
     {
       "matched_player_ids": [
+        356
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 07:43:30 GMT",
+      "source": "bbc_sport",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        399
+      ],
+      "published_at_raw": "Tue, 29 Dec 2026 22:12:39 GMT",
+      "source": "bbc_sport",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Sun, 27 Dec 2026 19:14:52 GMT",
@@ -27,24 +45,6 @@
       "source": "bbc_sport",
       "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
       "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        399
-      ],
-      "published_at_raw": "Tue, 29 Dec 2026 22:12:39 GMT",
-      "source": "bbc_sport",
-      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Tue, 29 Dec 2026 23:03:00 GMT",
-      "source": "bbc_sport",
-      "title": "Donnarumma dropped & Leeds move into top four",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -66,39 +66,21 @@
     },
     {
       "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
+      "source": "bbc_sport",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+    },
+    {
+      "matched_player_ids": [
         306
       ],
       "published_at_raw": "Tue, 29 Dec 2026 21:53:00 GMT",
       "source": "sky_sports",
       "title": "Cross and Greaves play out Ally Pally thriller!",
       "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Tue, 29 Dec 2026 23:51:00 GMT",
-      "source": "sky_sports",
-      "title": "'My own fault' - Greaves takes positives from 'massive' Worlds run",
-      "url": "https://www.skysports.com/darts/news/12040/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault"
-    },
-    {
-      "matched_player_ids": [
-        306
-      ],
-      "published_at_raw": "Tue, 29 Dec 2026 23:00:00 GMT",
-      "source": "sky_sports",
-      "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown",
-      "url": "https://www.skysports.com/darts/news/12040/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
-    },
-    {
-      "matched_player_ids": [
-        384
-      ],
-      "published_at_raw": "Tue, 29 Dec 2026 22:15:00 GMT",
-      "source": "sky_sports",
-      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
     }
   ],
   "schema_version": 1,
@@ -107,5 +89,5 @@
     "sky_sports"
   ],
   "target_event": 19,
-  "updated_at": "2026-12-30T06:59:37Z"
+  "updated_at": "2026-12-30T14:58:39Z"
 }
