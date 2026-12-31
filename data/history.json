@@ -1,160 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 59,
-          "before": 60
-        }
-      },
-      "detected_at": "2026-11-21T02:44:01Z",
-      "player_id": 388,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Guéhi"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 78,
-          "before": 79
-        }
-      },
-      "detected_at": "2026-11-21T02:44:01Z",
-      "player_id": 427,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Mbeumo"
-    },
-    {
-      "detected_at": "2026-11-21T10:43:08Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 06:17:32 GMT",
-      "source": "bbc_sport",
-      "title": "Jeers, injuries and doubters - White's journey back to the top",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv7028xeler2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Hip injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-21T17:53:42Z",
-      "player_id": 388,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Guéhi"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 100,
-          "before": 75
-        },
-        "news": {
-          "after": "",
-          "before": "Ankle injury - 75% chance of playing"
-        },
-        "status": {
-          "after": "a",
-          "before": "d"
-        }
-      },
-      "detected_at": "2026-11-21T17:53:42Z",
-      "player_id": 469,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "N.Williams"
-    },
-    {
-      "detected_at": "2026-11-21T17:53:42Z",
-      "matched_player_ids": [
-        411
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 15:34:35 GMT",
-      "source": "bbc_sport",
-      "title": "'It's quite clear' - Maresca believes Haaland goal should have stood",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9e85mmr3z8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-21T17:53:42Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 17:15:00 GMT",
-      "source": "sky_sports",
-      "title": "Managerless Swans hit back twice to hold West Brom",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/swansea-city-vs-west-bromwich-albion/report/560687"
-    },
-    {
-      "detected_at": "2026-11-21T17:53:42Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 16:45:00 GMT",
-      "source": "sky_sports",
-      "title": "Teenager Williams-Barnett scores and assists in Spurs' win over Ipswich",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-ipswich-town/report/559553"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Shoulder injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-21T22:51:08Z",
-      "player_id": 1,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Raya"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": null
-        },
-        "news": {
-          "after": "Unspecified injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-21T22:51:08Z",
-      "player_id": 449,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Hall"
-    },
-    {
       "detected_at": "2026-11-21T22:51:08Z",
       "matched_player_ids": [
         469
@@ -6235,8 +6081,128 @@
       "title": "Comeback complete! Gibbs-White pulls Forest level at Newcastle LIVE!",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 54,
+          "before": 55
+        }
+      },
+      "detected_at": "2026-12-31T01:50:50Z",
+      "player_id": 8,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Calafiori"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 66,
+          "before": 67
+        }
+      },
+      "detected_at": "2026-12-31T01:50:50Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 78,
+          "before": 77
+        }
+      },
+      "detected_at": "2026-12-31T01:50:50Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 53,
+          "before": 52
+        }
+      },
+      "detected_at": "2026-12-31T01:50:50Z",
+      "player_id": 385,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Trafford"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 68,
+          "before": 67
+        }
+      },
+      "detected_at": "2026-12-31T01:50:50Z",
+      "player_id": 453,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Barnes"
+    },
+    {
+      "detected_at": "2026-12-31T01:50:50Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 22:28:36 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-31T01:50:50Z",
+      "matched_player_ids": [
+        40
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 22:36:52 GMT",
+      "source": "bbc_sport",
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-31T01:50:50Z",
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 23:56:18 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd starting to play like a Pochettino team - Hart",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-31T01:50:50Z",
+      "matched_player_ids": [
+        94
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 22:54:06 GMT",
+      "source": "bbc_sport",
+      "title": "VAR is being ruined by the 'human' element - Lampard",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-31T01:50:50Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 23:15:21 GMT",
+      "source": "bbc_sport",
+      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:12:37Z"
+  "updated_at": "2026-12-31T01:50:50Z"
 }
