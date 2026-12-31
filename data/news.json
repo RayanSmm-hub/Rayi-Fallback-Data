@@ -7,7 +7,7 @@
       ],
       "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
       "source": "bbc_sport",
-      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -30,15 +30,6 @@
     },
     {
       "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Wed, 30 Dec 2026 23:56:18 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd starting to play like a Pochettino team - Hart",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         449
       ],
       "published_at_raw": "Thu, 31 Dec 2026 12:12:49 GMT",
@@ -54,6 +45,15 @@
       "source": "bbc_sport",
       "title": "New boss Ramsey excited by quality in Bristol City ranks",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 23:56:18 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd starting to play like a Pochettino team - Hart",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -107,5 +107,5 @@
     "sky_sports"
   ],
   "target_event": 19,
-  "updated_at": "2026-12-31T17:05:59Z"
+  "updated_at": "2026-12-31T22:46:56Z"
 }
