@@ -3,17 +3,6 @@
     {
       "detected_at": "2026-11-21T22:51:08Z",
       "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 19:59:02 GMT",
-      "source": "bbc_sport",
-      "title": "Teenager Williams-Barnett shines as Spurs beat Ipswich",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3174qq2j82zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-21T22:51:08Z",
-      "matched_player_ids": [
         1
       ],
       "published_at_raw": "Sat, 21 Nov 2026 21:14:08 GMT",
@@ -6201,8 +6190,19 @@
       "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2026-12-31T09:00:03Z",
+      "matched_player_ids": [
+        469
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 08:40:00 GMT",
+      "source": "sky_sports",
+      "title": "Williams gets lucrative contract boost from first Pro Bowl selection",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/nfl/news/12040/13628843/nfl-pro-bowl-chicago-bears-qb-caleb-williams-gets-lucrative-contract-boost-from-selection-as-10-san-francisco-49ers-picked"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T01:50:50Z"
+  "updated_at": "2026-12-31T09:00:03Z"
 }
