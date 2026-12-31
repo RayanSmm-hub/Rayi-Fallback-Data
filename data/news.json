@@ -3,6 +3,15 @@
   "items": [
     {
       "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
+      "source": "bbc_sport",
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         385
       ],
       "published_at_raw": "Wed, 30 Dec 2026 22:28:36 GMT",
@@ -30,12 +39,21 @@
     },
     {
       "matched_player_ids": [
-        356
+        449
       ],
-      "published_at_raw": "Wed, 30 Dec 2026 07:43:30 GMT",
+      "published_at_raw": "Thu, 31 Dec 2026 12:12:49 GMT",
       "source": "bbc_sport",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss"
+      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 15:53:48 GMT",
+      "source": "bbc_sport",
+      "title": "New boss Ramsey excited by quality in Bristol City ranks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -57,12 +75,21 @@
     },
     {
       "matched_player_ids": [
-        449
+        1
       ],
-      "published_at_raw": "Wed, 23 Dec 2026 00:52:55 GMT",
+      "published_at_raw": "Wed, 30 Dec 2026 06:00:00 GMT",
       "source": "bbc_sport",
-      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC"
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC"
+    },
+    {
+      "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 16:14:00 GMT",
+      "source": "sky_sports",
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
     },
     {
       "matched_player_ids": [
@@ -80,5 +107,5 @@
     "sky_sports"
   ],
   "target_event": 19,
-  "updated_at": "2026-12-31T09:00:03Z"
+  "updated_at": "2026-12-31T17:05:59Z"
 }
