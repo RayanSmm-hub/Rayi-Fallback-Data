@@ -1,19 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 81,
-          "before": 82
-        }
-      },
-      "detected_at": "2026-11-22T02:51:35Z",
-      "player_id": 397,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Semenyo"
-    },
-    {
       "detected_at": "2026-11-22T02:51:35Z",
       "matched_player_ids": [
         40
@@ -6205,8 +6192,19 @@
       "source": "official_fpl",
       "type": "player_state_change",
       "web_name": "Isak"
+    },
+    {
+      "detected_at": "2027-01-01T12:15:05Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 08:25:39 GMT",
+      "source": "bbc_sport",
+      "title": "The key player who never gets Wrexham headlines",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T03:33:36Z"
+  "updated_at": "2027-01-01T12:15:05Z"
 }

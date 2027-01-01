@@ -12,39 +12,12 @@
     },
     {
       "matched_player_ids": [
-        385
+        10
       ],
-      "published_at_raw": "Wed, 30 Dec 2026 22:28:36 GMT",
+      "published_at_raw": "Fri, 01 Jan 2027 08:25:39 GMT",
       "source": "bbc_sport",
-      "title": "Man Utd beat Sunderland to earn consecutive wins",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Wed, 30 Dec 2026 22:36:52 GMT",
-      "source": "bbc_sport",
-      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 31 Dec 2026 12:12:49 GMT",
-      "source": "bbc_sport",
-      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 31 Dec 2026 15:53:48 GMT",
-      "source": "bbc_sport",
-      "title": "New boss Ramsey excited by quality in Bristol City ranks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss"
+      "title": "The key player who never gets Wrexham headlines",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -63,6 +36,24 @@
       "source": "bbc_sport",
       "title": "VAR is being ruined by the 'human' element - Lampard",
       "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 12:12:49 GMT",
+      "source": "bbc_sport",
+      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 15:53:48 GMT",
+      "source": "bbc_sport",
+      "title": "New boss Ramsey excited by quality in Bristol City ranks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -107,5 +98,5 @@
     "sky_sports"
   ],
   "target_event": 19,
-  "updated_at": "2027-01-01T03:33:36Z"
+  "updated_at": "2027-01-01T12:15:05Z"
 }
