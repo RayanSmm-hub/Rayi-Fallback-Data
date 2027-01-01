@@ -1,67 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-21T22:51:08Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 22:15:00 GMT",
-      "source": "sky_sports",
-      "title": "De Zerbi compares Williams-Barnett to Lamine Yamal - who is Spurs teen?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/news/12040/13615058/luca-williams-barnett-tottenham-boss-roberto-de-zerbi-compares-teenager-to-lamine-yamal-after-ipswich-heroics"
-    },
-    {
-      "detected_at": "2026-11-21T22:51:08Z",
-      "matched_player_ids": [
-        1
-      ],
-      "published_at_raw": "Sat, 21 Nov 2026 20:33:00 GMT",
-      "source": "sky_sports",
-      "title": "Arsenal latest: Arteta gives update on Raya injury",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 83,
-          "before": 82
-        }
-      },
-      "detected_at": "2026-11-22T02:51:35Z",
-      "player_id": 40,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Rogers"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 38,
-          "before": 39
-        }
-      },
-      "detected_at": "2026-11-22T02:51:35Z",
-      "player_id": 306,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Greaves"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 51,
-          "before": 50
-        }
-      },
-      "detected_at": "2026-11-22T02:51:35Z",
-      "player_id": 385,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Trafford"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 81,
@@ -6201,8 +6140,73 @@
       "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 44,
+          "before": 45
+        }
+      },
+      "detected_at": "2027-01-01T03:33:36Z",
+      "player_id": 31,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Konsa"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 82,
+          "before": 81
+        }
+      },
+      "detected_at": "2027-01-01T03:33:36Z",
+      "player_id": 40,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Rogers"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 56,
+          "before": 55
+        }
+      },
+      "detected_at": "2027-01-01T03:33:36Z",
+      "player_id": 334,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Muharemović"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 63,
+          "before": 64
+        }
+      },
+      "detected_at": "2027-01-01T03:33:36Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 90,
+          "before": 91
+        }
+      },
+      "detected_at": "2027-01-01T03:33:36Z",
+      "player_id": 379,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Isak"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:46:56Z"
+  "updated_at": "2027-01-01T03:33:36Z"
 }
