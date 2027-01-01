@@ -1,39 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-22T02:51:35Z",
-      "matched_player_ids": [
-        40
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 00:08:13 GMT",
-      "source": "bbc_sport",
-      "title": "I wish referee had opportunity to see 'handball' again - Hart",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cme3dvk1kzgqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T02:51:35Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 00:13:01 GMT",
-      "source": "bbc_sport",
-      "title": "'Unbelievable' - how Spurs teenager Williams-Barnett impressed on first start",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y149qg4yqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T10:48:50Z",
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 10:08:00 GMT",
-      "source": "sky_sports",
-      "title": "Jacks out of Australia T20 tour with broken hand",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/cricket/news/12040/13615179/will-jacks-set-to-miss-rest-of-englands-white-ball-tour-of-australia-after-breaking-hand-in-melbourne-t20i-defeat"
-    },
-    {
       "detected_at": "2026-11-22T10:48:50Z",
       "matched_player_ids": [
         10,
@@ -6203,8 +6170,47 @@
       "title": "The key player who never gets Wrexham headlines",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 25,
+          "before": 50
+        },
+        "news": {
+          "after": "Knee injury - 25% chance of playing",
+          "before": "Knee injury - 50% chance of playing"
+        }
+      },
+      "detected_at": "2027-01-01T20:15:52Z",
+      "player_id": 356,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Virgil"
+    },
+    {
+      "detected_at": "2027-01-01T20:15:52Z",
+      "matched_player_ids": [
+        423
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 15:44:39 GMT",
+      "source": "bbc_sport",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2027-01-01T20:15:52Z",
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 12:50:54 GMT",
+      "source": "bbc_sport",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:15:05Z"
+  "updated_at": "2027-01-01T20:15:52Z"
 }

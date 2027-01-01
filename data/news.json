@@ -3,21 +3,30 @@
   "items": [
     {
       "matched_player_ids": [
+        423
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 15:44:39 GMT",
+      "source": "bbc_sport",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 12:50:54 GMT",
+      "source": "bbc_sport",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         4
       ],
       "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
       "source": "bbc_sport",
       "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Fri, 01 Jan 2027 08:25:39 GMT",
-      "source": "bbc_sport",
-      "title": "The key player who never gets Wrexham headlines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,21 +48,12 @@
     },
     {
       "matched_player_ids": [
-        449
+        10
       ],
-      "published_at_raw": "Thu, 31 Dec 2026 12:12:49 GMT",
+      "published_at_raw": "Fri, 01 Jan 2027 08:25:39 GMT",
       "source": "bbc_sport",
-      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Thu, 31 Dec 2026 15:53:48 GMT",
-      "source": "bbc_sport",
-      "title": "New boss Ramsey excited by quality in Bristol City ranks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&at_campaign=rss"
+      "title": "The key player who never gets Wrexham headlines",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -72,24 +72,6 @@
       "source": "bbc_sport",
       "title": "The hidden psychology behind The Traitors' twists and betrayals",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC"
-    },
-    {
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Thu, 31 Dec 2026 16:14:00 GMT",
-      "source": "sky_sports",
-      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
-    },
-    {
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Thu, 31 Dec 2026 08:40:00 GMT",
-      "source": "sky_sports",
-      "title": "Williams gets lucrative contract boost from first Pro Bowl selection",
-      "url": "https://www.skysports.com/nfl/news/12040/13628843/nfl-pro-bowl-chicago-bears-qb-caleb-williams-gets-lucrative-contract-boost-from-selection-as-10-san-francisco-49ers-picked"
     }
   ],
   "schema_version": 1,
@@ -97,6 +79,6 @@
     "bbc_sport",
     "sky_sports"
   ],
-  "target_event": 19,
-  "updated_at": "2027-01-01T12:15:05Z"
+  "target_event": 20,
+  "updated_at": "2027-01-01T20:15:52Z"
 }
