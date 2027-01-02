@@ -1,153 +1,6 @@
 {
   "events": [
     {
-      "detected_at": "2026-11-22T10:48:50Z",
-      "matched_player_ids": [
-        10,
-        449
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 03:57:00 GMT",
-      "source": "sky_sports",
-      "title": "CHAOS in celebrity Lego race ft Gordon Ramsay, Jack Whitehall and Terry Crews!",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13615095/las-vegas-gp-chaos-in-celebrity-lego-race-ft-gordon-ramsay-jack-whitehall-and-terry-crews"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 75,
-          "before": 100
-        },
-        "news": {
-          "after": "Calf injury - 75% chance of playing",
-          "before": ""
-        },
-        "status": {
-          "after": "d",
-          "before": "a"
-        }
-      },
-      "detected_at": "2026-11-22T18:16:32Z",
-      "player_id": 367,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gakpo"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 17:00:01 GMT",
-      "source": "bbc_sport",
-      "title": "'Rolls-Royce' Iqbal's 'dream' journey from Old Trafford to Tannadice",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwj05z6npze4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        423
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 17:54:36 GMT",
-      "source": "bbc_sport",
-      "title": "Spurs deny Man City top spot with statement win",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9vg2112evvdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        572
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 17:18:07 GMT",
-      "source": "bbc_sport",
-      "title": "Jakirovic full of praise for Tzolakis performance",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqz0k335d0njo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        572
-      ],
-      "published_at_raw": "Fri, 20 Nov 2026 15:25:00 GMT",
-      "source": "sky_sports",
-      "title": "Hull City latest: Is goalkeeper Tzolakis destined for the top?",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        572
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 16:15:00 GMT",
-      "source": "sky_sports",
-      "title": "McBurnie's late double stuns 10-man Brighton after Tzolakis heroics",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/hull-city-vs-brighton-and-hove-albion/report/559549"
-    },
-    {
-      "detected_at": "2026-11-22T18:16:32Z",
-      "matched_player_ids": [
-        379
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 16:45:00 GMT",
-      "source": "sky_sports",
-      "title": "Yoro sees red eight minutes into Poch's Man Utd reign",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/watch/video/13615331/off-l-yoro-8-liverpool-0-0-manchester-utd"
-    },
-    {
-      "detected_at": "2026-11-22T23:44:09Z",
-      "matched_player_ids": [
-        572
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 19:03:32 GMT",
-      "source": "bbc_sport",
-      "title": "From conceding seven to Hull heroics - how Tzolakis recovered to defy Brighton",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn7npqe8yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-22T23:44:09Z",
-      "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 18:07:00 GMT",
-      "source": "sky_sports",
-      "title": "Camara to sacrifice F2 title bid to finish F1 season with Haas",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/f1/news/12040/13615376/rafael-camara-haas-confirm-brazilian-will-race-in-final-two-rounds-of-f1-season-rather-than-chase-f2-championship"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 53,
-          "before": 54
-        }
-      },
-      "detected_at": "2026-11-23T06:12:27Z",
-      "player_id": 10,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "White"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 55,
-          "before": 56
-        }
-      },
-      "detected_at": "2026-11-23T06:12:27Z",
-      "player_id": 391,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Gvardiol"
-    },
-    {
       "changes": {
         "now_cost": {
           "after": 78,
@@ -6209,8 +6062,158 @@
       "title": "We discussed following legends - Maresca on Moyes chat",
       "type": "trusted_news_match",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 50,
+          "before": 0
+        },
+        "news": {
+          "after": "Thigh injury - 50% chance of playing",
+          "before": "Thigh injury - Expected back 2 Jan"
+        },
+        "status": {
+          "after": "d",
+          "before": "i"
+        }
+      },
+      "detected_at": "2027-01-02T01:27:00Z",
+      "player_id": 12,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Saka"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 65,
+          "before": 66
+        }
+      },
+      "detected_at": "2027-01-02T01:27:00Z",
+      "player_id": 68,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Tavernier"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 79,
+          "before": 78
+        }
+      },
+      "detected_at": "2027-01-02T01:27:00Z",
+      "player_id": 165,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "João Pedro"
+    },
+    {
+      "changes": {
+        "now_cost": {
+          "after": 51,
+          "before": 52
+        }
+      },
+      "detected_at": "2027-01-02T01:27:00Z",
+      "player_id": 201,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Muñoz"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 23:00:55 GMT",
+      "source": "bbc_sport",
+      "title": "My family received death threats - Calvert-Lewin",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:39:12 GMT",
+      "source": "bbc_sport",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        1
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 20:17:58 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:46:49 GMT",
+      "source": "bbc_sport",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "type": "trusted_news_match",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:17:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        226,
+        346,
+        385
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+    },
+    {
+      "detected_at": "2027-01-02T01:27:00Z",
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:04:00 GMT",
+      "source": "sky_sports",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:15:52Z"
+  "updated_at": "2027-01-02T01:27:00Z"
 }

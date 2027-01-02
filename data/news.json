@@ -3,6 +3,24 @@
   "items": [
     {
       "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 23:00:55 GMT",
+      "source": "bbc_sport",
+      "title": "My family received death threats - Calvert-Lewin",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:39:12 GMT",
+      "source": "bbc_sport",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         423
       ],
       "published_at_raw": "Fri, 01 Jan 2027 15:44:39 GMT",
@@ -21,12 +39,21 @@
     },
     {
       "matched_player_ids": [
-        4
+        1
       ],
-      "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
+      "published_at_raw": "Fri, 01 Jan 2027 20:17:58 GMT",
       "source": "bbc_sport",
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:46:49 GMT",
+      "source": "bbc_sport",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,21 +66,21 @@
     },
     {
       "matched_player_ids": [
+        4
+      ],
+      "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
+      "source": "bbc_sport",
+      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
         94
       ],
       "published_at_raw": "Wed, 30 Dec 2026 22:54:06 GMT",
       "source": "bbc_sport",
       "title": "VAR is being ruined by the 'human' element - Lampard",
       "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        10
-      ],
-      "published_at_raw": "Fri, 01 Jan 2027 08:25:39 GMT",
-      "source": "bbc_sport",
-      "title": "The key player who never gets Wrexham headlines",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -72,6 +99,44 @@
       "source": "bbc_sport",
       "title": "The hidden psychology behind The Traitors' twists and betrayals",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC"
+    },
+    {
+      "matched_player_ids": [
+        12
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:17:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+    },
+    {
+      "matched_player_ids": [
+        226,
+        346,
+        385
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+    },
+    {
+      "matched_player_ids": [
+        346
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 22:04:00 GMT",
+      "source": "sky_sports",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights"
     }
   ],
   "schema_version": 1,
@@ -80,5 +145,5 @@
     "sky_sports"
   ],
   "target_event": 20,
-  "updated_at": "2027-01-01T20:15:52Z"
+  "updated_at": "2027-01-02T01:27:00Z"
 }
