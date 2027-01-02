@@ -257,7 +257,7 @@
       "news_added": "2026-11-05T20:30:09.025008Z",
       "now_cost": 44,
       "position": "DEF",
-      "selected_by_percent": "13.6",
+      "selected_by_percent": "13.5",
       "status": "a",
       "team_id": 1,
       "team_name": "Arsenal",
@@ -437,7 +437,7 @@
       "news_added": "2026-09-21T13:00:09.022726Z",
       "now_cost": 95,
       "position": "MID",
-      "selected_by_percent": "15.7",
+      "selected_by_percent": "15.6",
       "status": "a",
       "team_id": 6,
       "team_name": "Chelsea",
@@ -1095,5 +1095,5 @@
   ],
   "schema_version": 1,
   "target_event": 20,
-  "updated_at": "2027-01-02T01:27:00Z"
+  "updated_at": "2027-01-02T08:17:14Z"
 }

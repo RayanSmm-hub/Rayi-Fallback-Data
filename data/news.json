@@ -30,15 +30,6 @@
     },
     {
       "matched_player_ids": [
-        449
-      ],
-      "published_at_raw": "Fri, 01 Jan 2027 12:50:54 GMT",
-      "source": "bbc_sport",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         1
       ],
       "published_at_raw": "Fri, 01 Jan 2027 20:17:58 GMT",
@@ -63,6 +54,15 @@
       "source": "bbc_sport",
       "title": "Man Utd starting to play like a Pochettino team - Hart",
       "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        449
+      ],
+      "published_at_raw": "Fri, 01 Jan 2027 12:50:54 GMT",
+      "source": "bbc_sport",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -145,5 +145,5 @@
     "sky_sports"
   ],
   "target_event": 20,
-  "updated_at": "2027-01-02T01:27:00Z"
+  "updated_at": "2027-01-02T08:17:14Z"
 }
