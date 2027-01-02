@@ -1,93 +1,6 @@
 {
   "events": [
     {
-      "changes": {
-        "now_cost": {
-          "after": 78,
-          "before": 79
-        }
-      },
-      "detected_at": "2026-11-23T06:12:27Z",
-      "player_id": 399,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Cherki"
-    },
-    {
-      "changes": {
-        "now_cost": {
-          "after": 48,
-          "before": 49
-        }
-      },
-      "detected_at": "2026-11-23T06:12:27Z",
-      "player_id": 469,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "N.Williams"
-    },
-    {
-      "detected_at": "2026-11-23T06:12:27Z",
-      "matched_player_ids": [
-        572
-      ],
-      "published_at_raw": "Sun, 22 Nov 2026 23:59:57 GMT",
-      "source": "bbc_sport",
-      "title": "How 'outstanding' Tzolakis kept Brighton at bay",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm702nzyl8pzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "changes": {
-        "chance_of_playing_next_round": {
-          "after": 50,
-          "before": 75
-        },
-        "news": {
-          "after": "Shoulder injury - 50% chance of playing",
-          "before": "Shoulder injury - 75% chance of playing"
-        }
-      },
-      "detected_at": "2026-11-23T18:38:00Z",
-      "player_id": 1,
-      "source": "official_fpl",
-      "type": "player_state_change",
-      "web_name": "Raya"
-    },
-    {
-      "detected_at": "2026-11-23T18:38:00Z",
-      "matched_player_ids": [
-        1
-      ],
-      "published_at_raw": "Mon, 23 Nov 2026 15:23:09 GMT",
-      "source": "bbc_sport",
-      "title": "Raya to miss Dortmund game but injury 'not serious'",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjx2rqpr7l9lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-23T18:38:00Z",
-      "matched_player_ids": [
-        4
-      ],
-      "published_at_raw": "Mon, 23 Nov 2026 06:17:59 GMT",
-      "source": "bbc_sport",
-      "title": "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?",
-      "type": "trusted_news_match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9dym309nxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "detected_at": "2026-11-23T18:38:00Z",
-      "matched_player_ids": [
-        469
-      ],
-      "published_at_raw": "Mon, 23 Nov 2026 17:30:00 GMT",
-      "source": "sky_sports",
-      "title": "Transfer Centre LIVE! Williams-Barnett agrees long-term Spurs contract",
-      "type": "trusted_news_match",
-      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
-    },
-    {
       "detected_at": "2026-11-23T18:38:00Z",
       "matched_player_ids": [
         1
@@ -6212,8 +6125,115 @@
       "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
       "type": "trusted_news_match",
       "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 50
+        },
+        "news": {
+          "after": "",
+          "before": "Thigh injury - 50% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2027-01-02T15:38:53Z",
+      "player_id": 12,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Saka"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 75,
+          "before": 100
+        },
+        "news": {
+          "after": "Illness - 75% chance of playing",
+          "before": ""
+        },
+        "status": {
+          "after": "d",
+          "before": "a"
+        }
+      },
+      "detected_at": "2027-01-02T15:38:53Z",
+      "player_id": 423,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Shaw"
+    },
+    {
+      "changes": {
+        "chance_of_playing_next_round": {
+          "after": 100,
+          "before": 75
+        },
+        "news": {
+          "after": "",
+          "before": "Knee injury - 75% chance of playing"
+        },
+        "status": {
+          "after": "a",
+          "before": "d"
+        }
+      },
+      "detected_at": "2027-01-02T15:38:53Z",
+      "player_id": 201,
+      "source": "official_fpl",
+      "type": "player_state_change",
+      "web_name": "Muñoz"
+    },
+    {
+      "detected_at": "2027-01-02T15:38:53Z",
+      "matched_player_ids": [
+        106
+      ],
+      "published_at_raw": "Sat, 02 Jan 2027 13:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Thiago brings Brentford level amid poor Palace defending LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
+    },
+    {
+      "detected_at": "2027-01-02T15:38:53Z",
+      "matched_player_ids": [
+        10
+      ],
+      "published_at_raw": "Sat, 02 Jan 2027 13:30:00 GMT",
+      "source": "sky_sports",
+      "title": "Root quiet on No 3 spot - and says Brook not 'scared' of high pace",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/cricket/news/12040/13629314/england-captain-joe-root-quiet-on-potential-move-to-no-3-for-test-series-decider-vs-south-africa-says-harry-brook-not-scared-of-pace-bowling"
+    },
+    {
+      "detected_at": "2027-01-02T15:38:53Z",
+      "matched_player_ids": [
+        1
+      ],
+      "published_at_raw": "Wed, 11 Nov 2026 10:05:00 GMT",
+      "source": "sky_sports",
+      "title": "Raya denies Flemming as Arsenal start slowly against Ipswich LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/live/559624"
+    },
+    {
+      "detected_at": "2027-01-02T15:38:53Z",
+      "matched_player_ids": [
+        379
+      ],
+      "published_at_raw": "Sat, 02 Jan 2027 10:00:00 GMT",
+      "source": "sky_sports",
+      "title": "Isak and Wirtz miss chances for Liverpool to lead Coventry LIVE!",
+      "type": "trusted_news_match",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T08:17:14Z"
+  "updated_at": "2027-01-02T15:38:53Z"
 }

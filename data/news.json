@@ -21,12 +21,12 @@
     },
     {
       "matched_player_ids": [
-        423
+        346
       ],
-      "published_at_raw": "Fri, 01 Jan 2027 15:44:39 GMT",
+      "published_at_raw": "Fri, 01 Jan 2027 22:46:49 GMT",
       "source": "bbc_sport",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -39,24 +39,6 @@
     },
     {
       "matched_player_ids": [
-        346
-      ],
-      "published_at_raw": "Fri, 01 Jan 2027 22:46:49 GMT",
-      "source": "bbc_sport",
-      "title": "I'm happy to have Calvert-Lewin - Farke",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
-        385
-      ],
-      "published_at_raw": "Wed, 30 Dec 2026 23:56:18 GMT",
-      "source": "bbc_sport",
-      "title": "Man Utd starting to play like a Pochettino team - Hart",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "matched_player_ids": [
         449
       ],
       "published_at_raw": "Fri, 01 Jan 2027 12:50:54 GMT",
@@ -66,12 +48,21 @@
     },
     {
       "matched_player_ids": [
-        4
+        423
       ],
-      "published_at_raw": "Thu, 31 Dec 2026 16:28:02 GMT",
+      "published_at_raw": "Fri, 01 Jan 2027 15:44:39 GMT",
       "source": "bbc_sport",
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "matched_player_ids": [
+        385
+      ],
+      "published_at_raw": "Wed, 30 Dec 2026 23:56:18 GMT",
+      "source": "bbc_sport",
+      "title": "Man Utd starting to play like a Pochettino team - Hart",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "matched_player_ids": [
@@ -102,41 +93,39 @@
     },
     {
       "matched_player_ids": [
-        12
+        106
       ],
-      "published_at_raw": "Fri, 01 Jan 2027 22:30:00 GMT",
+      "published_at_raw": "Sat, 02 Jan 2027 13:30:00 GMT",
       "source": "sky_sports",
-      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
-      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+      "title": "Thiago brings Brentford level amid poor Palace defending LIVE!",
+      "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
     },
     {
       "matched_player_ids": [
-        346
+        10
       ],
-      "published_at_raw": "Fri, 01 Jan 2027 22:17:00 GMT",
+      "published_at_raw": "Sat, 02 Jan 2027 13:30:00 GMT",
       "source": "sky_sports",
-      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
-      "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+      "title": "Root quiet on No 3 spot - and says Brook not 'scared' of high pace",
+      "url": "https://www.skysports.com/cricket/news/12040/13629314/england-captain-joe-root-quiet-on-potential-move-to-no-3-for-test-series-decider-vs-south-africa-says-harry-brook-not-scared-of-pace-bowling"
     },
     {
       "matched_player_ids": [
-        226,
-        346,
-        385
+        1
       ],
-      "published_at_raw": "Fri, 01 Jan 2027 22:00:00 GMT",
+      "published_at_raw": "Wed, 11 Nov 2026 10:05:00 GMT",
       "source": "sky_sports",
-      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+      "title": "Raya denies Flemming as Arsenal start slowly against Ipswich LIVE!",
+      "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/live/559624"
     },
     {
       "matched_player_ids": [
-        346
+        379
       ],
-      "published_at_raw": "Fri, 01 Jan 2027 22:04:00 GMT",
+      "published_at_raw": "Sat, 02 Jan 2027 10:00:00 GMT",
       "source": "sky_sports",
-      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights"
+      "title": "Isak and Wirtz miss chances for Liverpool to lead Coventry LIVE!",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630"
     }
   ],
   "schema_version": 1,
@@ -145,5 +134,5 @@
     "sky_sports"
   ],
   "target_event": 20,
-  "updated_at": "2027-01-02T08:17:14Z"
+  "updated_at": "2027-01-02T15:38:53Z"
 }
